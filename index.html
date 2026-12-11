@@ -166,7 +166,7 @@ a{color:var(--cyan)}
 .credit{margin:10px 0 2px;font-weight:800;color:var(--ink);letter-spacing:.02em}
 .credit a{color:var(--cyan);display:inline-block;padding:10px 4px;margin:-10px 0}
 .fnote{margin:0;font-size:12px}
-.vbtn{background:none;border:0;color:inherit;font:inherit;padding:10px 2px;margin:-10px 0;cursor:pointer}
+.vbtn{background:none;border:0;color:inherit;font:inherit;padding:10px 2px;margin:-10px 0;cursor:default;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 .devtools{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 10px}
 .devtools input,.devtools select{min-height:42px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:15px;padding:8px 12px}
 .devtools input{flex:1 1 180px;min-width:0}
@@ -818,7 +818,8 @@ function devGive(ids){const now=Date.now();let n=0;for(const id of ids){if(!BY[i
   if(!n)return;save();const l=checkAch();renderAll();renderDev();
   toast(n===1?`「${BY[ids[0]].name}」を入手しました`:`${n}種のカードを入手しました`);if(l.length)setTimeout(()=>achToast(l),1400)}
 $('#devR').innerHTML+=[...RK].reverse().map(k=>`<option value="${k}">${k}（${RN[k]}）</option>`).join('');
-$('#verBtn').addEventListener('click',e=>{$('#devQ').value='';$('#devR').value='';renderDev();openModal('#devOv',e.currentTarget)});
+let verTaps=0,verLast=0;
+$('#verBtn').addEventListener('click',e=>{const now=performance.now();if(now-verLast>1500)verTaps=0;verLast=now;if(++verTaps<10)return;verTaps=0;$('#devQ').value='';$('#devR').value='';renderDev();openModal('#devOv',e.currentTarget)});
 $('#devQ').addEventListener('input',renderDev);$('#devR').addEventListener('change',renderDev);
 $('#devList').addEventListener('click',e=>{const b=e.target.closest('[data-dev]');if(!b)return;const li=b.closest('li'),nx=li&&(li.nextElementSibling||li.previousElementSibling);const nid=nx&&nx.querySelector('[data-dev]')?nx.querySelector('[data-dev]').dataset.dev:null;devGive([b.dataset.dev]);const f=nid&&$('#devList [data-dev="'+nid+'"]');(f||$('#devQ')).focus({preventScroll:true})});
 $('#devAll').addEventListener('click',()=>{const l=devCards();if(!l.length)return;const b=$('#devAll');if(!devArm){devArm=1;b.textContent=`もう一度押すと${l.length}種を入手します`;setTimeout(()=>{if(devArm&&!$('#devOv').hidden)renderDev()},4000);return}devGive(l.map(c=>c.id))});
