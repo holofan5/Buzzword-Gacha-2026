@@ -166,6 +166,9 @@ a{color:var(--cyan)}
 .dot{position:absolute;top:8px;right:3px;width:8px;height:8px;border-radius:50%;background:var(--pink);box-shadow:0 0 8px var(--pink)}
 .credit{margin:10px 0 2px;font-weight:800;color:var(--ink);letter-spacing:.02em}
 .credit a{color:var(--cyan);display:inline-block;padding:10px 4px;margin:-10px 0}
+.acc{margin:4px 0 8px;font-size:13px;font-weight:700;color:var(--mute)}
+.acc b{font:400 15px/1 var(--fd);color:var(--ink);margin:0 3px;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.acc .sep{opacity:.4;margin:0 8px}
 .fnote{margin:0;font-size:12px}
 .vbtn{background:none;border:0;color:inherit;font:inherit;padding:10px 2px;margin:-10px 0;cursor:default;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 .devtools{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 10px}
@@ -626,6 +629,7 @@ a{color:var(--cyan)}
   <footer class="foot">
     <nav class="flinks" aria-label="このゲームについて"><button data-doc="howto">遊び方</button><button data-doc="news">お知らせ<span class="dot" id="newsDot" hidden></span></button><button data-doc="terms">利用規約</button><button data-doc="privacy">プライバシーポリシー</button></nav>
     <p class="credit">Created by <a href="https://github.com/holofan5" target="_blank" rel="noopener">holofan5</a></p>
+    <p class="acc" id="acc" hidden>累計アクセス<b id="accTotal">-</b><span class="sep" aria-hidden="true">｜</span>本日<b id="accToday">-</b></p>
     <p class="fnote">流行語ガチャ2026 <button type="button" class="vbtn" id="verBtn">Ver.<span id="verTxt"></span></button>　個人制作の非公式ファンゲームです。</p>
   </footer>
 </main>
@@ -723,10 +727,11 @@ a{color:var(--cyan)}
 <h4>2. 端末に保存するデータ</h4>
 <p>所持カード、ガチャの記録、実績、展示ケースの内容、効果音の設定は、お使いのブラウザの保存領域（LocalStorage）にだけ保存します。制作者のサーバーに送られることはありません。「記録」タブの「データをリセット」か、ブラウザのサイトデータの削除で消せます。</p>
 <h4>3. Cookie・アクセス解析・広告</h4>
-<p>本ゲームは Cookie、アクセス解析ツール、広告を使いません。</p>
+<p>本ゲームは Cookie と広告を使いません。遊ぶ人を見分けたり、行動を記録したりするアクセス解析ツールも使いません。ページ下の「累計アクセス」「本日」の数は、第4条のアクセスカウンターで数えています。</p>
 <h4>4. 外部サービス</h4>
 <ul>
 <li><b>Google Fonts：</b>文字の表示にGoogle Fontsのフォントを読み込むため、IPアドレスなどの接続情報がGoogleに送られます。取り扱いは<a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Googleのプライバシーポリシー</a>に従います。</li>
+<li><b>アクセスカウンター（Abacus）：</b>ページ下に累計と本日（日本時間）のアクセス数を表示するため、ページを開くと無料のカウンターサービス「Abacus」に接続し、数を1つ増やします。同じタブで開き直したときは数えません。送るのは数を増やす合図だけで、所持カードなどのゲームのデータは送りません。接続の際、IPアドレスなどの接続情報がサービス側に届きます。取り扱いは同サービスのポリシーに従います。</li>
 <li><b>公開先のサーバー：</b>本ゲームを公開しているサービス（GitHub Pages など）が、アクセスの記録（IPアドレスなど）を残すことがあります。取り扱いは各サービスのポリシーに従います。</li>
 <li><b>𝕏への共有：</b>「𝕏にポスト」を押すと𝕏の投稿画面が開きます。投稿するまで、何かが送信されることはありません。𝕏での取り扱いは𝕏のプライバシーポリシーに従います。</li>
 <li><b>関連リンク：</b>カードの関連リンクから移動した先のサイトでは、そのサイトのポリシーが適用されます。</li>
@@ -738,7 +743,7 @@ a{color:var(--cyan)}
 <p>シェア用のカード画像（展示ケースの画像を含む）はお使いのブラウザの中で作られます。保存したり共有したりしない限り、外部に送られることはありません。</p>
 <h4>7. お問い合わせ</h4>
 <p>このポリシーについてのお問い合わせは、制作者（<a href="https://github.com/holofan5" target="_blank" rel="noopener">holofan5</a>）までお願いします。</p>
-<p class="upd">制定：2026年12月9日　改定：2026年12月17日（第5条に事件のカードを追加）</p>
+<p class="upd">制定：2026年12月9日　改定：2026年12月19日（第3条・第4条にアクセスカウンターを追加）</p>
 </template>
 <template id="doc-news" data-title="お知らせ"></template>
 
@@ -1088,6 +1093,7 @@ function newsHTML(){
   return `<p class="upd" style="margin-top:0">2026年12月19日　<b>Ver.${VER}</b></p>
 <h4>新機能：ケースガチャ</h4><p>「展示」タブに、展示ケースのデザインが当たる<b>ケースガチャ</b>を追加しました。デザインは全<b>${CASES.length}種</b>（C〜LR）で、無料で何度でも1回ずつ引けます。当たったデザインは「ケースのデザイン」から選べ、展示ケースのシェア画像にも反映されます。集めたデザインは「ケース図鑑」で見られます。</p>
 <h4>新機能：話題度指数</h4><p>入手したカードの詳しい解説に、2026年にどれだけ話題になったかを表す<b>話題度指数</b>（0.1〜100.0）を表示するようにしました。数値が高いほどレアリティも高くなります（C 20未満・UC 20〜30未満・R 30〜50未満・SR 50〜70未満・SSR 70〜90未満・UR 90以上・LR 100）。図鑑の並べ替えに「話題度指数順」も追加しました。</p>
+<h4>新機能：アクセス数</h4><p>ページの下に、このゲームの<b>累計アクセス数</b>と<b>本日のアクセス数</b>（日本時間）を表示するようにしました。数えるために外部のカウンターサービスに接続します。くわしくはプライバシーポリシーをご覧ください。</p>
 ${nw.length?`<h4>新カードを${nw.length}種追加しました</h4><p>全<b>${TOTAL}種</b>になりました。</p><ul class="chglist">${nw.map(ni).join('')}</ul>`:''}
 <h4>実績を3個追加しました</h4><ul><li>🎁 模様替え（ケースガチャを1回引く）</li><li>🛋️ インテリア好き（ケースのデザインを10種集める）</li><li>🏰 展示ケース博士（ケースのデザインをすべて集める）</li></ul>
 <h4>カードの解説を更新しました</h4><p>12月の新しい情報（紅白歌合戦の曲目や企画、24時間テレビの募金、公開・発表の結果など）を、次のカードの解説に追加しました。</p><ul class="chglist">${v16u.map(chip).join('')}</ul>
@@ -1701,6 +1707,17 @@ $('#cfYes').addEventListener('click',()=>{const f=cfAct;cfAct=null;closeModal($(
 let tt=null;function toast(m){const t=$('#toast');t.textContent=m;t.classList.toggle('attop',!$('#pullOv').hidden||!!document.querySelector('.modal:not([hidden])'));t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,3200)}
 addEventListener('resize',()=>{if(!$('#pullOv').hidden)fxSize()});
 
+/* アクセス数（無料のカウンターサービス Abacus。数を増やす合図だけを送る） */
+const ACC_API='https://abacus.jasoncameron.dev/',ACC_NS='buzzword-gacha-2026',ACC_SS='rg26acc';
+function accDay(){const f=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()),g=t=>(f.find(x=>x.type===t)||{}).value||'';return 'd'+g('year')+g('month')+g('day')}
+async function accReq(op,key){const ac=typeof AbortController==='function'?new AbortController():null,tm=ac?setTimeout(()=>ac.abort(),8000):0;
+  try{const r=await fetch(ACC_API+op+'/'+ACC_NS+'/'+key,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:ac?ac.signal:undefined});if(!r.ok)throw new Error('acc '+r.status);const v=Number((await r.json()).value);if(!Number.isFinite(v)||v<0)throw new Error('acc value');return v}finally{clearTimeout(tm)}}
+async function loadAcc(){const el=$('#acc');if(!el||!/\.github\.io$/.test(location.hostname)||typeof fetch!=='function'||!Promise.allSettled)return;
+  const day=accDay();let seen='';try{seen=sessionStorage.getItem(ACC_SS)||''}catch(e){}
+  const op=seen===day?'get':'hit',rs=await Promise.allSettled([accReq(op,'total'),accReq(op,day)]);
+  if(op==='hit'&&rs.some(x=>x.status==='fulfilled'))try{sessionStorage.setItem(ACC_SS,day)}catch(e){}
+  if(rs.every(x=>x.status==='fulfilled')){$('#accTotal').textContent=rs[0].value.toLocaleString('ja-JP');$('#accToday').textContent=rs[1].value.toLocaleString('ja-JP');el.hidden=false}}
+if(document.readyState==='complete')setTimeout(loadAcc,0);else addEventListener('load',()=>setTimeout(loadAcc,0),{once:true});
 $('#verTxt').textContent=VER;setup();const ach0=checkAch();renderAll();showTab(location.hash.slice(1));if(ach0.length)setTimeout(()=>achToast(ach0),700);
 }
 </script>
