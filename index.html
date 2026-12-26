@@ -635,6 +635,7 @@ a{color:var(--cyan)}
 .qzmode:disabled{opacity:.45;cursor:not-allowed}
 .qzlock{margin:4px 0 0;padding:10px 12px;border-radius:12px;background:rgba(255,62,165,.12);border:1px solid rgba(255,62,165,.35);font-size:14px}
 .qzstat{color:var(--mute);font-size:13px;margin:8px 0 0}
+#qzOv .nb{display:inline-block}
 .qzhd{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--mute);font-weight:800}
 .qzhd b{color:var(--ink)}
 .qzprog{height:6px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden;margin:8px 0 12px}
@@ -1753,10 +1754,10 @@ function qzOpts(q){return q.o.map((id,k)=>{const c=BY[id];if(QZ.mode===1)return`
 function qzRender(focus){const b=$('#qzBody');if(focus){const sh=$('#qzOv .sheet');if(sh)sh.scrollTop=0}
   if(!QZ){const P=qzPool(),n=P.length,can=n>=QMIN,can2=can&&qzCan2(P),t=S.st;
     b.innerHTML=`<p class="note">図鑑で集めたカードから<b>10問</b>出題します。モードを選んでください。</p>
-<div class="qzmodes"><button type="button" class="qzmode" data-qm="1"${can?'':' disabled'}><b>📝 解説から当てる</b><span>カードの説明文（名前は「〇〇」で伏せています）を読んで、どのカードかを4つから選ぶ</span><small>最高記録 ${t.qbest1} / 10</small></button>
+<div class="qzmodes"><button type="button" class="qzmode" data-qm="1"${can?'':' disabled'}><b>📝 解説から当てる</b><span>カードの説明文（名前は<span class="nb">「〇〇」</span>で伏せています）を読んで、どのカードかを4つから選ぶ</span><small>最高記録 ${t.qbest1} / 10</small></button>
 <button type="button" class="qzmode" data-qm="2"${can2?'':' disabled'}><b>📈 話題度くらべ</b><span>同じレアリティの2枚のうち、話題度指数が高いのはどっち？</span><small>最高記録 ${t.qbest2} / 10</small></button></div>
 ${can&&!can2?`<p class="qzlock">「話題度くらべ」は、同じレアリティ（LR以外）のカードが2種以上そろうと遊べます。</p>`:''}${can?'':`<p class="qzlock">図鑑のカードが<b>${QMIN}種</b>以上になると遊べます（いま${n}種）。災害・事件・訃報などのカードは出題しません。</p>`}
-<p class="qzstat">これまでに ${t.qplay}回挑戦・合計 ${t.qok}問正解　（キーボードの 1〜4 でも答えられます）</p>`;
+<p class="qzstat"><span class="nb">これまでに ${t.qplay}回挑戦・合計 ${t.qok}問正解</span>　<span class="nb">（キーボードの 1〜4 でも答えられます）</span></p>`;
     if(focus){const m=b.querySelector('.qzmode:not(:disabled)');if(m)m.focus({preventScroll:true})}return}
   if(QZ.done){const ok=QZ.ok,m=QZ.mode,u=gameURL(),txt=`流行語クイズ「${QMODE[m]}」で10問中${ok}問正解！${ok===QN?'全問正解🎉':''}`;
     const msg=ok===QN?'全問正解！ 2026年のトレンドを知りつくしています':ok>=8?'すばらしい！ かなりのトレンド通です':ok>=5?'いい調子！ カードの解説を読むともっと伸びます':'カードの解説を読んで、もう一度挑戦してみよう';
