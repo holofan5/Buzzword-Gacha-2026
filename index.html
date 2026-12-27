@@ -1406,7 +1406,7 @@ function drawOne(){const x=rnd()*100;let acc=0,r='C';for(const k of RK){acc+=RAT
 /* ---------- カード ---------- */
 function ncls(n){const l=[...n].length;return l>14?'n4':l>10?'n3':l>7?'n2':''}
 const PH=(typeof window!=='undefined'&&window.PHOTOS&&typeof window.PHOTOS==='object')?window.PHOTOS:{};
-const phOf=c=>c&&!c.solemn&&PH[c.id]||null;
+const phOf=c=>c&&(!c.solemn||PH[c.id]&&PH[c.id].sol)&&PH[c.id]||null;
 const phURL=x=>x.t==='y'?`https://i.ytimg.com/vi/${x.v}/hqdefault.jpg`:x.u;
 const xHandle=u=>{const m=String(u||'').match(/^https:\/\/(?:x|twitter)\.com\/([A-Za-z0-9_]+)\/status\//);return m?m[1]:''};
 function xArtHTML(x){return`<div class="xa" aria-hidden="true"><div class="xh"><i>𝕏</i><b>${esc(x.n||'')}</b><small>@${esc(xHandle(x.p))}</small></div><p>${esc(x.tx||'')}</p>${x.d?`<span class="xd">${esc(ymd(x.d))}</span>`:''}</div>`}
