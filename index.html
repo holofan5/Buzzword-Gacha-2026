@@ -140,7 +140,7 @@ a{color:var(--cyan)}
 .art .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0b0916;opacity:0;transition:opacity .35s}
 .art .ph.ld{opacity:1}
 .art.wb{background:#fff}.art.wb .ph{background:#fff;object-fit:contain;padding:12% 16%;box-sizing:border-box}
-.art.yt .ph{object-fit:cover}
+.art.yt .ph{object-fit:cover} .art .vt.xv i{background:#000;color:#fff;box-shadow:0 0 0 .3cqi rgba(255,255,255,.55)}
 .art.hasph .em{opacity:0}
 .art.nf .ph{display:none}.art.nf .em{opacity:1}
 .em{font-size:28cqi;line-height:1;white-space:nowrap;letter-spacing:0;transition:opacity .35s;filter:drop-shadow(0 1.6cqi 1.6cqi rgba(0,0,0,.45));font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
@@ -959,7 +959,7 @@ a{color:var(--cyan)}
 <ul>
 <li><b>Google Fonts：</b>文字の表示にGoogle Fontsのフォントを読み込むため、IPアドレスなどの接続情報がGoogleに送られます。取り扱いは<a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Googleのプライバシーポリシー</a>に従います。</li>
 <li><b>アクセスカウンター（Abacus）：</b>ページ下に累計と本日（日本時間）のアクセス数を表示するため、ページを開くと無料のカウンターサービス「Abacus」に接続し、数を1つ増やします。同じタブで開き直したときは数えません。また、ページ下に、みんなが開けたパックの累計を表示するため、「1回引く」「10連引く」でパックを開けるたびに同サービスに接続し、パックの数を1つ増やします。どちらも、送るのは数を増やす合図だけで、所持カードなどのゲームのデータは送りません。接続の際、IPアドレスなどの接続情報がサービス側に届きます。取り扱いは同サービスのポリシーに従います。</li>
-<li><b>カードの写真・画像：</b>写真・画像のあるカードを表示すると、その画像を置いているサイト（YouTube の画像サーバー i.ytimg.com、ウィキメディア・コモンズ upload.wikimedia.org、各公式サイトなど）から画像を読み込むため、IPアドレスなどの接続情報がそれぞれのサイトに届きます。どのページから読み込んだかを伝えない設定で読み込み、ゲームのデータは送りません。取り扱いは各サイトのポリシーに従います。</li>
+<li><b>カードの写真・画像：</b>写真・画像のあるカードを表示すると、その画像を置いているサイト（YouTube の画像サーバー i.ytimg.com、ウィキメディア・コモンズ upload.wikimedia.org、𝕏 の画像サーバー pbs.twimg.com、各公式サイトなど）から画像を読み込むため、IPアドレスなどの接続情報がそれぞれのサイトに届きます。どのページから読み込んだかを伝えない設定で読み込み、ゲームのデータは送りません。取り扱いは各サイトのポリシーに従います。</li>
 <li><b>𝕏の投稿の埋め込み：</b>カードの詳細で「𝕏の投稿を表示」を押したときだけ、𝕏（platform.twitter.com）から埋め込み用のプログラムを読み込みます。押すまでは接続しません。読み込んだあとは、𝕏が接続情報や Cookie を扱うことがあります。取り扱いは𝕏のプライバシーポリシーに従います。</li>
 <li><b>公開先のサーバー：</b>本ゲームを公開しているサービス（GitHub Pages など）が、アクセスの記録（IPアドレスなど）を残すことがあります。取り扱いは各サービスのポリシーに従います。</li>
 <li><b>𝕏への共有：</b>「𝕏にポスト」を押すと𝕏の投稿画面が開きます。投稿するまで、何かが送信されることはありません。𝕏での取り扱いは𝕏のプライバシーポリシーに従います。</li>
@@ -1407,7 +1407,8 @@ function drawOne(){const x=rnd()*100;let acc=0,r='C';for(const k of RK){acc+=RAT
 function ncls(n){const l=[...n].length;return l>14?'n4':l>10?'n3':l>7?'n2':''}
 const PH=(typeof window!=='undefined'&&window.PHOTOS&&typeof window.PHOTOS==='object')?window.PHOTOS:{};
 const phOf=c=>c&&(!c.solemn||PH[c.id]&&PH[c.id].sol)&&PH[c.id]||null;
-const phURL=x=>x.t==='y'?`https://i.ytimg.com/vi/${x.v}/hqdefault.jpg`:x.u;
+const phURL=x=>x.t==='y'?`https://i.ytimg.com/vi/${x.v}/hqdefault.jpg`:x.t==='x'?x.i:x.u;
+const xImg=x=>!!x&&x.t==='x'&&/^https:\/\/pbs\.twimg\.com\//.test(x.i||'');
 const xHandle=u=>{const m=String(u||'').match(/^https:\/\/(?:x|twitter)\.com\/([A-Za-z0-9_]+)\/status\//);return m?m[1]:''};
 function xArtHTML(x){return`<div class="xa" aria-hidden="true"><div class="xh"><i>𝕏</i><b>${esc(x.n||'')}</b><small>@${esc(xHandle(x.p))}</small></div><p>${esc(x.tx||'')}</p>${x.d?`<span class="xd">${esc(ymd(x.d))}</span>`:''}</div>`}
 const ymd=d=>{const m=String(d||'').match(/^(\d{4})-(\d{2})-(\d{2})/);return m?`${m[1]}.${+m[2]}.${+m[3]}`:''};
@@ -1432,9 +1433,9 @@ function phCreditHTML(c){const x=phOf(c);if(!x)return'';
   if(x.t==='f'){const pg=safeU(x.p),lu=safeU(x.lu);
     return`<div class="phc"><h4>カードの写真について</h4><p>写真：${esc(x.a||'')}（Flickr）</p><p>ライセンス：${lu?`<a href="${esc(lu)}" target="_blank" rel="noopener">${esc(x.l||'')}</a>`:esc(x.l||'')}</p>${pg?`<p>参照：<a href="${esc(pg)}" target="_blank" rel="noopener">Flickr「${esc(x.ti||'写真のページ')}」</a></p>`:''}<p class="phn">写真は加工せず、そのまま表示しています。画像は Flickr から表示しています。</p></div>`}
   if(x.t==='x'){const pg=safeU(x.p);
-    return`<div class="phc"><h4>カードの画像について</h4><p>𝕏の投稿：${esc(x.n||'')}（@${esc(xHandle(pg))}）</p>${x.d?`<p>投稿日：${esc(ymd(x.d))}</p>`:''}<p class="phn">投稿の文章と画像の権利は、投稿したアカウントにあります。カードには投稿の文章の一部を載せ、下のボタンで𝕏の公式の埋め込みとして表示します。</p></div>`}
+    return`<div class="phc"><h4>カードの画像について</h4><p>𝕏の投稿：${esc(x.n||'')}（@${esc(xHandle(pg))}）</p>${x.d?`<p>投稿日：${esc(ymd(x.d))}</p>`:''}${xImg(x)?`<p class="phn">カードの画像は、この投稿に表示される画像です。投稿の文章と画像の権利は、投稿したアカウントにあります。画像は 𝕏 から直接表示しています。下のボタンで、投稿を𝕏の公式の埋め込みとして表示できます。</p>`:`<p class="phn">投稿の文章と画像の権利は、投稿したアカウントにあります。カードには投稿の文章の一部を載せ、下のボタンで𝕏の公式の埋め込みとして表示します。</p>`}</div>`}
   if(x.t==='o'){const pg=safeU(x.p);
-    return`<div class="phc"><h4>カードの画像について</h4><p>画像：${esc(x.s||hostOf(pg))} ${x.bg==='w'?'の公式サイトに載っているロゴ':'が紹介用に公開している画像'}</p>${pg?`<p>参照：<a href="${esc(pg)}" target="_blank" rel="noopener">${esc(hostOf(pg))}</a></p>`:''}<p class="phn">画像の権利は${esc(x.s||'それぞれの権利者')}にあります。画像は相手のサイトから直接表示しています。</p></div>`}
+    return`<div class="phc"><h4>カードの画像について</h4><p>画像：${esc(x.s||hostOf(pg))} ${x.ss?'の公式サイトのトップページの画面（'+esc(x.ss)+'に撮影）':x.kv?'の公式サイトに載っているメインビジュアル':x.bg==='w'?'の公式サイトに載っているロゴ':'が紹介用に公開している画像'}</p>${pg?`<p>参照：<a href="${esc(pg)}" target="_blank" rel="noopener">${esc(hostOf(pg))}</a></p>`:''}<p class="phn">画像の権利は${esc(x.s||'それぞれの権利者')}にあります。${x.ss?'公式サイトのトップページを撮影した画面です。':x.kv?'公式サイトの画像を縮小して載せています。':'画像は相手のサイトから直接表示しています。'}</p></div>`}
   return''}
 function xpostHTML(c){const e=PH[c.id],u=safeU(e&&(e.t==='x'?e.p:e.x));if(!u||c.solemn)return'';return`<div class="xpw"><button type="button" class="lk" data-xp="${esc(u)}">𝕏 話題になった投稿を表示</button><div class="xpe"></div></div>`}
 let xwP=null;
@@ -1448,7 +1449,7 @@ document.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest
 function cardHTML(c,o={}){
   const L=!!o.locked,ph=L?null:phOf(c),no=`No.${String(c.no).padStart(3,'0')}`,ht=c.heat!=null&&!L;
   return `<div class="card r-${c.rarity}${L?' locked':''}${o.count>1?' hc':''}${o.count>=100?' hc3':o.count>=10?' hc2':''}" data-id="${c.id}" tabindex="0" role="button" aria-label="${L?'未入手の'+c.rarity+'カード':esc(c.rarity+' '+c.name)}">
-<div class="cf"><div class="ci"><div class="art${ph?' hasph'+(ph.t==='y'?' yt':ph.t==='x'?' xp':'')+(ph.bg==='w'?' wb':''):''}">${ph?(ph.t==='x'?xArtHTML(ph):`<img class="ph" src="${esc(phURL(ph))}" alt="" loading="${o.eager?'eager':'lazy'}" decoding="async" referrerpolicy="no-referrer">`):''}<span class="em${o.locked&&c.rarity==='SEC'?' sq':c.en>1?' e'+c.en:''}" aria-hidden="true">${o.locked&&c.rarity==='SEC'?'✦':esc(c.emoji)}</span><span class="rb">${c.rarity}</span><span class="cat">${L?'？？？':esc(c.category)}</span>${ph&&ph.t==='y'?`<div class="vt" aria-hidden="true"><i>▶</i><span>${esc(ph.ti||'')}</span>${ph.d||ph.cm?`<small>${esc(ph.d?ymd(ph.d):ph.cm)}</small>`:''}</div>`:''}</div>
+<div class="cf"><div class="ci"><div class="art${ph?' hasph'+(ph.t==='y'?' yt':ph.t==='x'?(xImg(ph)?' xi':' xp'):'')+(ph.bg==='w'?' wb':''):''}">${ph?(ph.t==='x'&&!xImg(ph)?xArtHTML(ph):`<img class="ph" src="${esc(phURL(ph))}" alt="" loading="${o.eager?'eager':'lazy'}" decoding="async" referrerpolicy="no-referrer">`):''}<span class="em${o.locked&&c.rarity==='SEC'?' sq':c.en>1?' e'+c.en:''}" aria-hidden="true">${o.locked&&c.rarity==='SEC'?'✦':esc(c.emoji)}</span><span class="rb">${c.rarity}</span><span class="cat">${L?'？？？':esc(c.category)}</span>${ph&&ph.t==='y'?`<div class="vt" aria-hidden="true"><i>▶</i><span>${esc(ph.ti||'')}</span>${ph.d||ph.cm?`<small>${esc(ph.d?ymd(ph.d):ph.cm)}</small>`:''}</div>`:''}${xImg(ph)?`<div class="vt xv" aria-hidden="true"><i>𝕏</i><span>${esc(ph.n||'')}</span>${ph.d?`<small>${esc(ymd(ph.d))}</small>`:''}</div>`:''}</div>
 <div class="nm ${L?'':ncls(c.name)}">${L?'？？？':esc(c.name)}</div>
 <div class="meta"><span class="dt">${L?'📅 ？？？':'📅 '+esc(pkTxt(c.peak))}</span>${ht?`<span class="hm" title="話題度指数"><b>🔥${Number(c.heat).toFixed(1)}</b><i aria-hidden="true"><s style="width:${Math.max(2,Math.min(100,c.heat))}%"></s></i></span>`:''}</div>
 <div class="tx">${L?`<p class="sd">${c.rarity==='SEC'?'サイトのどこかに隠された特別なカード。見つけて手に入れよう。':'まだ入手していません。ガチャで引き当てよう。'}</p><p class="lkm" aria-hidden="true">？</p>`:`<p class="sd">${esc(c.short)}</p>${c.example?`<p class="exq">${esc(c.example)}</p>`:''}`}</div>
