@@ -2,11 +2,11 @@
 
 「流行語ガチャ2026」（https://holofan5.github.io/Buzzword-Gacha-2026/）のカードに載せている画像の、作者・提供者と元の画像・動画の一覧です。画像の権利は、それぞれの権利者にあります。本ゲームは個人が運営する非公式のサイトで、掲載している人物・企業・団体・作品・放送局とは関係ありません。
 
-- **YouTube の動画のサムネイル（1134枚）**：公式チャンネルなどが公開している動画のサムネイルです。著作権は、動画を制作した企業・チャンネルにあります。元の動画へのリンクと、その動画を紹介しているウェブサイト（参照）を載せています。
-- **ウィキメディア・コモンズの写真（338枚）**：自由な利用が認められている画像（CC BY、CC BY-SA、CC0、パブリックドメインなど）です。作者とライセンスを載せています。CC BY-SA の写真は同じライセンスで提供されます。
-- **公式サイトの画像（441枚）**：そのサイトがリンクの紹介用に公開している画像（OGP 画像）、公式サイトに載っているロゴ、公式サイトのトップページの画面です。権利は各サイトの運営者にあります。
+- **YouTube の動画のサムネイル（1230枚）**：公式チャンネルなどが公開している動画のサムネイルです。著作権は、動画を制作した企業・チャンネルにあります。元の動画へのリンクと、その動画を紹介しているウェブサイト（参照）を載せています。
+- **ウィキメディア・コモンズの写真（362枚）**：自由な利用が認められている画像（CC BY、CC BY-SA、CC0、パブリックドメインなど）です。作者とライセンスを載せています。CC BY-SA の写真は同じライセンスで提供されます。
+- **公式サイトの画像（463枚）**：そのサイトがリンクの紹介用に公開している画像（OGP 画像）、公式サイトに載っているロゴ、公式サイトのトップページの画面です。権利は各サイトの運営者にあります。
 - **Flickr の写真（6枚）**：作者が CC BY・CC BY-SA などで公開している写真です。作者とライセンスを載せています。CC BY-SA の写真は同じライセンスで提供されます。
-- **𝕏 の投稿の画像（240枚）**：公式アカウントの投稿に表示される画像（添付された写真、動画のプレビュー画像、リンクの画像）です。𝕏の公式の埋め込みで表示される投稿から読み取りました。権利は投稿したアカウントにあります。
+- **𝕏 の投稿の画像（268枚）**：公式アカウントの投稿に表示される画像（添付された写真、動画のプレビュー画像、リンクの画像）です。𝕏の公式の埋め込みで表示される投稿から読み取りました。権利は投稿したアカウントにあります。
 - **𝕏 の投稿（11件）**：画像のない投稿は、公式アカウントの投稿の文章の一部をカードに載せています。権利は投稿したアカウントにあります。
 
 このゲームでは、画像をこのサイトに保存せず、元のサイト（YouTube・ウィキメディア・コモンズ・Flickr・𝕏・各公式サイト）から直接表示しています。元のサイトから直接表示できない一部の公式サイトの画像と、公式サイトのトップページの画面（撮影日を記載）だけは、表示用に縮小してゲームのファイル（photos.js）に入れています。切り抜きや加工はしていません。
@@ -55,6 +55,7 @@
 | 令和のお木曳 | 紹介用に公開している画像（OGP） | 観光三重 | 権利は観光三重 | [kankomie.or.jp](https://www.kankomie.or.jp/topic/1223) |  |
 | 香取神宮 式年神幸祭 | 写真（ウィキメディア・コモンズ） | Saigen Jiro | CC0 | [File:Katori-jingu haiden shomen.JPG](https://commons.wikimedia.org/wiki/File:Katori-jingu_haiden_shomen.JPG) |  |
 | 大英博物館日本美術コレクション 百花繚乱 | 紹介用に公開している画像（OGP） | 東京都美術館 | 権利は東京都美術館 | [tobikan.jp](https://www.tobikan.jp/exhibition/2026_britishmuseum.html) |  |
+| 喧嘩独学 | YouTube の動画のサムネイル | Netflix Japan | 著作権は動画を制作した企業・チャンネル | [「喧嘩独学」本編冒頭映像 - Netflix](https://www.youtube.com/watch?v=a5EUcaR9hzo) | [youtube.com](https://www.youtube.com/@NetflixJP) |
 | 桃源暗鬼 ～日光・華厳の滝編～ | 𝕏 の投稿の画像 | TVアニメ『桃源暗鬼』公式（@tougenanki_anm） | 権利は投稿したアカウント | [投稿](https://x.com/tougenanki_anm/status/2116185859762348540) |  |
 | ホタルの嫁入り | YouTube の動画のサムネイル | 【フジテレビ】アニメ公式チャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ「ホタルの嫁入り」ノンクレジットOP映像｜iri「Period」](https://www.youtube.com/watch?v=C2xa1Yn_Nbc) | [hotaru-anime.com](https://hotaru-anime.com/movie/) |
 | パワフルプロ野球2026-2027 | 𝕏 の投稿の画像 | パワプロ・プロスピ公式（@pawapuro_pro） | 権利は投稿したアカウント | [投稿](https://x.com/pawapuro_pro/status/2064875263461388530) |  |
@@ -80,7 +81,9 @@
 | 悪役会議室 | 𝕏 の投稿の画像 | 『VIVANT 悪役会議室』【公式】（@VIVANT_AKUYAKU） | 権利は投稿したアカウント | [投稿](https://x.com/VIVANT_AKUYAKU/status/2083784251867324784) |  |
 | 麻辣湯 | 写真（ウィキメディア・コモンズ） | linan0827 | Public domain | [File:MaLaTang.JPG](https://commons.wikimedia.org/wiki/File:MaLaTang.JPG) |  |
 | 冷しカップヌードル | 𝕏 の投稿の画像 | カップヌードル（@cupnoodle_jp） | 権利は投稿したアカウント | [投稿](https://x.com/cupnoodle_jp/status/2076486773270810989) |  |
+| 背徳グルメ | 紹介用に公開している画像（OGP） | ぐるなび総研「今年の一皿」 | 権利はぐるなび総研「今年の一皿」 | [gri.gnavi.co.jp](https://gri.gnavi.co.jp/dishoftheyear/) |  |
 | トイデジ | 写真（Flickr） | G4GTi | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Flickr「Kodak Charmera」](https://www.flickr.com/photos/g4gti/54970475299/) |  |
+| 特水 | YouTube の動画のサムネイル | サントリー公式チャンネル （SUNTORY） | 著作権は動画を制作した企業・チャンネル | [サントリー特水『代謝の活性スイッチ』篇 15秒 本木雅弘 サントリーCM​](https://www.youtube.com/watch?v=Sve6ueFU7FY) | [youtube.com](https://www.youtube.com/@SuntoryGroup) |
 | デルモンテ ピュレフルーツ | 紹介用に公開している画像（OGP） | キッコーマン株式会社 | 権利はキッコーマン株式会社 | [kikkoman.co.jp](https://www.kikkoman.co.jp/delmonte/pureefruits/) |  |
 | キリングッドエール | YouTube の動画のサムネイル | キリンビール / KIRIN BEER | 著作権は動画を制作した企業・チャンネル | [キリングッドエール GOOD ALE TIMES #1 「大好評！キリングッドエール」篇](https://www.youtube.com/watch?v=o04G3pr89vA) | [kirin.co.jp](https://www.kirin.co.jp/alcohol/beer/goodale/) |
 | ローテクペットロボ | 紹介用に公開している画像（OGP） | ポケとも公式サイト | 権利はポケとも公式サイト | [poketomo.com](https://poketomo.com/) |  |
@@ -119,6 +122,7 @@
 | ビリーと魔法のはじまり | 紹介用に公開している画像（OGP） | ディズニー | 権利はディズニー | [disney.co.jp](https://www.disney.co.jp/movie/billie) |  |
 | 日産 エルグランド | YouTube の動画のサムネイル | 日産自動車株式会社 | 著作権は動画を制作した企業・チャンネル | [【中継】新型エルグランド 発売記念イベント](https://www.youtube.com/watch?v=HWkvaIr3orw) | [global.nissannews.com](https://global.nissannews.com/ja-JP/releases/260716-01-j) |
 | DOMOTO | 紹介用に公開している画像（OGP） | DOMOTO OFFICIAL SITE | 権利はDOMOTO OFFICIAL SITE | [domoto-official.com](https://domoto-official.com/) |  |
+| 旅路（天童よしみ） | YouTube の動画のサムネイル | TEICHIKU RECORDS | 著作権は動画を制作した企業・チャンネル | [天童よしみ「旅路」Music Video](https://www.youtube.com/watch?v=EeGsjrKFXOw) | [youtube.com](https://www.youtube.com/@TEICHIKURECORDS) |
 | 映画 正直不動産 | YouTube の動画のサムネイル | ソニー・ピクチャーズ 映画 | 著作権は動画を制作した企業・チャンネル | [5月15日(金)公開‼【予告60秒】映画『正直不動産』正直者は“夢”を見る!?](https://www.youtube.com/watch?v=sMvSo_nyVR0) | [walkerplus.com](https://www.walkerplus.com/article/1333393/) |
 | 君のクイズ | YouTube の動画のサムネイル | 東宝MOVIEチャンネル | 著作権は動画を制作した企業・チャンネル | [【予告】映画『君のクイズ』＜5月15日(金)公開＞](https://www.youtube.com/watch?v=5UyHXXCO2qU) | [yourownquiz.toho-movie.jp](https://yourownquiz.toho-movie.jp/) |
 | 機動警察パトレイバー EZY | YouTube の動画のサムネイル | バンダイナムコフィルムワークス チャンネル | 著作権は動画を制作した企業・チャンネル | [『機動警察パトレイバー EZY』 File 1 本予告 60秒](https://www.youtube.com/watch?v=s8Go0oEN1Qc) | [cinematoday.jp](https://www.cinematoday.jp/news/N0153960) |
@@ -165,6 +169,7 @@
 | きみ夏宵あそび2 | 公式サイトに載っているメインビジュアル | きみ夏宵あそび実行委員会 | 権利はきみ夏宵あそび実行委員会 | [maretomoie.github.io](https://maretomoie.github.io/natsuyoi/top.html) |  |
 | マイナ保険証 | YouTube の動画のサムネイル | 厚生労働省 / Ministry of Health, Labour and Welfare | 著作権は動画を制作した企業・チャンネル | [マイナ保険証の便利ポイント4つご紹介 #shorts #マイナ保険証](https://www.youtube.com/watch?v=NclEFxy3B_s) | [mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_08277.html) |
 | 君が眩しいから僕は星が見えない | YouTube の動画のサムネイル | THE FIRST TAKE | 著作権は動画を制作した企業・チャンネル | [SIX LOUNGE - 君が眩しいから僕は星が見えない / THE FIRST TAKE](https://www.youtube.com/watch?v=Jv3OMBTB0w4) | [daily.co.jp](https://www.daily.co.jp/gossip/2026/07/03/0020545408.shtml) |
+| ありふれた世界の果てに | YouTube の動画のサムネイル | ペイルダスクKaitoのチャンネル | 著作権は動画を制作した企業・チャンネル | [【YAO】MV撮影裏側で色々起きた-ありふれた世界の果てに-](https://www.youtube.com/watch?v=4heFVrN1Z40) | [youtube.com](https://www.youtube.com/@Paledusk_kaito) |
 | サカナクション山口一郎のオールナイトニッポン | 紹介用に公開している画像（OGP） | ニッポン放送 NEWS ONLINE | 権利はニッポン放送 NEWS ONLINE | [news.1242.com](https://news.1242.com/article/557962) |  |
 | 東京コミコン2026 | 𝕏 の投稿の画像 | 東京コミコン & 大阪コミコン ｜ TokyoComicCon & OsakaComicCon（@TokyoComicCon） | 権利は投稿したアカウント | [投稿](https://x.com/TokyoComicCon/status/2125877220912566279) |  |
 | AMUSEMENT EXPO 2026 | 紹介用に公開している画像（OGP） | アミューズメントエキスポ 2026 ｜ AMUSEMENT EXPO 2026 | 権利はアミューズメントエキスポ 2026 ｜ AMUSEMENT EXPO 2026 | [amusementexpo.jp](https://amusementexpo.jp/) |  |
@@ -175,6 +180,7 @@
 | いろり山賊 錦店 | 写真（ウィキメディア・コモンズ） | Sanjo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Sanzoku Nishiki Night 2023.jpg](https://commons.wikimedia.org/wiki/File:Sanzoku_Nishiki_Night_2023.jpg) |  |
 | 豊丸産業 パチンコ事業終了 | YouTube の動画のサムネイル | 【公式】豊丸チャンネル | 著作権は動画を制作した企業・チャンネル | [豊丸産業株式会社～66年の軌跡～](https://www.youtube.com/watch?v=Aap_hXfP2gQ) | [toyomaru.jp](https://www.toyomaru.jp/) |
 | 岩瀬洋志 | YouTube の動画のサムネイル | TBS公式 YouTuboo | 著作権は動画を制作した企業・チャンネル | [5分で推せるTORINNER! 岩瀬洋志率いる期間限定ボーイズグループが誕生! 2026年1月スタート 金曜ドラマ『DREAM STAGE』【TBS】](https://www.youtube.com/watch?v=liIL0pAznws) | [tbs.co.jp](https://www.tbs.co.jp/DREAMSTAGE_tbs/) |
+| MrFuji from Japan | YouTube の動画のサムネイル | MrFuji from Japan | 著作権は動画を制作した企業・チャンネル | [【海外の反応】外国人が気づいた日本語の秘密…「“人間”はなぜ“人の間”と書く？」](https://www.youtube.com/watch?v=rgEYwTgwSxo) | [youtube.com](https://www.youtube.com/@mrfujifromjapan) |
 | ブルーシー【Blue Sea】 | YouTube の動画のサムネイル | ブルーシー【Blue Sea】 | 著作権は動画を制作した企業・チャンネル | [親友に高級バッグと思わせてランチョンマットで作ったバッグプレゼントしてみた](https://www.youtube.com/watch?v=JvcbS44CtsI) | [youtube.com](https://www.youtube.com/feeds/videos.xml?channel_id=UCH2lnz_OBcVo7Y7ptU2qovg) |
 | 市岡元気 | 写真（ウィキメディア・コモンズ） | Sciencecafe | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:元気先生３.jpg](https://commons.wikimedia.org/wiki/File:%E5%85%83%E6%B0%97%E5%85%88%E7%94%9F%EF%BC%93.jpg) |  |
 | DEAR 令和&平成 ウチらの伝説プリ | 紹介用に公開している画像（OGP） | ピクトリンク（フリュー） | 権利はピクトリンク（フリュー） | [sp.pictlink.com](https://sp.pictlink.com/web/special/densetsupuri-final) |  |
@@ -205,6 +211,7 @@
 | 「壇蜜」（漫画） | 紹介用に公開している画像（OGP） | 講談社「おもしろくて、ためになる」を世界へ | 権利は講談社「おもしろくて、ためになる」を世界へ | [kodansha.co.jp](https://www.kodansha.co.jp/comic/products/0000428902) |  |
 | 邪神の弁当屋さん | 紹介用に公開している画像（OGP） | 講談社「おもしろくて、ためになる」を世界へ | 権利は講談社「おもしろくて、ためになる」を世界へ | [kodansha.co.jp](https://www.kodansha.co.jp/comic/products/0000404585) |  |
 | 大和ミュージアム再開館 | 写真（ウィキメディア・コモンズ） | Yoshio Kohara | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [File:大和ミュージアム - panoramio (10).jpg](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%92%8C%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0_-_panoramio_%2810%29.jpg) |  |
+| あすなろ男子 | YouTube の動画のサムネイル | あすなろ男子【社長は幼なじみ】 | 著作権は動画を制作した企業・チャンネル | [【賞金50万円】東京都23区を奪い合う過去一の大型企画が盛り上がりすぎた](https://www.youtube.com/watch?v=M8SJPTyCMsU) | [youtube.com](https://www.youtube.com/@asudan0804) |
 | 大谷映美里（＝LOVE） | 写真（ウィキメディア・コモンズ） | Dick Thomas Johnson | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:イコールラブ Arena Tour 2024 (54210413916) 大谷映美里.jpg](https://commons.wikimedia.org/wiki/File:%E3%82%A4%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%A9%E3%83%96_Arena_Tour_2024_%2854210413916%29_%E5%A4%A7%E8%B0%B7%E6%98%A0%E7%BE%8E%E9%87%8C.jpg) |  |
 | 前田大翔（リリイベ王子くん） | YouTube の動画のサムネイル | 前田大翔 / Taisho Maeda | 著作権は動画を制作した企業・チャンネル | [【vlog】前田大翔「リリイベ王子くん降臨～君と始めるP×P Voyage～2nd Season」密着 feat.だいちゃんねる](https://www.youtube.com/watch?v=qFYC1rJQBJ0) | [maeda-taisho.com](https://maeda-taisho.com/) |
 | 神社あゆ | 紹介用に公開している画像（OGP） | KADOKAWAオフィシャルサイト | 権利はKADOKAWAオフィシャルサイト | [kadokawa.co.jp](https://www.kadokawa.co.jp/product/322403000723/) |  |
@@ -231,6 +238,7 @@
 | トット | YouTube の動画のサムネイル | 【公式】THE SECOND 〜漫才トーナメント〜 | 著作権は動画を制作した企業・チャンネル | [THE SECOND2026 優勝記者会見](https://www.youtube.com/watch?v=HCm0mlx1Lxs) | [x.com](https://x.com/thesecond_cx/status/2055652990007271634) |
 | スガキヤ（首都圏進出） | YouTube の動画のサムネイル | tvk News Link【公式】 | 著作権は動画を制作した企業・チャンネル | [横浜市緑区に1号店 ラーメンチェーン「スガキヤ」20年ぶり関東再進出](https://www.youtube.com/watch?v=-FpdxVBzkR0) | [youtube.com](https://www.youtube.com/watch?v=-FpdxVBzkR0) |
 | 広島城天守閉城 | 写真（ウィキメディア・コモンズ） | 作者不明 | Public domain | [File:HiroshimaCastle.jpg](https://commons.wikimedia.org/wiki/File:HiroshimaCastle.jpg) |  |
+| スマホ農場 | YouTube の動画のサムネイル | 東京新聞チャンネル | 著作権は動画を制作した企業・チャンネル | [「スマホ農場」では、いったい何をしているのか…実際に自動操作するデモを撮影](https://www.youtube.com/watch?v=7yeL7x11ulw) | [tokyo-np.co.jp](https://www.tokyo-np.co.jp/article/516642) |
 | 千葉雄喜「死ぬか生きるか」 | 紹介用に公開している画像（OGP） | ジョジョの奇妙な冒険 公式ポータル | 権利はジョジョの奇妙な冒険 公式ポータル | [jojo-portal.com](https://jojo-portal.com/anime/sbr/music/ed/) |  |
 | コンビニエンスウェア | 紹介用に公開している画像（OGP） | ファミリーマート公式ウェブサイト | 権利はファミリーマート公式ウェブサイト | [family.co.jp](https://www.family.co.jp/goods/conveniencewear.html) |  |
 | 不破湊 | YouTube の動画のサムネイル | 不破 湊 / Fuwa Minato【にじさんじ】 | 著作権は動画を制作した企業・チャンネル | [【MV】一旦ステイ TONIGHT / 不破湊](https://www.youtube.com/watch?v=xbHcDKJ1vpA) | [nijisanji.jp](https://www.nijisanji.jp/talents/l/minato-fuwa) |
@@ -246,9 +254,11 @@
 | Fate/Grand Order Fes. 2026 カルデア学園祭 ～11th Anniversary～ | YouTube の動画のサムネイル | 【公式】Fate/Grand Order チャンネル | 著作権は動画を制作した企業・チャンネル | [「Fate/Grand Order」11th Anniversary Movie -Cosmos in the Lostbelt-](https://www.youtube.com/watch?v=J2S46ZZEojg) | [game.watch.impress.co.jp](https://game.watch.impress.co.jp/docs/kikaku/2129870.html) |
 | EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION | 紹介用に公開している画像（OGP） | EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION | 権利はEVANGELION:30+； 30th ANNIVERSARY OF EVANGELION | [30th.evangelion.jp](https://30th.evangelion.jp/fes) |  |
 | 北口榛花 | 写真（ウィキメディア・コモンズ） | Erik van Leeuwen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Haruka Kitaguchi Budapest 2023(2).jpg](https://commons.wikimedia.org/wiki/File:Haruka_Kitaguchi_Budapest_2023%282%29.jpg) |  |
+| 男子バレー日本代表 | 𝕏 の投稿の画像 | 公益財団法人日本バレーボール協会（@JVA_Volleyball） | 権利は投稿したアカウント | [投稿](https://x.com/JVA_Volleyball/status/2099139893364678996) |  |
 | Forza Horizon 6 | 紹介用に公開している画像（OGP） | Forza 公式サイト | 権利はForza 公式サイト | [forza.net](https://forza.net/) |  |
 | HIMEHINA | 𝕏 の投稿の画像 | Studio LaRa(ララスタ)🥕7/13武道館ライブ開催（@LaRa_km10） | 権利は投稿したアカウント | [投稿](https://x.com/LaRa_km10/status/2106757495524143446) |  |
 | Nintendo Switch Sports Resort | 紹介用に公開している画像（OGP） | 任天堂ホームページ | 権利は任天堂ホームページ | [nintendo.com](https://www.nintendo.com/jp/games/switch2/aacha/index.html) |  |
+| 副首都 | YouTube の動画のサムネイル | TBS NEWS DIG Powered by JNN | 著作権は動画を制作した企業・チャンネル | [【その差は2票…可決の瞬間】「副首都構想」具現化のための法律が参議院で可決・成立 “東京一極集中”の是正目指す 災害時に首都機能のバックアップを整備【ノーカット】（2026年7月24日）](https://www.youtube.com/watch?v=CscnLnycsB0) | [youtube.com](https://www.youtube.com/watch?v=CscnLnycsB0) |
 | 無職転生III ～異世界行ったら本気だす～ | 𝕏 の投稿の画像 | 『無職転生Ⅲ ～異世界行ったら本気だす～』TVアニメ公式（@mushokutensei_A） | 権利は投稿したアカウント | [投稿](https://x.com/mushokutensei_A/status/2072983688577446331) |  |
 | にじさんじフェス2026 | YouTube の動画のサムネイル | にじさんじ | 著作権は動画を制作した企業・チャンネル | [【Live映像】Virtual to LIVE / にじさんじ #CONCERTO_BD【Blu-ray 3/24発売！】](https://www.youtube.com/watch?v=B9ekJOkT9UE) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%81%AB%E3%81%98%E3%81%95%E3%82%93%E3%81%98%E3%83%95%E3%82%A7%E3%82%B9) |
 | League The k4sen | YouTube の動画のサムネイル | League The k4sen | 著作権は動画を制作した企業・チャンネル | [FLOWERS F4LL,CURTAIN FALLS. ｜ League The k4sen Season: Finale](https://www.youtube.com/watch?v=7Oba74XgeAk) | [youtube.com](https://www.youtube.com/watch?v=7Oba74XgeAk) |
@@ -261,15 +271,18 @@
 | ミニオンズ＆モンスターズ | 紹介用に公開している画像（OGP） | 映画『ミニオンズ＆モンスターズ』公式サイト | 権利は映画『ミニオンズ＆モンスターズ』公式サイト | [minions.jp](https://minions.jp/) |  |
 | 魔法使いの夜 | YouTube の動画のサムネイル | アニプレックス チャンネル | 著作権は動画を制作した企業・チャンネル | [『魔法使いの夜』最終予告／主題歌：supercell「夜と青」](https://www.youtube.com/watch?v=k1jyM2kSBzA) | [famitsu.com](https://www.famitsu.com/article/202609/89610) |
 | 新劇場版 銀魂 -吉原大炎上- | 紹介用に公開している画像（OGP） | 映画『新劇場版 銀魂 -吉原大炎上-』公式サイト | 権利は映画『新劇場版 銀魂 -吉原大炎上-』公式サイト | [wwws.warnerbros.co.jp](https://wwws.warnerbros.co.jp/shingintamamovie/) |  |
+| 大ゴッホ展 夜のカフェテラス | 𝕏 の投稿の画像 | 大ゴッホ展 東京展【公式】（@gvangogh_tokyo） | 権利は投稿したアカウント | [投稿](https://x.com/gvangogh_tokyo/status/2059924891118486002) |  |
 | 太秦映画村 | 写真（ウィキメディア・コモンズ） | Kotaro - User: (WT-shared) 耕太郎 at wts ウィキボヤージュ | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Toei Kyoto Studio Park.jpg](https://commons.wikimedia.org/wiki/File:Toei_Kyoto_Studio_Park.jpg) |  |
 | サンエックス パラダイス | 𝕏 の投稿の画像 | サンエックス パラダイス【公式】（@sanxparadise） | 権利は投稿したアカウント | [投稿](https://x.com/sanxparadise/status/2069587560939020471) |  |
 | 救命病棟24時 | YouTube の動画のサムネイル | フジテレビ公式 | 著作権は動画を制作した企業・チャンネル | [ついに最終回！『救命病棟24時』12月21日(月)よる9時【11話】](https://www.youtube.com/watch?v=gUHeq8PYfeM) | [fujitv.co.jp](https://www.fujitv.co.jp/kyumei24_6th/) |
 | 俺たちの箱根駅伝 | YouTube の動画のサムネイル | 日テレドラマ公式チャンネル | 著作権は動画を制作した企業・チャンネル | [特報映像初解禁！池井戸潤原作「俺たちの箱根駅伝」2026年放送予定【日テレドラマ公式】](https://www.youtube.com/watch?v=lwVT3tAr2Xw) | [crank-in.net](https://www.crank-in.net/news/186287/1) |
+| 大空港～GATE24～ | 𝕏 の投稿の画像 | 『大空港～GATE24～』木曜よる９時【公式】（@daikuukou__ex） | 権利は投稿したアカウント | [投稿](https://x.com/daikuukou__ex/status/2058276791975080013) |  |
 | シルエット（KANA-BOON） | YouTube の動画のサムネイル | KANABOONVEVO | 著作権は動画を制作した企業・チャンネル | [KANA-BOON - Silhouette](https://www.youtube.com/watch?v=dlFA0Zq1k2A) | [en.wikipedia.org](https://en.wikipedia.org/wiki/Silhouette_%28Kana-Boon_song%29) |
 | ドラゴンボール超 ビルス | YouTube の動画のサムネイル | 東映アニメーション公式YouTubeチャンネル | 著作権は動画を制作した企業・チャンネル | [アニメ『ドラゴンボール超 ビルス』超(スーパー)激闘トレーラー／2026年秋放送！](https://www.youtube.com/watch?v=sjXXTgYaer0) | [youtube.com](https://www.youtube.com/watch?v=sjXXTgYaer0) |
 | 鬼武者 Way of the Sword | YouTube の動画のサムネイル | CapcomChannel | 著作権は動画を制作した企業・チャンネル | [『鬼武者 Way of the Sword』5th トレーラー:発売日発表](https://www.youtube.com/watch?v=_047qKmLLTM) | [famitsu.com](https://www.famitsu.com/article/202606/76730) |
 | ブロックブラスト | 紹介用に公開している画像（OGP） | App Store | 権利はApp Store | [apps.apple.com](https://apps.apple.com/JP/app/id1617391485) |  |
 | トリフネ（はやぶさ2） | 紹介用に公開している画像（OGP） | JAXA はやぶさ２プロジェクト | 権利はJAXA はやぶさ２プロジェクト | [hayabusa2.jaxa.jp](https://www.hayabusa2.jaxa.jp/topics/20260705_flyby/) |  |
+| ｱｰｳ! | 𝕏 の投稿の画像 | マクドナルド（@McDonaldsJapan） | 権利は投稿したアカウント | [投稿](https://x.com/McDonaldsJapan/status/2049594573157028185) |  |
 | 壇ノ浦構文 | 写真（ウィキメディア・コモンズ） | 伝土佐光信 | Public domain | [File:AntokuTennou Engi.7&8 Dannoura Kassen.jpg](https://commons.wikimedia.org/wiki/File:AntokuTennou_Engi.7%268_Dannoura_Kassen.jpg) |  |
 | フィリピンに来なさい | 𝕏 の投稿の画像 | 柘榴シロ（@Zakuro_Shiro） | 権利は投稿したアカウント | [投稿](https://x.com/Zakuro_Shiro/status/2050908451698778564) |  |
 | 鉄鍋のジャン！ | 紹介用に公開している画像（OGP） | TVアニメ『鉄鍋のジャン！』公式サイト | 権利はTVアニメ『鉄鍋のジャン！』公式サイト | [tetsujan.com](https://tetsujan.com/) |  |
@@ -278,7 +291,9 @@
 | 幼女戦記II | YouTube の動画のサムネイル | KADOKAWAanime | 著作権は動画を制作した企業・チャンネル | [TVアニメ『幼女戦記Ⅱ』メインPV第2弾｜《2026年7月8日(水)放送開始！》](https://www.youtube.com/watch?v=kUvhvkPDvm0) | [youjo-senki.jp](https://youjo-senki.jp/) |
 | Star Fox | 紹介用に公開している画像（OGP） | 任天堂ホームページ | 権利は任天堂ホームページ | [nintendo.com](https://www.nintendo.com/jp/games/switch2/abgwa/index.html) |  |
 | Steam Machine | 紹介用に公開している画像（OGP） | Steam | 権利はSteam | [store.steampowered.com](https://store.steampowered.com/sale/steammachine) |  |
+| 雪月花（ヤングスキニー） | YouTube の動画のサムネイル | ヤングスキニー | 著作権は動画を制作した企業・チャンネル | [ヤングスキニー - 雪月花【Official Music Video】](https://www.youtube.com/watch?v=Gcvk4zcu25c) | [youtube.com](https://www.youtube.com/@yangskinny) |
 | BPM feat. KREVA（Kvi Baba） | YouTube の動画のサムネイル | Kvi Baba | 著作権は動画を制作した企業・チャンネル | [Kvi Baba / BPM feat. KREVA (Music Video)](https://www.youtube.com/watch?v=CGY-gE_e_Og) | [youtube.com](https://www.youtube.com/@KviBaba/videos) |
+| IMP. | YouTube の動画のサムネイル | IMP. OFFICIAL | 著作権は動画を制作した企業・チャンネル | [IMP. – Period (Official Music Video)](https://www.youtube.com/watch?v=sIsWvrJQhMw) | [youtube.com](https://www.youtube.com/@_7mp_official_) |
 | 産声（Mr.Children） | YouTube の動画のサムネイル | Mr.Children Official Channel | 著作権は動画を制作した企業・チャンネル | [Mr.Children「産声」MUSIC VIDEO](https://www.youtube.com/watch?v=Yy94N8JUdEI) | [mrchildren.jp](https://www.mrchildren.jp/video/) |
 | 棚橋弘至引退 | 写真（ウィキメディア・コモンズ） | ハイエナジー | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:20231104-tanahashi.jpg](https://commons.wikimedia.org/wiki/File:20231104-tanahashi.jpg) |  |
 | 銀河の一票 | 𝕏 の投稿の画像 | 【月10ドラマ】『銀河の一票』公式（@gingaippyou） | 権利は投稿したアカウント | [投稿](https://x.com/gingaippyou/status/2033543809422737444) |  |
@@ -299,6 +314,8 @@
 | クエスチョン | YouTube の動画のサムネイル | meiyo | 著作権は動画を制作した企業・チャンネル | [【meiyo】クエスチョン【MV】](https://www.youtube.com/watch?v=TtAgxS48tyg) | [youtube.com](https://www.youtube.com/@meiyo_music) |
 | エアロピクルス | YouTube の動画のサムネイル | コメアニメ | 著作権は動画を制作した企業・チャンネル | [エアロピクルス｜Aeropickles](https://www.youtube.com/watch?v=YM_YU8HVpWM) | [youtube.com](https://www.youtube.com/@komeanime/videos) |
 | HOT LIMIT | YouTube の動画のサムネイル | T.M.Revolution | 著作権は動画を制作した企業・チャンネル | [T.M.Revolution - HOT LIMIT (「第77回NHK紅白歌合戦」歌唱曲)｜Official Music Video](https://www.youtube.com/watch?v=vBmU5v2EyxM) | [youtube.com](https://www.youtube.com/watch?v=vBmU5v2EyxM) |
+| MONTAGEM KOE | YouTube の動画のサムネイル | BellyJay - Topic | 著作権は動画を制作した企業・チャンネル | [MONTAGEM KOE](https://www.youtube.com/watch?v=uTOmWWqUD2c) | [youtube.com](https://www.youtube.com/channel/UCKSN_vWFNUo4AM5DnU7sFdg) |
+| NO BATIDÃO | YouTube の動画のサムネイル | ZXKAI - Topic | 著作権は動画を制作した企業・チャンネル | [NO BATIDÃO](https://www.youtube.com/watch?v=ZB0amc1TZ3Y) | [music.youtube.com](https://music.youtube.com/channel/UCDx-HqH50Z2wks1xClUeD-Q) |
 | AIスマートグラス | 写真（ウィキメディア・コモンズ） | CCadio | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Ray-Ban Meta Gen 1 smart glasses with charging case.jpg](https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg) |  |
 | BeReal | 紹介用に公開している画像（OGP） | BeReal | 権利はBeReal | [bereal.com](https://bereal.com/) |  |
 | プロジェクト4 | YouTube の動画のサムネイル | Mrs. GREEN APPLE | 著作権は動画を制作した企業・チャンネル | [Mrs. GREEN APPLE「プロジェクト4」Official Music Video](https://www.youtube.com/watch?v=Rmskp6rQxF8) | [youtube.com](https://www.youtube.com/feeds/videos.xml?channel_id=UCpFgmZm65yOU5X-hmWkWjuw) |
@@ -309,6 +326,7 @@
 | MARVEL Tōkon: Fighting Souls | YouTube の動画のサムネイル | PlayStation Japan | 著作権は動画を制作した企業・チャンネル | [『MARVEL Tōkon: Fighting Souls』ローンチトレーラー](https://www.youtube.com/watch?v=2sXxUOqoAGA) | [playstation.com](https://www.playstation.com/ja-jp/games/marvel-tokon-fighting-souls/) |
 | BUMP OF CHICKEN（結成30周年） | 写真（ウィキメディア・コモンズ） | Space Shower Network. | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [File:BUMPOFCHICKEN spaceshower.jpg](https://commons.wikimedia.org/wiki/File:BUMPOFCHICKEN_spaceshower.jpg) |  |
 | 大阪松竹座 閉館 | 写真（ウィキメディア・コモンズ） | Mr.ちゅらさん | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Shochikuza 2020-09.jpg](https://commons.wikimedia.org/wiki/File:Shochikuza_2020-09.jpg) |  |
+| Too Good To Go | 𝕏 の投稿の画像 | Too Good To Go Japan【公式】（@toogoodtogo_jp） | 権利は投稿したアカウント | [投稿](https://x.com/toogoodtogo_jp/status/2016396827646665075) |  |
 | トヨタ売上高50兆円 | YouTube の動画のサムネイル | TBS NEWS DIG Powered by JNN | 著作権は動画を制作した企業・チャンネル | [トヨタ自動車 日本企業初の売上高50兆円を突破 中東情勢の影響などで今年度は22％減益予想 2025年度決算｜TBS NEWS DIG](https://www.youtube.com/watch?v=rXfydIq4gfM) | [youtube.com](https://www.youtube.com/watch?v=rXfydIq4gfM) |
 | 工藤公康 | 写真（ウィキメディア・コモンズ） | えすぱにぃ | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:工藤監督.jpg](https://commons.wikimedia.org/wiki/File:%E5%B7%A5%E8%97%A4%E7%9B%A3%E7%9D%A3.jpg) |  |
 | 最終楽章 響け！ユーフォニアム | YouTube の動画のサムネイル | 京アニチャンネル | 著作権は動画を制作した企業・チャンネル | [『最終楽章 響け！ユーフォニアム』後編 本予告【2026年9月11日 ROADSHOW】](https://www.youtube.com/watch?v=ynf-VjW-U4A) | [anime-eupho.com](https://anime-eupho.com/) |
@@ -355,6 +373,7 @@
 | グルーヴコースター15周年 | 紹介用に公開している画像（OGP） | GROOVE COASTER公式サイト | 権利はGROOVE COASTER公式サイト | [groovecoaster.com](https://groovecoaster.com/15th-anniversary/index.html) |  |
 | Crowxis | YouTube の動画のサムネイル | Crowxis Channel【クロウシス】 | 著作権は動画を制作した企業・チャンネル | [Brand2026](https://www.youtube.com/watch?v=UJ56l53noCk) | [crowxis.com](https://www.crowxis.com/) |
 | AKATSUKI JAPAN | 写真（ウィキメディア・コモンズ） | User:STB-1 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Japan basketball national team 20100725.jpg](https://commons.wikimedia.org/wiki/File:Japan_basketball_national_team_20100725.jpg) |  |
+| 3週連続 夏はジブリ!! | 𝕏 の投稿の画像 | アンク＠金曜ロードショー公式（@kinro_ntv） | 権利は投稿したアカウント | [投稿](https://x.com/kinro_ntv/status/2077860831354843500) |  |
 | 伊能幸輝 | 𝕏 の投稿（文章を掲載） | 伊能幸輝（@koki0204ino） | 権利は投稿したアカウント | [投稿](https://x.com/koki0204ino/status/2093174456978137432) |  |
 | サーティワン×原神 コラボ | 𝕏 の投稿（文章を掲載） | サーティワン アイスクリーム（@BR31_Icecream） | 権利は投稿したアカウント | [投稿](https://x.com/BR31_Icecream/status/2083180880676462986) |  |
 | 月曜マン | 紹介用に公開している画像（OGP） | めざましmedia | 権利はめざましmedia | [mezamashi.media](https://mezamashi.media/articles/-/139296) |  |
@@ -366,12 +385,15 @@
 | 愛くださいませチャレンジ | YouTube の動画のサムネイル | THE FIRST TAKE | 著作権は動画を制作した企業・チャンネル | [≠ME - 愛くださいませ / THE FIRST TAKE](https://www.youtube.com/watch?v=TKwquEKR6zU) | [thefirsttimes.jp](https://www.thefirsttimes.jp/?p=856214) |
 | アロハの大移動（アロハ爆走） | YouTube の動画のサムネイル | 超チューバー | 著作権は動画を制作した企業・チャンネル | [超特急「ガチ夢中！」Dance Practice](https://www.youtube.com/watch?v=CHEyI4721YE) | [thefirsttimes.jp](https://www.thefirsttimes.jp/?p=831525) |
 | ダンシンオドッテバイラリンケラムブジグレフショーキス | YouTube の動画のサムネイル | KAWAII LAB. | 著作権は動画を制作した企業・チャンネル | [【MV Teaser】SWEET STEADY『SWEET STEP』](https://www.youtube.com/watch?v=z9AYb1V-Zjc) | [zaikei.co.jp](https://zaikei.co.jp/releases/3303464/) |
+| zeta | 紹介用に公開している画像（OGP） | zeta | 権利はzeta | [zeta-ai.io](https://zeta-ai.io/ja) |  |
 | Switch2値上げ | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [Nintendo Switch 2 予告映像](https://www.youtube.com/watch?v=S1CbhpKC6SE) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/Nintendo_Switch_2) |
+| iPhone 7 | 写真（ウィキメディア・コモンズ） | MacRepairDundee.co.uk (see notes below) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:IPhone 7 - A1778 Rose Gold - Back Right - White BG with shadow.jpg](https://commons.wikimedia.org/wiki/File:IPhone_7_-_A1778_Rose_Gold_-_Back_Right_-_White_BG_with_shadow.jpg) |  |
 | トンツカタンタン | 紹介用に公開している画像（OGP） | クレイジーウォウウォ!! 公式サイト | 権利はクレイジーウォウウォ!! 公式サイト | [crazywowow.com](https://crazywowow.com/discography/detail/6899/) |  |
 | AKB48 THREE CONCEPTS LIVE | 紹介用に公開している画像（OGP） | AKB48 THREE CONCEPTS LIVE in K-Arena Yokohama | 権利はAKB48 THREE CONCEPTS LIVE in K-Arena Yokohama | [akb48.co.jp](https://www.akb48.co.jp/lp/akb3concon/) |  |
 | X VORDER RUNWAY | YouTube の動画のサムネイル | X VORDER RUNWAY | 著作権は動画を制作した企業・チャンネル | [X VORDER RUNWAY｜Key Visual PV](https://www.youtube.com/watch?v=x49epspvvgA) | [xvorder-runway.com](https://xvorder-runway.com/) |
 | おでかけホロライブ | 紹介用に公開している画像（OGP） | TVアニメ『おでかけホロライブ』公式サイト | 権利はTVアニメ『おでかけホロライブ』公式サイト | [odeholo.com](https://odeholo.com/) |  |
 | にじさんじ学院24時 | YouTube の動画のサムネイル | にじさんじ | 著作権は動画を制作した企業・チャンネル | [【今年も開催】にじさんじ学院24時 最強クラス決定戦 IN 体育祭 告知映像](https://www.youtube.com/watch?v=aaqfLbPxdpY) | [youtube.com](https://www.youtube.com/watch?v=aaqfLbPxdpY) |
+| VCR RUST | 𝕏 の投稿の画像 | VAULTROOM（@room_vault） | 権利は投稿したアカウント | [投稿](https://x.com/room_vault/status/2078406913918980413) |  |
 | 雀魂×葬送のフリーレン コラボ | 𝕏 の投稿の画像 | 【公式】雀魂-じゃんたま-（@MahjongSoul_JP） | 権利は投稿したアカウント | [投稿](https://x.com/MahjongSoul_JP/status/2115639764237869438) |  |
 | 『君の名は。』公開10周年 | 𝕏 の投稿の画像 | KADOKAWAさん＠本の情報（@kadokawa_san） | 権利は投稿したアカウント | [投稿](https://x.com/kadokawa_san/status/2092158788656885967) |  |
 | プロジェクトセカイ 6th Anniversary 感謝祭 | 紹介用に公開している画像（OGP） | プロジェクトセカイ | 権利はプロジェクトセカイ | [pjsekai.sega.jp](https://pjsekai.sega.jp/6thanniversarythanksfestival/index.html) |  |
@@ -386,6 +408,7 @@
 | ビリヤニ | 写真（ウィキメディア・コモンズ） | Karan Verma | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [File:India food.jpg](https://commons.wikimedia.org/wiki/File:India_food.jpg) |  |
 | 文字ブレード | 紹介用に公開している画像（OGP） | 文字ブレード | 権利は文字ブレード | [tsukuruum.pages.dev](https://tsukuruum.pages.dev/games/moji-blade/) |  |
 | イコールアース図法 | 𝕏 の投稿の画像 | UN News（@UN_News_Centre） | 権利は投稿したアカウント | [投稿](https://x.com/UN_News_Centre/status/2095906311279919569) |  |
+| ꉂ🤣𐤔𐤔 | 紹介用に公開している画像（OGP） | Simeji | 権利はSimeji | [simeji.me](https://simeji.me/blog/news/trend-awards-2026) |  |
 | コリラックマ | 紹介用に公開している画像（OGP） | サンエックス | 権利はサンエックス | [san-x.co.jp](https://www.san-x.co.jp/rilakkuma/) |  |
 | ピングー | 紹介用に公開している画像（OGP） | 可愛いだけじゃない！？ピングー展 公式 | 権利は可愛いだけじゃない！？ピングー展 公式 | [pingu-exhibit26.jp](https://pingu-exhibit26.jp/) |  |
 | 規律の遵守 | 紹介用に公開している画像（OGP） | TBSテレビ | 権利はTBSテレビ | [tbs.co.jp](https://www.tbs.co.jp/VIVANT_tbs/) |  |
@@ -398,6 +421,8 @@
 | USJ25周年 | YouTube の動画のサムネイル | ユニバーサルスタジオジャパン公式チャンネル | 著作権は動画を制作した企業・チャンネル | [いよいよフィナーレ！USJの25周年パレード魅力3選！#USJ #NOLIMIT #Shorts](https://www.youtube.com/watch?v=oWpkN-CPzR0) | [youtube.com](https://www.youtube.com/feeds/videos.xml?channel_id=UCToEZQ8r1X_mVYH6wSpKi5A) |
 | TAKANAWA GATEWAY CITY | 写真（ウィキメディア・コモンズ） | Akonnchiroll | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Takanawa Gateway City, Minato.jpg](https://commons.wikimedia.org/wiki/File:Takanawa_Gateway_City,_Minato.jpg) |  |
 | OITOMA | YouTube の動画のサムネイル | 大森元貴 / Motoki Ohmori | 著作権は動画を制作した企業・チャンネル | [Motoki Ohmori – 「0.2mm」Official MV](https://www.youtube.com/watch?v=eCfCZdWjGXg) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/OITOMA) |
+| 青山学院大学（箱根駅伝） | 𝕏 の投稿の画像 | 青山学院大学（@AoyamaGakuinU） | 権利は投稿したアカウント | [投稿](https://x.com/AoyamaGakuinU/status/2007329576368660954) |  |
+| 彼氏のお金で行っちゃうバリ | YouTube の動画のサムネイル | Natchan Montana | 著作権は動画を制作した企業・チャンネル | [Natchan Montana - BALI (Official Audio)](https://www.youtube.com/watch?v=WcM2ddQhpnY) | [youtube.com](https://www.youtube.com/@natchanmontana) |
 | ループザルーム | YouTube の動画のサムネイル | ルシノ / rusino | 著作権は動画を制作した企業・チャンネル | [ループザルーム feat. 初音ミク / "Looping the Rooms" ft. Hatsune Miku](https://www.youtube.com/watch?v=icBDYkfxpMs) | [nicovideo.jp](https://www.nicovideo.jp/watch/sm45739389) |
 | 処刑拍手 | YouTube の動画のサムネイル | TRAP CHICK 트랩칙 | 著作権は動画を制作した企業・チャンネル | [처형박수 (Execution Clap) / 카사네 테토](https://www.youtube.com/watch?v=YcxhmHEykPg) | [nicovideo.jp](https://www.nicovideo.jp/watch/sm45964915) |
 | おケツブンブンフェスティバル | YouTube の動画のサムネイル | ジョー・力一 Joe Rikiichi | 著作権は動画を制作した企業・チャンネル | [【MV】OBF / ジョー・力一【にじさんじ】](https://www.youtube.com/watch?v=SfjSTlEHCSg) | [youtube.com](https://www.youtube.com/@JoeRikiichi/videos) |
@@ -412,11 +437,13 @@
 | 笑点60周年 | 紹介用に公開している画像（OGP） | 日本テレビ | 権利は日本テレビ | [ntv.co.jp](https://www.ntv.co.jp/sho-ten/) |  |
 | 東京ドリームパーク | 写真（ウィキメディア・コモンズ） | Souka Kinmei | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:TOKYO DREAM PARK.jpg](https://commons.wikimedia.org/wiki/File:TOKYO_DREAM_PARK.jpg) |  |
 | 半分姉弟 | 紹介用に公開している画像（OGP） | to-ti.in | 権利はto-ti.in | [to-ti.in](https://to-ti.in/product/hanbun_kyodai) |  |
+| 東京ディズニーシー25周年 | YouTube の動画のサムネイル | 東京ディズニーリゾート公式/TokyoDisneyResortOfficial | 著作権は動画を制作した企業・チャンネル | [【公式】東京ディズニーシー25周年“スパークリング・ジュビリー”｜東京ディズニーシー／Tokyo DisneySea](https://www.youtube.com/watch?v=iBhEDZ-GkIs) | [youtube.com](https://www.youtube.com/@TDRofficialchannel) |
 | 大の里 | 写真（ウィキメディア・コモンズ） | Nigtknjetssnmc182 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Oonosato7.jpg](https://commons.wikimedia.org/wiki/File:Oonosato7.jpg) |  |
 | 私がビーバーになる時 | YouTube の動画のサムネイル | ディズニー・スタジオ公式 | 著作権は動画を制作した企業・チャンネル | [「私がビーバーになる時」日本版本予告｜キュートなクセありビーバーズと挑む“重大ミッション”とは⁉｜3月13日（金）劇場公開！](https://www.youtube.com/watch?v=MvQxtx65D2o) | [press.moviewalker.jp](https://press.moviewalker.jp/news/article/1324969/) |
 | JAPANローミング | YouTube の動画のサムネイル | 一般社団法人 電気通信事業者協会 | 著作権は動画を制作した企業・チャンネル | [非常時の通信を支える「JAPANローミング™」](https://www.youtube.com/watch?v=zsneKf80S_w) | [tca.or.jp](https://www.tca.or.jp/information/japan-roaming.html) |
 | ぱわーオブらぶ（FRUITS ZIPPER） | 紹介用に公開している画像（OGP） | ASOBISYSTEM Co., Ltd. ｜ アソビシステム株式会社 | 権利はASOBISYSTEM Co., Ltd. ｜ アソビシステム株式会社 | [asobisystem.com](https://asobisystem.com/news/73166/) |  |
 | 警戒レベル5 | 写真（ウィキメディア・コモンズ） | 内閣府 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Table of Information equivalent to Alert Level of Japan as of June 2026.png](https://commons.wikimedia.org/wiki/File:Table_of_Information_equivalent_to_Alert_Level_of_Japan_as_of_June_2026.png) |  |
+| ブロッコリー（指定野菜） | 写真（ウィキメディア・コモンズ） | cyclonebill from Copenhagen, Denmark | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [File:Broccoli (4690879117).jpg](https://commons.wikimedia.org/wiki/File:Broccoli_%284690879117%29.jpg) |  |
 | 変な地図 | 𝕏 の投稿の画像 | 雨穴（@uketsuHAKONIWA） | 権利は投稿したアカウント | [投稿](https://x.com/uketsuHAKONIWA/status/1968244880532226153) |  |
 | サードーガーシーマ（けえ【島育ち】） | YouTube の動画のサムネイル | けえ【島育ち】 | 著作権は動画を制作した企業・チャンネル | [サドガシマダンス【ダンス練習ver.】](https://www.youtube.com/watch?v=IEnRqhmHlcI) | [youtube.com](https://www.youtube.com/watch?v=IEnRqhmHlcI) |
 | 今村聖奈 | 写真（ウィキメディア・コモンズ） | nakashi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Seina Imamura 87th Oaks.jpg](https://commons.wikimedia.org/wiki/File:Seina_Imamura_87th_Oaks.jpg) |  |
@@ -453,9 +480,11 @@
 | 汝、星のごとく | YouTube の動画のサムネイル | 東宝MOVIEチャンネル | 著作権は動画を制作した企業・チャンネル | [主題歌はRADWIMPS「夕星-ゆうづつ-」｜『汝、星のごとく』予告②【10月9日(金)公開】](https://www.youtube.com/watch?v=PoMq1TVEj-k) | [nanji.toho-movie.jp](https://nanji.toho-movie.jp/) |
 | 東京湾大華火祭 | 紹介用に公開している画像（OGP） | 港区 | 権利は港区 | [city.minato.tokyo.jp](https://www.city.minato.tokyo.jp/chiikishinkou/hanabi.html) |  |
 | F1日本グランプリ2026 | 紹介用に公開している画像（OGP） | Formula 1 公式サイト | 権利はFormula 1 公式サイト | [formula1.com](https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-japan-2026.7ljwEx0ZL2qA0lytKAwXLI) |  |
+| TVer | 紹介用に公開している画像（OGP） | 株式会社TVer | 権利は株式会社TVer | [tver.co.jp](https://tver.co.jp/news/tver_MUB5000) |  |
 | Aぇ! group | YouTube の動画のサムネイル | Aぇ! group | 著作権は動画を制作した企業・チャンネル | [Aぇ! group 「Emotion」MV Teaser](https://www.youtube.com/watch?v=MCTWU6JWOk0) | [youtube.com](https://www.youtube.com/watch?v=MCTWU6JWOk0) |
 | 999号室 | 紹介用に公開している画像（OGP） | マンガペディア | 権利はマンガペディア | [mangapedia.com](https://mangapedia.com/999%E5%8F%B7%E5%AE%A4-0r77j7y3u) |  |
 | 魔法騎士レイアース | YouTube の動画のサムネイル | TMSアニメ公式チャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ『魔法騎士レイアース』メインPV第2弾/10月7日(水)より連続2クールで放送！](https://www.youtube.com/watch?v=67GqhfLw3ys) | [youtube.com](https://www.youtube.com/watch?v=67GqhfLw3ys) |
+| Talent-タレント- | 𝕏 の投稿の画像 | ココハナ編集部 2月号発売中（@Cocohana_manga） | 権利は投稿したアカウント | [投稿](https://x.com/Cocohana_manga/status/2027214674849407197) |  |
 | これ毒かも | YouTube の動画のサムネイル | ジェラードンチャンネル | 著作権は動画を制作した企業・チャンネル | [これ毒かも！ #間に合え! #ジェラードン #コント #知らんうちにミームになってる #元ネタ](https://www.youtube.com/watch?v=vRAwUkdL_7Q) | [youtube.com](https://www.youtube.com/feeds/videos.xml?channel_id=UCRaaCxSF8nEpfG3ZHesXKxw) |
 | 転生したらスライムだった件 第4期 | YouTube の動画のサムネイル | isekai channel @バンダイナムコフィルムワークス | 著作権は動画を制作した企業・チャンネル | [TVアニメ『転生したらスライムだった件 第4期』PV第1弾 【2026年4月3日より放送開始！】](https://www.youtube.com/watch?v=HXB7PyEP_BA) | [ten-sura.com](https://www.ten-sura.com/anime/tensura/movie) |
 | ファイアーエムブレム 万紫千紅 | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [ファイアーエムブレム 万紫千紅 Direct 2026.8.4](https://www.youtube.com/watch?v=GH-_acXNfk0) | [youtube.com](https://www.youtube.com/watch?v=GH-_acXNfk0) |
@@ -529,13 +558,16 @@
 | The Game Awards 2026 | YouTube の動画のサムネイル | thegameawards | 著作権は動画を制作した企業・チャンネル | [Big Walk Wins Games For Impact at The Game Awards 2026](https://www.youtube.com/watch?v=0uMxbEBfU-E) | [youtube.com](https://www.youtube.com/watch?v=0uMxbEBfU-E) |
 | Shadowverse サービス終了 | 紹介用に公開している画像（OGP） | Shadowverse 公式サイト（Cygames） | 権利はShadowverse 公式サイト（Cygames） | [shadowverse.jp](https://shadowverse.jp/) |  |
 | CRカップ Apex Legends | YouTube の動画のサムネイル | Crazy Raccoon | 著作権は動画を制作した企業・チャンネル | [第11回 Crazy Raccoon Cup Apex Legends](https://www.youtube.com/watch?v=wNI8unx9a2Y) | [youtube.com](https://www.youtube.com/watch?v=wNI8unx9a2Y) |
+| ストグラ | 紹介用に公開している画像（OGP） | ストグラ公式サイト | 権利はストグラ公式サイト | [stgr.life](https://stgr.life/) |  |
 | 京都 再現行列 | 紹介用に公開している画像（OGP） | 京都観光Navi（京都市公式） | 権利は京都観光Navi（京都市公式） | [ja.kyoto.travel](https://ja.kyoto.travel/event/single.php?event_id=14730) |  |
 | 甲斐田晴・ローレン・イロアス・叶 東京国際フォーラム公演 | 𝕏 の投稿の画像 | にじさんじ公式🌈🕒（@nijisanji_app） | 権利は投稿したアカウント | [投稿](https://x.com/nijisanji_app/status/2013597664563372285) |  |
 | ホロスターズ卒業 | 𝕏 の投稿の画像 | ホロスターズ【公式】 HOLOSTARS / UPROAR!!（@holostarstv） | 権利は投稿したアカウント | [投稿](https://x.com/holostarstv/status/2059167927602118795) |  |
 | 宝鐘マリン7周年 | YouTube の動画のサムネイル | Marine Ch. 宝鐘マリン hololive3期生 | 著作権は動画を制作した企業・チャンネル | [【水着新衣装お披露目!!】#宝鐘マリン7周年3DLIVE【ホロライブ/宝鐘マリン】](https://www.youtube.com/watch?v=qp1bA1A5bTQ) | [kai-you.net](https://kai-you.net/article/96233) |
 | Worlds 2026 | YouTube の動画のサムネイル | LoL Esports JP | 著作権は動画を制作した企業・チャンネル | [［JP］ GEN vs BLG ｜ Worlds 2026 Finals](https://www.youtube.com/watch?v=Ecp_LXBCDJo) | [youtube.com](https://www.youtube.com/watch?v=Ecp_LXBCDJo) |
 | T1 | 𝕏 の投稿の画像 | T1 LoL（@T1LoL） | 権利は投稿したアカウント | [投稿](https://x.com/T1LoL/status/2119606365819691347) |  |
+| クリスティアーノ・ロナウド VS ルカ・モドリッチ | YouTube の動画のサムネイル | FIFA | 著作権は動画を制作した企業・チャンネル | [Highlights ｜ Portugal 2-1 Croatia ｜ FIFA World Cup 2026™](https://www.youtube.com/watch?v=jxU1VT5YXXE) | [youtube.com](https://www.youtube.com/@fifa) |
 | 劇場版 俺だけレベルアップな件 -Beyond the System- | 𝕏 の投稿の画像 | Solo Leveling（@sololeveling_en） | 権利は投稿したアカウント | [投稿](https://x.com/sololeveling_en/status/2073160742845530304) |  |
+| 超かぐや姫！×富士市 | 𝕏 の投稿の画像 | 富士市（@Fujishi_jp） | 権利は投稿したアカウント | [投稿](https://x.com/Fujishi_jp/status/2014609046729584703) |  |
 | 冷たくて青い、夏が来た。 | 紹介用に公開している画像（OGP） | 株式会社ロッテ（プレスリリース） | 権利は株式会社ロッテ（プレスリリース） | [prtimes.jp](https://prtimes.jp/main/html/rd/p/000000087.000086324.html) |  |
 | たくろう万博 | YouTube の動画のサムネイル | お笑い芸人のたくろうチャンネル | 著作権は動画を制作した企業・チャンネル | [【感涙】大合唱！Runny Noizeさんにたくろう万博のテーマングを作ってもらったので、泣いて、かわいい後輩だと思ってもらおう！](https://www.youtube.com/watch?v=-hzzSe-ebos) | [takuro-expo.com](https://takuro-expo.com/) |
 | 丸亀製麺 | YouTube の動画のサムネイル | 丸亀製麺 | 著作権は動画を制作した企業・チャンネル | [丸亀製麺「自分で仕上げた一杯が、一番うまい。」上戸彩篇](https://www.youtube.com/watch?v=2nw2JrVZ1jM) | [youtube.com](https://www.youtube.com/watch?v=2nw2JrVZ1jM) |
@@ -545,10 +577,12 @@
 | 自動運転タクシー | 紹介用に公開している画像（OGP） | Waymo | 権利はWaymo | [waymo.com](https://waymo.com/blog/2026/09/opening-tokyo-in-2027-with-nihon-kotsu-go/) |  |
 | さくらみこ8周年 | YouTube の動画のサムネイル | Miko Ch. さくらみこ | 著作権は動画を制作した企業・チャンネル | [【 3D 】８周年記念🌸みこち密告⁉超❣重大発表だにぇ～～～‼【#みこち超重大発表】](https://www.youtube.com/watch?v=L5K85bMDymA) | [kai-you.net](https://kai-you.net/article/96148) |
 | バレーボールネーションズリーグ | YouTube の動画のサムネイル | Volleyball World | 著作権は動画を制作した企業・チャンネル | [France 🇫🇷 vs. Japan 🇯🇵 ｜ VNL 2026 ｜ Full Match - Week 1](https://www.youtube.com/watch?v=20qpJDHhQ7U) | [youtube.com](https://www.youtube.com/watch?v=20qpJDHhQ7U) |
+| テレビ×ミセス | YouTube の動画のサムネイル | TBS公式 YouTuboo | 著作権は動画を制作した企業・チャンネル | [『テレビ×ミセス』4/6(月) ミセスのレギュラー冠番組スタート！“テレビとミセスが本気でコラボ”する新バラエティ爆誕!!【TBS】](https://www.youtube.com/watch?v=Oig5QdeG-GU) | [youtube.com](https://www.youtube.com/@tbspr) |
 | ゆずソフトソングフェス2026 | 紹介用に公開している画像（OGP） | ゆずソフト | 権利はゆずソフト | [yuzu-soft.com](https://www.yuzu-soft.com/live2026/index.html) |  |
 | 毒うさぎ | YouTube の動画のサムネイル | トラベル Watch | 著作権は動画を制作した企業・チャンネル | [Suica新キャラクター、津田健次郎が原案者の想いを読み上げる](https://www.youtube.com/watch?v=vMDqRQfpKpk) | [travel.watch.impress.co.jp](https://travel.watch.impress.co.jp/docs/news/2157435.html) |
 | そのナゾ！キュアット解決！ | 𝕏 の投稿の画像 | プリキュア「名探偵プリキュア！」公式（@TVanime_precure） | 権利は投稿したアカウント | [投稿](https://x.com/TVanime_precure/status/2037839615986688470) |  |
 | お前を消す方法 | 𝕏 の投稿の画像 | Windows_Japan（@Windows_Japan） | 権利は投稿したアカウント | [投稿](https://x.com/Windows_Japan/status/2047122127648669867) |  |
+| レアアース | 写真（ウィキメディア・コモンズ） | Peggy Greb, US department of agriculture | Public domain | [File:Rareearthoxides.jpg](https://commons.wikimedia.org/wiki/File:Rareearthoxides.jpg) |  |
 | 黄泉のツガイ | YouTube の動画のサムネイル | アニプレックス チャンネル | 著作権は動画を制作した企業・チャンネル | [【メインPV】TVアニメ「黄泉のツガイ」4月4日(土)23時30分より連続2クール放送決定！](https://www.youtube.com/watch?v=XCyj9KKKjUI) | [youtube.com](https://www.youtube.com/watch?v=XCyj9KKKjUI) |
 | 勇者刑に処す | YouTube の動画のサムネイル | KADOKAWAanime | 著作権は動画を制作した企業・チャンネル | [TVアニメ『勇者刑に処す』第2期制作決定PV](https://www.youtube.com/watch?v=ODTx1GDqQ_U) | [youtube.com](https://www.youtube.com/watch?v=ODTx1GDqQ_U) |
 | 正反対な君と僕 | YouTube の動画のサムネイル | SHOCHIKU animeチャンネル【公式】 | 著作権は動画を制作した企業・チャンネル | [TVアニメ「正反対な君と僕」PV第3弾](https://www.youtube.com/watch?v=VD7gCZicpoE) | [youtube.com](https://www.youtube.com/watch?v=VD7gCZicpoE) |
@@ -565,6 +599,7 @@
 | 私に嘘はつかないで～！ | YouTube の動画のサムネイル | TBS公式 YouTuboo | 著作権は動画を制作した企業・チャンネル | [7月26日スタート！日曜劇場『VIVANT』【TBS】](https://www.youtube.com/watch?v=GnCtxM-gsPQ) | [youtube.com](https://www.youtube.com/watch?v=GnCtxM-gsPQ) |
 | 上海蟹ダンス | YouTube の動画のサムネイル | くるり | 著作権は動画を制作した企業・チャンネル | [くるり - 琥珀色の街、上海蟹の朝](https://www.youtube.com/watch?v=NyddMMiViZc) | [youtube.com](https://www.youtube.com/watch?v=NyddMMiViZc) |
 | Bumpy（ラウールのダンスチーム） | 写真（ウィキメディア・コモンズ） | Johnny & Associates, Inc. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Raul Snow Man.jpg](https://commons.wikimedia.org/wiki/File:Raul_Snow_Man.jpg) |  |
+| ウンパルンパ | 𝕏 の投稿の画像 | TikTok Japan【公式】ティックトック（@tiktok_japan） | 権利は投稿したアカウント | [投稿](https://x.com/tiktok_japan/status/2129864444549448024) |  |
 | ATEEZ「BAD」 | YouTube の動画のサムネイル | KQ ENTERTAINMENT | 著作権は動画を制作した企業・チャンネル | [ATEEZ(에이티즈) - 'BAD' Official MV](https://www.youtube.com/watch?v=-q_S27LbNKU) | [billboard.com.br](https://billboard.com.br/ateez-golden-hour-part-5-mv/) |
 | ILLIT「It's Me」 | YouTube の動画のサムネイル | HYBE LABELS | 著作権は動画を制作した企業・チャンネル | [ILLIT (아일릿) ‘It’s Me’ Official MV](https://www.youtube.com/watch?v=bMhDJ0S0OBA) | [youtube.com](https://www.youtube.com/watch?v=bMhDJ0S0OBA) |
 | ブルーアンバー | YouTube の動画のサムネイル | back number | 著作権は動画を制作した企業・チャンネル | [back number - ブルーアンバー 【カンテレ・フジテレビ系月10ドラマ『あなたを奪ったその日から』主題歌】](https://www.youtube.com/watch?v=ru6i9lo4zBE) | [youtube.com](https://www.youtube.com/watch?v=ru6i9lo4zBE) |
@@ -575,7 +610,6 @@
 | WONDERLIVET 2026 | 紹介用に公開している画像（OGP） | WONDERLIVET | 権利はWONDERLIVET | [wonderli.vet](https://wonderli.vet/home) |  |
 | MECHATU-A 1st LIVE “Over Drive!” | 紹介用に公開している画像（OGP） | にじさんじ | 権利はにじさんじ | [nijisanji.jp](https://www.nijisanji.jp/events/mechatu-a_1stlive) |  |
 | SASUKE2026 | YouTube の動画のサムネイル | SASUKE Ninja Warrior【TBS公式】SASUKEチャンネル | 著作権は動画を制作した企業・チャンネル | [【猛者21人が集結】今年もWORLD ROUNDが開幕！#SASUKE2026 24日よる6時 完全決着を見逃すな！＜伝説の、始まりと終わり＞](https://www.youtube.com/watch?v=3Z61QnSbxIA) | [youtube.com](https://www.youtube.com/feeds/videos.xml?channel_id=UCj_Ftg9jc-oQmt9y7OTE_aw) |
-| アメリカ横断ウルトラクイズ | YouTube の動画のサムネイル | 日テレ公式チャンネル | 著作権は動画を制作した企業・チャンネル | [【アメリカ横断ウルトラクイズ】本編PR映像「29年ぶりの復活」篇 公開！](https://www.youtube.com/watch?v=y6imc9pBByY) | [youtube.com](https://www.youtube.com/watch?v=y6imc9pBByY) |
 | 塗りまくれ！にじさんじイカ祭り2026 | YouTube の動画のサムネイル | にじさんじ | 著作権は動画を制作した企業・チャンネル | [塗りまくれ！にじさんじイカ祭り2026 Day2【スプラトゥーン3】#にじイカ祭り2026](https://www.youtube.com/watch?v=fiKw9dLQksQ) | [youtube.com](https://www.youtube.com/watch?v=fiKw9dLQksQ) |
 | この素晴らしい世界に祝福を！4 | YouTube の動画のサムネイル | KADOKAWAanime | 著作権は動画を制作した企業・チャンネル | [『この素晴らしい世界に祝福を！』アニメ10周年記念PV](https://www.youtube.com/watch?v=8XpGThBki3Y) | [konosuba.com](https://konosuba.com/) |
 | 宇宙飛行士候補者募集 | 紹介用に公開している画像（OGP） | JAXA | 権利はJAXA | [astro-mission.jaxa.jp](https://astro-mission.jaxa.jp/) |  |
@@ -606,6 +640,7 @@
 | 好きish（AKB48） | YouTube の動画のサムネイル | AKB48 | 著作権は動画を制作した企業・チャンネル | [好きish / AKB48 68th Single【公式Music Video】](https://www.youtube.com/watch?v=IT2X9ZtjHoI) | [akb48.co.jp](https://www.akb48.co.jp/lp/68th-single/) |
 | おつかれSUMMER（HALCALI） | YouTube の動画のサムネイル | FOR LIFE MUSIC ENTERTAINMENT | 著作権は動画を制作した企業・チャンネル | [HALCALI / おつかれSUMMER (Official Music Video)](https://www.youtube.com/watch?v=ViFHruS6oO8) | [youtube.com](https://www.youtube.com/watch?v=ViFHruS6oO8) |
 | 三浦知良 | 写真（ウィキメディア・コモンズ） | 原作: norio nakayama / 二次著作物: Akonnchiroll | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [File:Kazu Miura at Matsuda tribute match 20120122 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Kazu_Miura_at_Matsuda_tribute_match_20120122_%28cropped%29.jpg) |  |
+| 本なら売るほど | 𝕏 の投稿の画像 | ハルタ（@hartamanga） | 権利は投稿したアカウント | [投稿](https://x.com/hartamanga/status/2037091298637996285) |  |
 | ドラクエ40周年 | YouTube の動画のサムネイル | スクウェア・エニックス | 著作権は動画を制作した企業・チャンネル | [『ドラゴンクエスト the DIVE -まだ見ぬ冒険の舞台へ-』プロモーション映像](https://www.youtube.com/watch?v=u4WxdUdu_Ow) | [youtube.com](https://www.youtube.com/watch?v=u4WxdUdu_Ow) |
 | ドブカスラッシュ（髪かきあげミーム） | 𝕏 の投稿の画像 | 『呪術廻戦』アニメ公式（@animejujutsu） | 権利は投稿したアカウント | [投稿](https://x.com/animejujutsu/status/1962126895983792442) |  |
 | ブロスタ（Brawl Stars） | 紹介用に公開している画像（OGP） | Supercell | 権利はSupercell | [supercell.com](https://supercell.com/en/games/brawlstars/ja/) |  |
@@ -689,8 +724,10 @@
 | ロブチェン | 写真（ウィキメディア・コモンズ） | nakashi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Lovcen after 93rd Tokyo Yushun 03.jpg](https://commons.wikimedia.org/wiki/File:Lovcen_after_93rd_Tokyo_Yushun_03.jpg) |  |
 | エッチガニ | 写真（ウィキメディア・コモンズ） | 自前 | CC BY-SA 3.0 | [File:Ovalipes punctatus.jpg](https://commons.wikimedia.org/wiki/File:Ovalipes_punctatus.jpg) |  |
 | OpenClaw | 紹介用に公開している画像（OGP） | OpenClaw | 権利はOpenClaw | [openclaw.ai](https://openclaw.ai/) |  |
+| 西武渋谷店閉店 | 写真（ウィキメディア・コモンズ） | Rs1421 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Seibu-Departmentstore-Shibuya-04.jpg](https://commons.wikimedia.org/wiki/File:Seibu-Departmentstore-Shibuya-04.jpg) |  |
 | PlayStation ディスク生産終了 | 紹介用に公開している画像（OGP） | PlayStation.Blog 日本語 | 権利はPlayStation.Blog 日本語 | [blog.ja.playstation.com](https://blog.ja.playstation.com/2026/07/01/20260701-playstation-physical-disc-production-announcement-o/) |  |
 | レイトン教授と蒸気の新世界 | YouTube の動画のサムネイル | LEVEL5ch【公式】 | 著作権は動画を制作した企業・チャンネル | [【PV】『レイトン教授と蒸気の新世界』ファイナルトレーラー](https://www.youtube.com/watch?v=wgEG0yOmbLw) | [youtube.com](https://www.youtube.com/watch?v=wgEG0yOmbLw) |
+| 金価格 史上最高値 | 写真（ウィキメディア・コモンズ） | Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:400-oz-Gold-Bars-AB-01.jpg](https://commons.wikimedia.org/wiki/File:400-oz-Gold-Bars-AB-01.jpg) |  |
 | ベストアーティスト2026 | 紹介用に公開している画像（OGP） | 日本テレビ | 権利は日本テレビ | [ntv.co.jp](https://www.ntv.co.jp/best-artist/) |  |
 | ベストヒット歌謡祭2026 | 紹介用に公開している画像（OGP） | ベストヒット歌謡祭2026｜読売テレビ | 権利はベストヒット歌謡祭2026｜読売テレビ | [ytv.co.jp](https://www.ytv.co.jp/besthits/) |  |
 | COUNTDOWN JAPAN 26/27 | 𝕏 の投稿の画像 | ヨルシカ（n-buna、suis） / Official（@nbuna_staff） | 権利は投稿したアカウント | [投稿](https://x.com/nbuna_staff/status/2115285656595488784) |  |
@@ -859,6 +896,7 @@
 | ミラノ・コルティナ五輪 | 写真（ウィキメディア・コモンズ） | 作者不明 | Public domain | [File:Milano Cortina 2026 Opening Ceremony.jpg](https://commons.wikimedia.org/wiki/File:Milano_Cortina_2026_Opening_Ceremony.jpg) |  |
 | めっちゃカメレオン | 紹介用に公開している画像（OGP） | 『MECCHA CHAMELEON』（Steam） | 権利は『MECCHA CHAMELEON』（Steam） | [store.steampowered.com](https://store.steampowered.com/app/4704690/) |  |
 | POPS | YouTube の動画のサムネイル | Mrs. GREEN APPLE | 著作権は動画を制作した企業・チャンネル | [Mrs. GREEN APPLE – 6th Full Album「POPS」Trailer “HOPE”](https://www.youtube.com/watch?v=A0gMxCd4PYE) | [realsound.jp](https://realsound.jp/2026/10/post-2555873.html) |
+| ギュられる | 𝕏 の投稿の画像 | 三省堂辞書出版部（@sanseido_dict） | 権利は投稿したアカウント | [投稿](https://x.com/sanseido_dict/status/2127715294638711285) |  |
 | は・か・た・の・しお | YouTube の動画のサムネイル | 伯方塩業株式会社 | 著作権は動画を制作した企業・チャンネル | [伯方の塩 TVCM2024『いつもの塩 和食篇』15秒](https://www.youtube.com/watch?v=0bGXfKg4QH0) | [hakatanoshio.co.jp](https://www.hakatanoshio.co.jp/) |
 | 米津玄師 | YouTube の動画のサムネイル | Kenshi Yonezu 米津玄師 | 著作権は動画を制作した企業・チャンネル | [Kenshi Yonezu - Lemon (Live) Music Video 10億回記念 🍋 Celebrating 1 Billion Views](https://www.youtube.com/watch?v=Hn0IiJlBV8Y) | [reissuerecords.net](https://reissuerecords.net/2026/11/04/%e3%80%8clemon%e3%80%8d_mv_1billion/) |
 | 高市早苗 | 写真（ウィキメディア・コモンズ） | 内閣広報室 / Cabinet Public Affairs Office | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Sanae Takaichi 2nd cabinet formation 02.jpg](https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_2nd_cabinet_formation_02.jpg) |  |
@@ -885,7 +923,7 @@
 | 地元の最強 | 紹介用に公開している画像（OGP） | なすびのお庭 | 権利はなすびのお庭 | [nasubi-no-oniwa.github.io](https://nasubi-no-oniwa.github.io/jimoto/) |  |
 | 三重振り子ゴルフ | 紹介用に公開している画像（OGP） | keifurukawafunnych.com | 権利はkeifurukawafunnych.com | [keifurukawafunnych.com](https://keifurukawafunnych.com/games/pendulum-golf/) |  |
 | REIGNITE GRAND LEAGUE | YouTube の動画のサムネイル | Reignite Esports | 著作権は動画を制作した企業・チャンネル | [【RGL / RGLC】REIGNITE GRAND LEAGUE Season1 Day1【Apex Legends】](https://www.youtube.com/watch?v=aLh5688Au4w) | [inside-games.jp](https://www.inside-games.jp/release/prtimes/20261021/313862.html) |
-| ReBEAST ～ウメハラ、1/60秒に賭けた人生～ | YouTube の動画のサムネイル | 映画『ReBEAST』 | 著作権は動画を制作した企業・チャンネル | [【特報】映画『ReBEAST ～ウメハラ、1/60秒に賭けた人生～』2027年1月29日（金）公開決定](https://www.youtube.com/watch?v=BXunG-l6KYU) | [re-beast.com](https://re-beast.com/) |
+| ReBEAST ～ウメハラ、1/60秒に賭けた人生～ | YouTube の動画のサムネイル | SAMANSA【公式】 | 著作権は動画を制作した企業・チャンネル | [【特報】映画『ReBEAST ～ウメハラ、1/60秒に賭けた人生～』](https://www.youtube.com/watch?v=oZlqtkAnvrk) | [re-beast.com](https://re-beast.com/) |
 | みんパチ・スロサミ2026 | 紹介用に公開している画像（OGP） | みんパチ・スロサミ2026 | 権利はみんパチ・スロサミ2026 | [minpachi-slosummi.com](https://minpachi-slosummi.com/) |  |
 | ダービースタリオン2 | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [ダービースタリオン２ ［Nintendo Direct 2026.6.9］](https://www.youtube.com/watch?v=6UeJQkHY_tY) | [game.watch.impress.co.jp](https://game.watch.impress.co.jp/docs/news/2140421.html) |
 | Melon Music Awards 2026 | 紹介用に公開している画像（OGP） | koreajoongangdaily | 権利はkoreajoongangdaily | [koreajoongangdaily.com](https://www.koreajoongangdaily.com/entertainment/bts-sweeps-six-awards-at-melon-music-awards/12973971) |  |
@@ -925,6 +963,7 @@
 | 東北大学Windnauts | 写真（ウィキメディア・コモンズ） | lasta29 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:第38回鳥人間コンテスト (20027495056).jpg](https://commons.wikimedia.org/wiki/File:%E7%AC%AC38%E5%9B%9E%E9%B3%A5%E4%BA%BA%E9%96%93%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88_%2820027495056%29.jpg) |  |
 | 仮面ライダーエグゼイド 新作 | 𝕏 の投稿の画像 | 仮面ライダーエグゼイド（@toei_EXAID） | 権利は投稿したアカウント | [投稿](https://x.com/toei_EXAID/status/2120847769044938776) |  |
 | Left! Left! LEFT! | 紹介用に公開している画像（OGP） | Stellux Interactive（Steam） | 権利はStellux Interactive（Steam） | [store.steampowered.com](https://store.steampowered.com/app/5362020/) |  |
+| MONST FREAK 2026 13th Anniversary Party | 紹介用に公開している画像（OGP） | モンスターストライク公式サイト | 権利はモンスターストライク公式サイト | [monster-strike.com](https://www.monster-strike.com/entertainment-news/20260917_1.html) |  |
 | Japanese Ramen Simulator | YouTube の動画のサムネイル | Wild Dog | 著作権は動画を制作した企業・チャンネル | [Japanese Ramen Simulator Ealry Access Trailer](https://www.youtube.com/watch?v=r7uAvTFB_JQ) | [famitsu.com](https://www.famitsu.com/article/202609/89257) |
 | 岡田紗佳×ライバロリ | 写真（ウィキメディア・コモンズ） | RuinDig/Yuki Uchida | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Mahjong-League-KadokawaSakuraKnights-Public-Viewing---2025-10-10 020.jpg](https://commons.wikimedia.org/wiki/File:Mahjong-League-KadokawaSakuraKnights-Public-Viewing---2025-10-10_020.jpg) |  |
 | Nintendo Switch 2（日本語・国内専用） 選べるソフト セット | 紹介用に公開している画像（OGP） | 任天堂ホームページ | 権利は任天堂ホームページ | [nintendo.com](https://www.nintendo.com/jp/topics/article/965576b6-1e14-409c-8da6-515804839baf) |  |
@@ -942,11 +981,13 @@
 | キリンカップサッカー2026 | 紹介用に公開している画像（OGP） | JFA｜公益財団法人日本サッカー協会 | 権利はJFA｜公益財団法人日本サッカー協会 | [jfa.jp](https://www.jfa.jp/samuraiblue/kirincupsoccer_2026/match_page/m4.html) |  |
 | アジア競技大会 名古屋大会 聖火リレー | YouTube の動画のサムネイル | AsianGames_2026 | 著作権は動画を制作した企業・チャンネル | [【開会式ダイジェスト】第20回アジア競技大会（2026/愛知・名古屋）｜32年ぶりの日本開催、開幕（2026.9.19） ショート版](https://www.youtube.com/watch?v=_pTbMrIX6_s) | [youtube.com](https://www.youtube.com/@AsianGames_) |
 | ODAIBA DRONE SHOW 2026 | 紹介用に公開している画像（OGP） | ODAIBA DRONE SHOW 2026 公式サイト | 権利はODAIBA DRONE SHOW 2026 公式サイト | [odaibadrone.com](https://odaibadrone.com/) |  |
+| 多摩川花火大会 | 𝕏 の投稿の画像 | 世田谷区広報（@city_setagaya） | 権利は投稿したアカウント | [投稿](https://x.com/city_setagaya/status/2105840244495163777) |  |
 | シャウエッセン 内容量減 | 𝕏 の投稿の画像 | 【公式】シャウエッセン（@schauessen_nh） | 権利は投稿したアカウント | [投稿](https://x.com/schauessen_nh/status/2106885019407179880) |  |
 | ジャンプフェスタ2027 | 紹介用に公開している画像（OGP） | ジャンプフェスタ2027 | 権利はジャンプフェスタ2027 | [jumpfesta.com](https://www.jumpfesta.com/) |  |
 | iPhone 水没卒業式 | 𝕏 の投稿の画像 | HIKAKIN😎ヒカキン 【YouTuber】（@hikakin） | 権利は投稿したアカウント | [投稿](https://x.com/hikakin/status/2114251016774565957) |  |
 | QRきっぷ | 𝕏 の投稿の画像 | JR東日本（公式）（@JREast_official） | 権利は投稿したアカウント | [投稿](https://x.com/JREast_official/status/2131298397324034125) |  |
 | HIKAKIN GTA6 議論 | YouTube の動画のサムネイル | HikakinGames | 著作権は動画を制作した企業・チャンネル | [【GTA6】善良な市民 ヒカキンのグラセフ6実況生配信 【Day5】〜7日ぶりなので暴れます〜](https://www.youtube.com/watch?v=oLhaPIU64rg) | [youtube.com](https://www.youtube.com/feeds/videos.xml?channel_id=UCX1xppLvuj03ubLio8jslyA) |
+| ENERGY ARTS | 𝕏 の投稿の画像 | UHA味覚糖【公式】（@UMikakuto） | 権利は投稿したアカウント | [投稿](https://x.com/UMikakuto/status/2013537409770889238) |  |
 | にじさんじQUADRA BATTLE | YouTube の動画のサムネイル | にじさんじ | 著作権は動画を制作した企業・チャンネル | [【#にじクアドラ】にじさんじ QUADRA BATTLE 告知配信](https://www.youtube.com/watch?v=Rr0hoyqkhPU) | [news.denfaminicogamer.jp](https://news.denfaminicogamer.jp/news/2612083g) |
 | ホロ金策サバイバル2 | YouTube の動画のサムネイル | Botan Ch.獅白ぼたん | 著作権は動画を制作した企業・チャンネル | [【企画告知】そろそろみんなで稼ぎませんか💰【獅白ぼたん/ホロライブ】](https://www.youtube.com/watch?v=9F8DKZa1L2s) | [inside-games.jp](https://www.inside-games.jp/article/2026/05/31/182175.html) |
 | ビジュアルアップデート（ホロライブ） | YouTube の動画のサムネイル | SoraCh. ときのそらチャンネル | 著作権は動画を制作した企業・チャンネル | [ときのそら 新メイクアップライブ-新しいお化粧！わたしのお披露目会-](https://www.youtube.com/watch?v=t38GnSLYjpE) | [news.denfaminicogamer.jp](https://news.denfaminicogamer.jp/news/2609073a) |
@@ -955,6 +996,7 @@
 | エルデナリ | 紹介用に公開している画像（OGP） | テレ東 | 権利はテレ東 | [tv-tokyo.co.jp](https://www.tv-tokyo.co.jp/sports/articles/2026/11/042965.html) |  |
 | マルク・マルケス 引退 | 写真（ウィキメディア・コモンズ） | Denkmit | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Marc Marquez at the 2026 Spanish Grand Prix (cropped).jpg](https://commons.wikimedia.org/wiki/File:Marc_Marquez_at_the_2026_Spanish_Grand_Prix_%28cropped%29.jpg) |  |
 | ラグザス アジアプロ野球チャンピオンシップ2026 | 紹介用に公開している画像（OGP） | 野球日本代表 侍ジャパンオフィシャルサイト | 権利は野球日本代表 侍ジャパンオフィシャルサイト | [japan-baseball.jp](https://www.japan-baseball.jp/jp/games/apbc2026/) |  |
+| 8時だョ！全員集合 復活 | YouTube の動画のサムネイル | TBS公式 YouTuboo | 著作権は動画を制作した企業・チャンネル | [生放送以来! 40年ぶり放送の貴重コントが盛り沢山!『今夜復活!! 8時だョ！全員集合』11/23(月)【TBS】](https://www.youtube.com/watch?v=s_htPQCaObE) | [youtube.com](https://www.youtube.com/@tbspr) |
 | めちゃ×2メチャってるッ！ | 𝕏 の投稿の画像 | ナインティナイン岡村隆史のオールナイトニッポン【公式】（@NNokamuraANN） | 権利は投稿したアカウント | [投稿](https://x.com/NNokamuraANN/status/2120925316340391941) |  |
 | 名探偵津田 | 𝕏 の投稿の画像 | 水曜日のダウンタウン（@wed_downtown） | 権利は投稿したアカウント | [投稿](https://x.com/wed_downtown/status/2128127149395882165) |  |
 | ファンたじっくプリキュア！ | 𝕏 の投稿の画像 | 東映アニメーション公式（@toeianime_info） | 権利は投稿したアカウント | [投稿](https://x.com/toeianime_info/status/2125711133005005144) |  |
@@ -1094,15 +1136,18 @@
 | Link！Like！ラブライブ！ サービス終了 | 𝕏 の投稿の画像 | ラブライブ！蓮ノ空女学院スクールアイドルクラブ（@hasunosora_SIC） | 権利は投稿したアカウント | [投稿](https://x.com/hasunosora_SIC/status/2041033161925419158) |  |
 | DELTARUNE チャプター5 | YouTube の動画のサムネイル | Nintendo of America | 著作権は動画を制作した企業・チャンネル | [DELTARUNE Chapter 5 – Launch Trailer – Nintendo Switch 2](https://www.youtube.com/watch?v=P3rE7su1Fxg) | [pcgamer.com](https://www.pcgamer.com/games/rpg/deltarune-chapter-5-launches-to-nearly-300-000-concurrent-players-on-steam-chapter-6-is-coming-in-2027/) |
 | 名越スタジオ 解散 | 写真（ウィキメディア・コモンズ） | Gene Wang | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Toshihiro Nagoshi 20140125.jpg](https://commons.wikimedia.org/wiki/File:Toshihiro_Nagoshi_20140125.jpg) |  |
+| 口に関するアンケート | YouTube の動画のサムネイル | 松竹チャンネル/SHOCHIKUch | 著作権は動画を制作した企業・チャンネル | [映画『口に関するアンケート』本予告｜７月３日(金)公開](https://www.youtube.com/watch?v=pe0VNpQOrLc) | [movies.shochiku.co.jp](https://movies.shochiku.co.jp/kuchi-movie/) |
 | デューン 砂の惑星 PART3 | YouTube の動画のサムネイル | ワーナー ブラザース 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [映画『デューン 砂の惑星PART3』最終予告](https://www.youtube.com/watch?v=6OdJEnejFfo) | [movie.jorudan.co.jp](https://movie.jorudan.co.jp/news/jrd_261028_03/) |
 | ゴールデンカムイ 最終章（テレビアニメ） | 紹介用に公開している画像（OGP） | 野田サトル／集英社・ゴールデンカムイ製作委員会 | 権利は野田サトル／集英社・ゴールデンカムイ製作委員会 | [kamuy-anime.com](https://www.kamuy-anime.com/) |  |
 | お姉ちゃんの翠くん | YouTube の動画のサムネイル | 松竹チャンネル/SHOCHIKUch | 著作権は動画を制作した企業・チャンネル | [映画『お姉ちゃんの翠くん』予告60秒【12月4日(金)公開】](https://www.youtube.com/watch?v=c15tili15oU) | [press.moviewalker.jp](https://press.moviewalker.jp/news/article/1450684/) |
 | 逆転バリバリバース | 紹介用に公開している画像（OGP） | HugKum（はぐくむ） | 権利はHugKum（はぐくむ） | [hugkum.sho.jp](https://hugkum.sho.jp/809847) |  |
 | Gemini in Chrome | 紹介用に公開している画像（OGP） | Google | 権利はGoogle | [blog.google](https://blog.google/intl/ja-jp/products/android-chrome-play/gemini-in-chrome/) |  |
 | 豊田自動織機 非公開化 | YouTube の動画のサムネイル | テレ東BIZ ダイジェスト | 著作権は動画を制作した企業・チャンネル | [豊田自動織機 TOB成立で上場廃止 買収総額約5兆9000億円](https://www.youtube.com/watch?v=tGuyJjJBlPc) | [youtube.com](https://www.youtube.com/watch?v=tGuyJjJBlPc) |
+| 櫻坂46 6th YEAR ANNIVERSARY LIVE | 𝕏 の投稿の画像 | 櫻坂46（@sakurazaka46） | 権利は投稿したアカウント | [投稿](https://x.com/sakurazaka46/status/2121954120252719470) |  |
 | Pokémon Champions はじまりの王者決定戦 にじさんじ杯 | YouTube の動画のサムネイル | 魁星 / Kaisei【にじさんじ】 | 著作権は動画を制作した企業・チャンネル | [【Pokémon Champions】#ポケチャンにじさんじ杯 じわれじわれじわれ！！【魁星/にじさんじ】](https://www.youtube.com/watch?v=2enzdAZh54E) | [yutura.net](https://yutura.net/channel/92594/video/2enzdAZh54E/) |
 | CR Streamer League Shadowverse | 𝕏 の投稿の画像 | Crazy Raccoon（@crazyraccoon406） | 権利は投稿したアカウント | [投稿](https://x.com/crazyraccoon406/status/1953758135061295189) |  |
 | フブキングダムの里 | 𝕏 の投稿の画像 | みろくの里【公式】（@mirokunosato） | 権利は投稿したアカウント | [投稿](https://x.com/mirokunosato/status/2084610306605486480) |  |
+| BEAT AX -SUMMER EDITION 2026- | 𝕏 の投稿の画像 | BEAT AX【公式】（@BEAT_AX_FES） | 権利は投稿したアカウント | [投稿](https://x.com/BEAT_AX_FES/status/2057990075917709325) |  |
 | わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?） | YouTube の動画のサムネイル | 集英社DeNAプロジェクツ 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [#わたなれ ノンクレジットエンディング映像｜EDテーマ▶フィロソフィーのダンス「迷っちゃうわ」｜TVアニメ『わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）』](https://www.youtube.com/watch?v=iVAVffggNlw) | [watanare-anime.com](https://watanare-anime.com/) |
 | Bruno Mars - The Romantic Tour in Japan | 写真（ウィキメディア・コモンズ） | slgckgc | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:BrunoMars24KMagicWorldTourLive (cropped).jpg](https://commons.wikimedia.org/wiki/File:BrunoMars24KMagicWorldTourLive_%28cropped%29.jpg) |  |
 | 残酷な天使のテーゼ | YouTube の動画のサムネイル | KING RECORDS | 著作権は動画を制作した企業・チャンネル | [「残酷な天使のテーゼ」MUSIC VIDEO（HDver.）/Zankoku na Tenshi no Te-ze“The Cruel Angel's Thesis”](https://www.youtube.com/watch?v=o6wtDPVkKqI) | [av.watch.impress.co.jp](https://av.watch.impress.co.jp/docs/news/entaclip/1128536.html) |
@@ -1150,15 +1195,16 @@
 | This is I | 紹介用に公開している画像（OGP） | Netflix | 権利はNetflix | [netflix.com](https://www.netflix.com/jp/title/81774276) |  |
 | うるわしの宵の月 | YouTube の動画のサムネイル | DMM pictures | 著作権は動画を制作した企業・チャンネル | [TVアニメ『うるわしの宵の月』第2弾PV│2026年1月11日（日）よりTBS系全国28局ネットにて毎週日曜ごご4時30分から放送開始](https://www.youtube.com/watch?v=VzJSWjCCn8M) | [uruwashi-anime.com](https://uruwashi-anime.com/movie/) |
 | 柏崎刈羽原発 再稼働 | 写真（ウィキメディア・コモンズ） | 皓月旗 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Kashiwazaki-Kariwa Nuclear Power Plant 14-Aug-2019 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Kashiwazaki-Kariwa_Nuclear_Power_Plant_14-Aug-2019_%28cropped%29.jpg) |  |
+| 佐々木麟太郎 | 紹介用に公開している画像（OGP） | MLB.com（マーリンズ公式） | 権利はMLB.com（マーリンズ公式） | [mlb.com](https://www.mlb.com/marlins/news/rintaro-sasaki-signs-with-marlins) |  |
 | 1991（米津玄師） | YouTube の動画のサムネイル | Kenshi Yonezu 米津玄師 | 著作権は動画を制作した企業・チャンネル | [米津玄師 Kenshi Yonezu - 1991](https://www.youtube.com/watch?v=1cnndBdzCAk) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/1991_%28%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB%E3%81%AE%E6%9B%B2%29) |
 | 2XKO 終了 | 紹介用に公開している画像（OGP） | Riot Games | 権利はRiot Games | [riotgames.com](https://www.riotgames.com/ja/news/2xko-active-development-ends-december-2026-ja) |  |
 | 狩野英孝 | YouTube の動画のサムネイル | 狩野英孝【公式チャンネル】EIKO!GO!! | 著作権は動画を制作した企業・チャンネル | [登録者300万人突破！みなさんありがとう‼︎](https://www.youtube.com/watch?v=We95dTEvllI) | [kai-you.net](https://kai-you.net/article/96417) |
 | Claude Fable 5 | YouTube の動画のサムネイル | Claude | 著作権は動画を制作した企業・チャンネル | [Claude Fable 5 beats Pokémon FireRed only using vision](https://www.youtube.com/watch?v=Ty_50J84fMY) | [anthropic.com](https://www.anthropic.com/news/claude-fable-5-mythos-5) |
-| 天皇杯 JFA 第106回全日本サッカー選手権大会 | YouTube の動画のサムネイル | JFATV | 著作権は動画を制作した企業・チャンネル | [【LIVE】第106回 天皇杯 東京ヴェルディ vs.ザスパ群馬｜2回戦](https://www.youtube.com/watch?v=cnsyIix8ZI8) | [jfa.jp](https://www.jfa.jp/match/emperorscup_2026/) |
 | 2026 MAMA AWARDS | 𝕏 の投稿の画像 | MAMA AWARDS（@MnetMAMA） | 権利は投稿したアカウント | [投稿](https://x.com/MnetMAMA/status/2115627125655121984) |  |
 | ROSE（HANA） | YouTube の動画のサムネイル | HANA official | 著作権は動画を制作した企業・チャンネル | [HANA / ROSE -Music Video-](https://www.youtube.com/watch?v=rGPd0FyjQ9w) | [youtube.com](https://www.youtube.com/watch?v=rGPd0FyjQ9w) |
 | 怪獣（サカナクション） | 写真（ウィキメディア・コモンズ） | BuzzFeed Japan | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:BuzzFeed MUSIC AWARDS JAPAN 2026 - サカナクション.png](https://commons.wikimedia.org/wiki/File:BuzzFeed_MUSIC_AWARDS_JAPAN_2026_-_%E3%82%B5%E3%82%AB%E3%83%8A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3.png) |  |
 | 怪獣の花唄（Vaundy） | YouTube の動画のサムネイル | Vaundy | 著作権は動画を制作した企業・チャンネル | [怪獣の花唄 / Vaundy ： MUSIC VIDEO](https://www.youtube.com/watch?v=UM9XNpgrqVk) | [youtube.com](https://www.youtube.com/watch?v=UM9XNpgrqVk) |
+| ズー（シャキーラ） | YouTube の動画のサムネイル | Shakira | 著作権は動画を制作した企業・チャンネル | [Shakira - Behind The Scenes for Zoo (From "Zootopia 2")](https://www.youtube.com/watch?v=VOClacwanlc) | [youtube.com](https://www.youtube.com/@Shakira) |
 | ポケモンカードゲームMEGA「30th CELEBRATION」 | 𝕏 の投稿の画像 | ポケモン公式（@Pokemon_cojp） | 権利は投稿したアカウント | [投稿](https://x.com/Pokemon_cojp/status/2097558119857504302) |  |
 | マリオカート ワールド | 紹介用に公開している画像（OGP） | 任天堂 | 権利は任天堂 | [nintendo.com](https://www.nintendo.com/jp/games/switch2/aaaaa/index.html) |  |
 | ポケットモンスター ファイアレッド・リーフグリーン（Nintendo Switch版） | YouTube の動画のサムネイル | ポケモン公式YouTubeチャンネル | 著作権は動画を制作した企業・チャンネル | [【公式】Nintendo Switchソフト『ポケットモンスター ファイアレッド・リーフグリーン』特別映像](https://www.youtube.com/watch?v=lA2Y3yJbivY) | [automaton-media.com](https://automaton-media.com/articles/newsjp/20260220-422756/) |
@@ -1168,6 +1214,7 @@
 | 大塚明夫 | 写真（ウィキメディア・コモンズ） | KniBaron from Bangkok, Thailand | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Akio Otsuka 2018.jpg](https://commons.wikimedia.org/wiki/File:Akio_Otsuka_2018.jpg) |  |
 | ヤンドク! | 紹介用に公開している画像（OGP） | フジテレビ『ヤンドク!』公式サイト | 権利はフジテレビ『ヤンドク!』公式サイト | [fujitv.co.jp](https://www.fujitv.co.jp/yandoku_fuji/) |  |
 | 山本由伸 | 写真（ウィキメディア・コモンズ） | All-Pro Reels from District of Columbia, USA | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [File:Yoshinobu Yamamoto in 2024 (53676737736).jpg](https://commons.wikimedia.org/wiki/File:Yoshinobu_Yamamoto_in_2024_%2853676737736%29.jpg) |  |
+| 80代になるとたいていボケるか死ぬ。 | 紹介用に公開している画像（OGP） | 幻冬舎 | 権利は幻冬舎 | [gentosha.co.jp](https://www.gentosha.co.jp/book/detail/9784344988064/) |  |
 | 堀島行真 | 写真（ウィキメディア・コモンズ） | RuinDig/Yuki Uchida | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:TeamJapan-MilanoCortina2026-Nihonbashi-Event---2026-04-25 0210.jpg](https://commons.wikimedia.org/wiki/File:TeamJapan-MilanoCortina2026-Nihonbashi-Event---2026-04-25_0210.jpg) |  |
 | うるう秒 | 写真（ウィキメディア・コモンズ） | Time.gov - official US government work (NIST division) | Public domain | [File:Leap Second - June 30, 2012.png](https://commons.wikimedia.org/wiki/File:Leap_Second_-_June_30,_2012.png) |  |
 | 深澤辰哉 | 写真（ウィキメディア・コモンズ） | Johnny & Associates, Inc. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Tatsuya Fukazawa Snow Man.jpg](https://commons.wikimedia.org/wiki/File:Tatsuya_Fukazawa_Snow_Man.jpg) |  |
@@ -1177,6 +1224,7 @@
 | 劇場版 薬屋のひとりごと 亡妃の秘宝 | YouTube の動画のサムネイル | TOHO animation チャンネル | 著作権は動画を制作した企業・チャンネル | [『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌入り本予告 【主題歌：米津玄師「春が灯り」】｜2026年12月11日(金)公開](https://www.youtube.com/watch?v=1riTxHHBTX4) | [youtube.com](https://www.youtube.com/watch?v=1riTxHHBTX4) |
 | コメ余り | YouTube の動画のサムネイル | TBS NEWS DIG Powered by JNN | 著作権は動画を制作した企業・チャンネル | [コメ価格が下落 5キロ税込み2000円台も 焼き肉店で“ご飯おかわり無料”が復活｜TBS NEWS DIG](https://www.youtube.com/watch?v=kgbAFZz_exw) | [youtube.com](https://www.youtube.com/watch?v=kgbAFZz_exw) |
 | 松本人志 | 写真（ウィキメディア・コモンズ） | nagi usano from Tokyo, Japan | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:松本人志（ダウンタウン） (52474823756) (cropped).jpg](https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E6%9C%AC%E4%BA%BA%E5%BF%97%EF%BC%88%E3%83%80%E3%82%A6%E3%83%B3%E3%82%BF%E3%82%A6%E3%83%B3%EF%BC%89_%2852474823756%29_%28cropped%29.jpg) |  |
+| 日清食品×城本クリニック | 𝕏 の投稿の画像 | 吉田沙保里🥇（@sao_sao53） | 権利は投稿したアカウント | [投稿](https://x.com/sao_sao53/status/2074046234009211216) |  |
 | GPT-6.3 Astra | 紹介用に公開している画像（OGP） | OpenAI | 権利はOpenAI | [openai.com](https://openai.com/index/introducing-gpt-6-3-astra/) |  |
 | スーパーカップ抹茶味 終売 | 紹介用に公開している画像（OGP） | 株式会社 明治 - Meiji Co., Ltd. | 権利は株式会社 明治 - Meiji Co., Ltd. | [meiji.co.jp](https://www.meiji.co.jp/products/icecream/4902705125322.html) |  |
 | ちいかわ 新作休止 | 𝕏 の投稿の画像 | 『ちいかわ』アニメ公式（@anime_chiikawa） | 権利は投稿したアカウント | [投稿](https://x.com/anime_chiikawa/status/2103227986782863371) |  |
@@ -1218,6 +1266,7 @@
 | 棋桜 -KIOU- | 紹介用に公開している画像（OGP） | 棋桜 -KIOU-｜公式サイト | 権利は棋桜 -KIOU-｜公式サイト | [kioushogi.com](https://kioushogi.com/) |  |
 | ラグコス2026Twinkle | 紹介用に公開している画像（OGP） | ラグコスtwinkle2026 - コスプレ撮影のための楽園 | 権利はラグコスtwinkle2026 - コスプレ撮影のための楽園 | [worldcosplaysummit.jp](https://worldcosplaysummit.jp/lagucos/twinkle2026/) |  |
 | LDH LIVE-EXPO 2026 -PERFECT YEAR BEST- | YouTube の動画のサムネイル | LDH JAPAN | 著作権は動画を制作した企業・チャンネル | [LDH LIVE-EXPO 2026 - PERFECT YEAR BEST - 開催決定！](https://www.youtube.com/watch?v=d1BABOpnSuA) | [youtube.com](https://www.youtube.com/@LDHJAPAN/videos) |
+| CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027 | 𝕏 の投稿の画像 | CDTV（@TBSCDTV） | 権利は投稿したアカウント | [投稿](https://x.com/TBSCDTV/status/2138515503505141930) |  |
 | 是非に及ばず（乃木坂46） | YouTube の動画のサムネイル | 乃木坂46 OFFICIAL YouTube CHANNEL | 著作権は動画を制作した企業・チャンネル | [乃木坂46『是非に及ばず』MUSIC VIDEO](https://www.youtube.com/watch?v=ogAufBgPpBk) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E6%98%AF%E9%9D%9E%E3%81%AB%E5%8F%8A%E3%81%B0%E3%81%9A_%28%E6%9B%B2%29) |
 | Lienel | 𝕏 の投稿の画像 | Lienel（@Lienel_official） | 権利は投稿したアカウント | [投稿](https://x.com/Lienel_official/status/2034963171728126177) |  |
 | MAO（テレビアニメ） | 𝕏 の投稿の画像 | TVアニメ『MAO』公式（@MAOanimation） | 権利は投稿したアカウント | [投稿](https://x.com/MAOanimation/status/1944592940375945388) |  |
@@ -1239,6 +1288,7 @@
 | hololive 3rd Generation Live #きゅるるん大作戦 | 紹介用に公開している画像（OGP） | カバー株式会社（ホロライブプロダクション） | 権利はカバー株式会社（ホロライブプロダクション） | [operation-heartful-cuties.hololivepro.com](https://operation-heartful-cuties.hololivepro.com/) |  |
 | Neuro-sama | YouTube の動画のサムネイル | Neuro-sama | 著作権は動画を制作した企業・チャンネル | [NEURO & EVIL: THE LIVE CONCERT](https://www.youtube.com/watch?v=wf_dE8evKsI) | [kai-you.net](https://kai-you.net/article/97499) |
 | にじさんじDAYZ:ONE LIFE | YouTube の動画のサムネイル | イブラヒム【にじさんじ】 | 著作権は動画を制作した企業・チャンネル | [にじさんじDAYZ:ONE LIFE│主催/神視点 #にじONELIFE](https://www.youtube.com/watch?v=mG4G1nIWkQI) | [kai-you.net](https://kai-you.net/article/97272) |
+| マイナアプリ | 𝕏 の投稿の画像 | デジタル庁（@digital_jpn） | 権利は投稿したアカウント | [投稿](https://x.com/digital_jpn/status/2092071063383621671) |  |
 | ジハンピ | 紹介用に公開している画像（OGP） | AppBank | 権利はAppBank | [appbank.net](https://www.appbank.net/2026/07/17/iphone-news/3056276.php) |  |
 | ファミリーマートの腕時計 | 紹介用に公開している画像（OGP） | ファミリーマート公式ウェブサイト | 権利はファミリーマート公式ウェブサイト | [family.co.jp](https://www.family.co.jp/company/news_releases/2026/20260326_01.html) |  |
 | 驚楽の殿堂 ロビン・フッド | YouTube の動画のサムネイル | ドン・キホーテ公式チャンネル | 著作権は動画を制作した企業・チャンネル | [ロビン・フッド／爆誕篇](https://www.youtube.com/watch?v=QvCCWXW3k50) | [robinhood-food.jp](https://www.robinhood-food.jp/) |
@@ -1289,6 +1339,7 @@
 | TOKYOおもちゃショー2026 | YouTube の動画のサムネイル | 日本玩具協会 | 著作権は動画を制作した企業・チャンネル | [TOKYOおもちゃショー2026「イッツ・ショータイム！」篇](https://www.youtube.com/watch?v=Ko0hkQp2ZoE) | [tokyotoyshow.com](https://www.tokyotoyshow.com/2026/) |
 | CEATEC 2026 | YouTube の動画のサムネイル | CEATEC | 著作権は動画を制作した企業・チャンネル | [CEATEC 2026 Digest Movie](https://www.youtube.com/watch?v=xUduX4npNFo) | [ceatec.com](https://www.ceatec.com/ja/) |
 | 東京ビッグサイト開場30周年 | 写真（Flickr） | *_* | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Flickr「Tokyo Big Sight @ Ariake」](https://www.flickr.com/photos/o_0/9651116835/) |  |
+| 大晦日オールスター体育祭 | YouTube の動画のサムネイル | TBS公式 YouTuboo | 著作権は動画を制作した企業・チャンネル | [『大晦日オールスター体育祭』TBSが誇る伝説のスポーツ企画が一夜限りの大集結! 12/31(木)【TBS】](https://www.youtube.com/watch?v=1gVZw0NAF2U) | [youtube.com](https://www.youtube.com/@tbspr) |
 | アンメット ある脳外科医の日記（続編） | 𝕏 の投稿の画像 | アンメット ある脳外科医の日記（@unmet_ktv） | 権利は投稿したアカウント | [投稿](https://x.com/unmet_ktv/status/2134862577704567054) |  |
 | ラストノート（ドラマ） | 紹介用に公開している画像（OGP） | フジテレビ「ラストノート」 | 権利はフジテレビ「ラストノート」 | [fujitv.co.jp](https://www.fujitv.co.jp/lastnote/) |  |
 | ガチアクタ | YouTube の動画のサムネイル | “GACHIAKUTA” Anime Official Channel | 著作権は動画を制作した企業・チャンネル | [TVアニメ『ガチアクタ』第2期 First Look PV](https://www.youtube.com/watch?v=WQWAROhiRe0) | [gachiakuta-anime.com](https://gachiakuta-anime.com/) |
@@ -1303,6 +1354,7 @@
 | 勝利の女神：NIKKE | 紹介用に公開している画像（OGP） | SHIFT UP / PROXIMA BETA（勝利の女神：NIKKE） | 権利はSHIFT UP / PROXIMA BETA（勝利の女神：NIKKE） | [nikke-jp.com](https://nikke-jp.com/) |  |
 | ファイナルファンタジーVII リバース（Nintendo Switch 2版） | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [FINAL FANTASY VII REBIRTH ［Nintendo Direct ソフトメーカーラインナップ 2026.2.5］](https://www.youtube.com/watch?v=NKc4jjDQcJc) | [automaton-media.com](https://automaton-media.com/articles/newsjp/20260205-416575/) |
 | Stellar Blade コンプリートエディション | YouTube の動画のサムネイル | SHIFT UP Official Channel | 著作権は動画を制作した企業・チャンネル | [Stellar Blade - GODDESS OF VICTORY: NIKKE Vignette](https://www.youtube.com/watch?v=ynJDTIBGPiw) | [stellarblade.com](https://stellarblade.com/ns2/jp/) |
+| 第105回全国高等学校サッカー選手権大会 | 紹介用に公開している画像（OGP） | JFA｜公益財団法人日本サッカー協会 | 権利はJFA｜公益財団法人日本サッカー協会 | [jfa.jp](https://www.jfa.jp/match/alljapan_highschool_2026/) |  |
 | KEIRINグランプリ2026 | 写真（ウィキメディア・コモンズ） | Bruce from Sydney, Australia | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Keirin (24793309947).jpg](https://commons.wikimedia.org/wiki/File:Keirin_%2824793309947%29.jpg) |  |
 | 第81回甲子園ボウル | YouTube の動画のサムネイル | 関西学生アメリカンフットボールリーグ | 著作権は動画を制作した企業・チャンネル | [ファミリーマート杯第81回毎日甲子園ボウル](https://www.youtube.com/watch?v=4w3FRWB2GAQ) | [koshienbowl.jp](https://www.koshienbowl.jp/) |
 | 西村優菜 | 写真（ウィキメディア・コモンズ） | Pantherat2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Yuna20261001.png](https://commons.wikimedia.org/wiki/File:Yuna20261001.png) |  |
@@ -1333,12 +1385,15 @@
 | ブロードウェイ クリスマス・ワンダーランド2026 | YouTube の動画のサムネイル | KyodoTokyoChannel | 著作権は動画を制作した企業・チャンネル | [応援アンバサダー #増田貴久 新スポット映像（30秒ver.）が到着！『ブロードウェイ クリスマス‧ワンダーランド2026』](https://www.youtube.com/watch?v=v_Hn2S6JKw4) | [bcw-japan.jp](https://bcw-japan.jp/) |
 | Pokémon GO ウィンターイベント | 紹介用に公開している画像（OGP） | Pokémon GO 公式サイト | 権利はPokémon GO 公式サイト | [pokemongo.com](https://pokemongo.com/ja/post/winter-holiday-2026/) |  |
 | 投資番付 | YouTube の動画のサムネイル | メガハウス公式おもちゃチャンネル​ | 著作権は動画を制作した企業・チャンネル | [投資番付 PV](https://www.youtube.com/watch?v=5bMxkX7j0NY) | [megahouse.co.jp](https://megahouse.co.jp/megatoy/products/item/5835/) |
+| Kis-My-Ft2（デビュー15周年） | 𝕏 の投稿の画像 | Kis-My-Ft2｜MENT RECORDING（@KMF2_0810MENT） | 権利は投稿したアカウント | [投稿](https://x.com/KMF2_0810MENT/status/2101574581915922666) |  |
+| JOY 2（山下達郎） | YouTube の動画のサムネイル | 山下達郎 Tatsuro Yamashita | 著作権は動画を制作した企業・チャンネル | [山下達郎 『JOY 2』 15秒スポット映像](https://www.youtube.com/watch?v=doBTfNqwprc) | [youtube.com](https://www.youtube.com/@TATSURO_YAMASHITA_Official) |
 | TOMORROW X TOGETHER | YouTube の動画のサムネイル | HYBE LABELS | 著作権は動画を制作した企業・チャンネル | [TXT (투모로우바이투게더) 'セツナハナビ (Setsuna Hanabi)' Official MV](https://www.youtube.com/watch?v=Tg076GY2a-Q) | [thefirsttimes.jp](https://www.thefirsttimes.jp/?p=865421) |
 | 「ガンダム」×「ホロライブプロダクション」 | YouTube の動画のサムネイル | ガンダムチャンネル | 著作権は動画を制作した企業・チャンネル | [ガンダムシリーズ×ホロライブプロダクション スペシャルコラボレーション 特報](https://www.youtube.com/watch?v=iluOLHNHhR8) | [famitsu.com](https://www.famitsu.com/article/202603/67931) |
 | DOROKUSA | YouTube の動画のサムネイル | DOROKUSA ( DRKS / ドロクサ ) | 著作権は動画を制作した企業・チャンネル | [DOROKUSA定期集会 【新メンバー発表】](https://www.youtube.com/watch?v=FJBmdQxvIUs) | [dorokusa.co.jp](https://dorokusa.co.jp/) |
 | 月ノ美兎 | 𝕏 の投稿の画像 | 『THE RIBBON HERO リボンヒーロー』公式@アニメ映画（@the_ribbon_hero） | 権利は投稿したアカウント | [投稿](https://x.com/the_ribbon_hero/status/2082798778118226405) |  |
 | Y4T4 | 𝕏 の投稿の画像 | にじさんじ公式🌈🕒（@nijisanji_app） | 権利は投稿したアカウント | [投稿](https://x.com/nijisanji_app/status/2066449420363936230) |  |
 | 笹木咲 | YouTube の動画のサムネイル | 笹木咲 / Sasaki Saku | 著作権は動画を制作した企業・チャンネル | [100万人の瞬間をみんなで見届けたいやよ！！！！！！！！](https://www.youtube.com/watch?v=pTjFmbHbGDE) | [kai-you.net](https://kai-you.net/article/96238) |
+| 池袋ハロウィンコスプレフェス2026 | 紹介用に公開している画像（OGP） | 池袋ハロウィンコスプレフェス2026 公式サイト | 権利は池袋ハロウィンコスプレフェス2026 公式サイト | [ikebukurocosplay.jp](https://ikebukurocosplay.jp/) |  |
 | 新年一般参賀（2026年） | YouTube の動画のサムネイル | TBS NEWS DIG Powered by JNN | 著作権は動画を制作した企業・チャンネル | [【新年一般参賀 2026】悠仁さまは初出席 天皇家・上皇ご夫妻・秋篠宮家の9人が中央に寄る場面も｜TBS NEWS DIG](https://www.youtube.com/watch?v=exP_uOHVgl0) | [youtube.com](https://www.youtube.com/watch?v=exP_uOHVgl0) |
 | 第39回東京国際映画祭 | YouTube の動画のサムネイル | 東京国際映画祭 | 著作権は動画を制作した企業・チャンネル | [第39回東京国際映画祭 クロージングセレモニー 授賞式 ｜ 39th TIFF Closing Ceremony](https://www.youtube.com/watch?v=MwnSI3Fw_C4) | [2026.tiff-jp.net](https://2026.tiff-jp.net/ja/) |
 | 新しいカギ | 紹介用に公開している画像（OGP） | フジテレビ | 権利はフジテレビ | [fujitv.co.jp](https://www.fujitv.co.jp/newkey/) |  |
@@ -1373,9 +1428,11 @@
 | ヨルノヨ2026 | 写真（ウィキメディア・コモンズ） | 妖精書士 | CC0 | [File:YORUNOYO 20261211-01.jpg](https://commons.wikimedia.org/wiki/File:YORUNOYO_20261211-01.jpg) |  |
 | Cold Night（HANA） | YouTube の動画のサムネイル | HANA official | 著作権は動画を制作した企業・チャンネル | [HANA / Cold Night -Music Video-](https://www.youtube.com/watch?v=y0buouJde-g) | [youtube.com](https://www.youtube.com/watch?v=y0buouJde-g) |
 | KO1KEYZ | YouTube の動画のサムネイル | KO1KEYZ | 著作権は動画を制作した企業・チャンネル | [KO1KEYZ(コイキーズ)｜ 'KO1KEYZ' Official MV](https://www.youtube.com/watch?v=75MEFldsJKc) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/KO1KEYZ) |
+| STPR Family Festival!! 2026 | YouTube の動画のサムネイル | すとぷりちゃんねる | 著作権は動画を制作した企業・チャンネル | [【超重大告知】STPR Family Festival!! 2026 in 東京ドーム《すとふぇす2026》開催決定！【すとぷり/騎士X/AMPTAK/めておら/すにすて】](https://www.youtube.com/watch?v=1ntXiIadm8I) | [festival.stpr.com](https://festival.stpr.com/2026) |
 | Hoshimachi Suisei LIVE 2026 ～STELLAR in Fortnite～ | YouTube の動画のサムネイル | フォートナイト 公式 | 著作権は動画を制作した企業・チャンネル | [星街すいせいライブ STELLAR in FORTNITE](https://www.youtube.com/watch?v=xoC03b88q3I) | [kai-you.net](https://kai-you.net/article/95248) |
 | 渋谷ハロウィン2026 | YouTube の動画のサムネイル | 渋谷区公式チャンネル | 著作権は動画を制作した企業・チャンネル | [【令和8年度ハロウィーンマナー啓発コンテンツ】GOODBYE BAD HALLOWEEN（タテ）](https://www.youtube.com/watch?v=rCzCzmtZetE) | [youtube.com](https://www.youtube.com/@city_shibuya_official) |
 | 波うららかに、めおと日和（続編） | 𝕏 の投稿の画像 | 『波うららかに、めおと日和』【フジテレビ公式】（@meotobiyori） | 権利は投稿したアカウント | [投稿](https://x.com/meotobiyori/status/2087638251326582959) |  |
+| 第98回アカデミー賞 | YouTube の動画のサムネイル | Oscars | 著作権は動画を制作した企業・チャンネル | [98th Oscars ｜ Presenting the Best Picture Nominees](https://www.youtube.com/watch?v=u9LaSY6THKY) | [youtube.com](https://www.youtube.com/@Oscars) |
 | NARUTO-ナルト- SHADOW RISING | YouTube の動画のサムネイル | NARUTO / BORUTO Official Channel | 著作権は動画を制作した企業・チャンネル | [New Manga by Masashi Kishimoto ｜ Latest Video ｜ NARUTO](https://www.youtube.com/watch?v=msjHeUBGItM) | [naruto-official.com](https://naruto-official.com/news/01_2750) |
 | SAKAMOTO DAYS 完結 | YouTube の動画のサムネイル | ジャンプチャンネル | 著作権は動画を制作した企業・チャンネル | [【ジャンプ漫画】元・伝説の殺し屋が大暴れ‼『骸区』『ロッカールーム』の鬼才 鈴木祐斗が描く新連載『SAKAMOTO DAYS』（サカモトデイズ）1話 前編【ボイスコミック】](https://www.youtube.com/watch?v=nq4UcAHUrGU) | [youtube.com](https://www.youtube.com/watch?v=nq4UcAHUrGU) |
 | フォートナイト iOS版 復活 | 𝕏 の投稿の画像 | Fortnite（@Fortnite） | 権利は投稿したアカウント | [投稿](https://x.com/Fortnite/status/2056682428190867946) |  |
@@ -1458,12 +1515,15 @@
 | ペルソナ４ リバイバル | 𝕏 の投稿の画像 | モルガナ_ペルソナ広報（@p_kouhou） | 権利は投稿したアカウント | [投稿](https://x.com/p_kouhou/status/2063675868980052276) |  |
 | 007 ファースト・ライト | YouTube の動画のサムネイル | 007 First Light | 著作権は動画を制作した企業・チャンネル | [007 First Light – Official Launch Trailer](https://www.youtube.com/watch?v=7wp3CkognPI) | [ioi.dk](https://ioi.dk/007firstlightgame/news/2026/launch-trailer-for-007-first-light-out-now) |
 | メズマライザー | 𝕏 の投稿の画像 | サツキ（@32ki_May） | 権利は投稿したアカウント | [投稿](https://x.com/32ki_May/status/2057039671780311435) |  |
+| 真夜中のドア〜Stay With Me | YouTube の動画のサムネイル | ponycanyon | 著作権は動画を制作した企業・チャンネル | [「真夜中のドア〜stay with me」/ 松原みき Official Lyric Video](https://www.youtube.com/watch?v=nuU2YHtxMik) | [youtube.com](https://www.youtube.com/@ponycanyon) |
 | 科捜研の女 FINAL | 𝕏 の投稿の画像 | 【公式】『科捜研の女FINAL』1月23日(金)よる8時❗👩‍🔬（@kasouken_women） | 権利は投稿したアカウント | [投稿](https://x.com/kasouken_women/status/2006730253163745599) |  |
+| 蛙亭 | 𝕏 の投稿の画像 | 蛙亭【公式】（@kaerutei_staff） | 権利は投稿したアカウント | [投稿](https://x.com/kaerutei_staff/status/2111449765053632579) |  |
 | 村田諒太 | 写真（ウィキメディア・コモンズ） | Ogiyoshisan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Ryota Murata IMG 6695-1 20171223.jpg](https://commons.wikimedia.org/wiki/File:Ryota_Murata_IMG_6695-1_20171223.jpg) |  |
 | 角田夏実 | 写真（ウィキメディア・コモンズ） | RuinDig/Yuki Uchida | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Nomura-Dojo-10th--Judo--2024-09-07 422.jpg](https://commons.wikimedia.org/wiki/File:Nomura-Dojo-10th--Judo--2024-09-07_422.jpg) |  |
 | 若隆景 | 写真（ウィキメディア・コモンズ） | TSUBAME98 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Wakatakakage Atsushi20220115.jpg](https://commons.wikimedia.org/wiki/File:Wakatakakage_Atsushi20220115.jpg) |  |
 | ソフトバンクグループ 時価総額首位 | YouTube の動画のサムネイル | FNNプライムオンライン | 著作権は動画を制作した企業・チャンネル | [ソフトバンクグループ 14兆円の投資 トヨタ抜き時価総額日本企業トップに 孫会長兼社長「積極的に投資」（2026年06月02日）](https://www.youtube.com/watch?v=u8GKKP8N_Rk) | [youtube.com](https://www.youtube.com/watch?v=u8GKKP8N_Rk) |
 | PayPay上場 | 写真（ウィキメディア・コモンズ） | 江戸村のとくぞう | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:CO･MO･RE YOTSUYA 200313a.jpg](https://commons.wikimedia.org/wiki/File:CO%EF%BD%A5MO%EF%BD%A5RE_YOTSUYA_200313a.jpg) |  |
+| アサヒ ゴールド | 𝕏 の投稿の画像 | アサヒビール ASAHIBEER（@asahibeer_jp） | 権利は投稿したアカウント | [投稿](https://x.com/asahibeer_jp/status/2026595528222400683) |  |
 | ナマロワ | 紹介用に公開している画像（OGP） | カバヤ食品 | 権利はカバヤ食品 | [kabaya.co.jp](https://www.kabaya.co.jp/products/catalog/namarowa/index.html) |  |
 | ブルーポンド（BLUE POND） | 紹介用に公開している画像（OGP） | BLUE POND | 権利はBLUE POND | [bluepond.jp](https://bluepond.jp/) |  |
 | 第98回全国花火競技大会「大曲の花火」 | 写真（ウィキメディア・コモンズ） | KANSEI | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:大会提供花火（2014）.JPG](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%BC%9A%E6%8F%90%E4%BE%9B%E8%8A%B1%E7%81%AB%EF%BC%882014%EF%BC%89.JPG) |  |
@@ -1499,6 +1559,7 @@
 | 第76回安田記念 | 写真（ウィキメディア・コモンズ） | Hatomizinko | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:ロマンチックウォリアー 安田記念入線時.jpg](https://commons.wikimedia.org/wiki/File:%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%81%E3%83%83%E3%82%AF%E3%82%A6%E3%82%A9%E3%83%AA%E3%82%A2%E3%83%BC_%E5%AE%89%E7%94%B0%E8%A8%98%E5%BF%B5%E5%85%A5%E7%B7%9A%E6%99%82.jpg) |  |
 | 第87回菊花賞 | 紹介用に公開している画像（OGP） | テレ東 | 権利はテレ東 | [tv-tokyo.co.jp](https://www.tv-tokyo.co.jp/sports/articles/2026/10/042753.html) |  |
 | 第174回天皇賞（秋） | 𝕏 の投稿の画像 | JRA公式（@JRA_Special） | 権利は投稿したアカウント | [投稿](https://x.com/JRA_Special/status/2116788602541932963) |  |
+| 第43回マイルチャンピオンシップ | 𝕏 の投稿の画像 | JRA公式（@JRA_Special） | 権利は投稿したアカウント | [投稿](https://x.com/JRA_Special/status/2124397806681215062) |  |
 | 超RIZIN.6 | 紹介用に公開している画像（OGP） | RIZIN FIGHTING FEDERATION | 権利はRIZIN FIGHTING FEDERATION | [jp.rizinff.com](https://jp.rizinff.com/_ct/17874052) |  |
 | ドラゴンクエストXII 夢の彼方へ | YouTube の動画のサムネイル | スクウェア・エニックス | 著作権は動画を制作した企業・チャンネル | [ドラゴンクエストからのお知らせ](https://www.youtube.com/watch?v=nRKyyK7S-Zw) | [dengekionline.com](https://dengekionline.com/article/202607/81766) |
 | 浜辺美波 | 写真（ウィキメディア・コモンズ） | Dick Thomas Johnson from Tokyo, Japan | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Hamabe Minami from "Godzilla Minus One" at Red Carpet of the Tokyo International Film Festival 2023 (53347905526) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Hamabe_Minami_from_%22Godzilla_Minus_One%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2023_%2853347905526%29_%28cropped%29.jpg) |  |
@@ -1543,7 +1604,7 @@
 | イマーシブジャーニー | 紹介用に公開している画像（OGP） | イマーシブジャーニー | 権利はイマーシブジャーニー | [immersivejourney.jp](https://immersivejourney.jp/) |  |
 | 孤独のグルメ2026大晦日スペシャル | YouTube の動画のサムネイル | 孤独のグルメ / Solitary Gourmet - TV TOKYO | 著作権は動画を制作した企業・チャンネル | [【予告】孤独のグルメ2026大晦日スペシャル 大晦日拝命10周年、邪馬台国からタイ国へ](https://www.youtube.com/watch?v=KbuQVimautQ) | [youtube.com](https://www.youtube.com/@kodokunogourmet-tvtokyo) |
 | アナログナース〜デジタルってなんなんだよ!?〜 | 𝕏 の投稿の画像 | 『アナログナース』木曜よる9時【公式】（@analognurse_ex） | 権利は投稿したアカウント | [投稿](https://x.com/analognurse_ex/status/2115212843457147089) |  |
-| kiDnap GAME | YouTube の動画のサムネイル | フジテレビ公式 | 著作権は動画を制作した企業・チャンネル | [「kiDnap GAME」予告編60秒](https://www.youtube.com/watch?v=b-xelr7gby0) | [fujitv.co.jp](https://www.fujitv.co.jp/kidnap-game/) |
+| kiDnap GAME | 紹介用に公開している画像（OGP） | フジテレビ | 権利はフジテレビ | [fujitv.co.jp](https://www.fujitv.co.jp/kidnap-game/) |  |
 | 地面師たち（新シリーズ制作決定） | YouTube の動画のサムネイル | Netflix Japan | 著作権は動画を制作した企業・チャンネル | [「地面師たち」予告編 - Netflix](https://www.youtube.com/watch?v=buYpPDBuYpM) | [about.netflix.com](https://about.netflix.com/ja/news/tokyo-swindlers-trailer-debut) |
 | BYE BYE LOVE 探偵はBARにいる | YouTube の動画のサムネイル | 東映映画チャンネル | 著作権は動画を制作した企業・チャンネル | [【予告】映画『BYE BYE LOVE 探偵はBARにいる』｜12月25日(金)公開](https://www.youtube.com/watch?v=zUnJoQcpkU4) | [eiga.com](https://eiga.com/news/20260804/2/) |
 | 新解釈・幕末伝 | YouTube の動画のサムネイル | 東宝MOVIEチャンネル | 著作権は動画を制作した企業・チャンネル | [映画『新解釈・幕末伝』予告第二弾【12月19日(金)公開】](https://www.youtube.com/watch?v=XpiyvY-_KsU) | [eiga.com](https://eiga.com/news/20251008/2/) |
@@ -1683,12 +1744,14 @@
 | エヴァンゲリオン・ザ・ライド - 8K - | YouTube の動画のサムネイル | oricon | 著作権は動画を制作した企業・チャンネル | [エヴァンゲリオン、日本初8Kライドアクションの内部&主観映像が公開！高橋洋子が体験も 『「エヴァンゲリオン・ザ・ライド - 8K -」迎撃要塞都市 ハウステンボス オープニングセレモニー』](https://www.youtube.com/watch?v=eQfvz_wihZM) | [youtube.com](https://www.youtube.com/watch?v=eQfvz_wihZM) |
 | 新潟まつり | YouTube の動画のサムネイル | TeNY新潟一番ニュース | 著作権は動画を制作した企業・チャンネル | [【アーカイブ2026】2年ぶり「新潟まつり花火大会」 新潟の夜空を彩る夏の風物詩 2026年8月9日（日）](https://www.youtube.com/watch?v=9_HKBbbh31A) | [youtube.com](https://www.youtube.com/watch?v=9_HKBbbh31A) |
 | 仮面ライダーマイス | YouTube の動画のサムネイル | バンダイ公式チャンネル BANDAI OFFICIAL | 著作権は動画を制作した企業・チャンネル | [「仮面ライダーマイス」スペシャルバトンタッチ｜2026年9月放送スタート！](https://www.youtube.com/watch?v=6SXIhYVgk4Q) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E4%BB%AE%E9%9D%A2%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%83%9E%E3%82%A4%E3%82%B9) |
+| ゴチになります!27 最終戦 | 𝕏 の投稿の画像 | ぐるナイ_公式（@guru99_ntv） | 権利は投稿したアカウント | [投稿](https://x.com/guru99_ntv/status/2136031631374770331) |  |
 | DREAM STAGE | YouTube の動画のサムネイル | TBS公式 YouTuboo | 著作権は動画を制作した企業・チャンネル | [NAZE「BABYBOO」Music Video ｜ 金曜ドラマ『DREAM STAGE』【TBS】［ENG,KOR,CHS SUB］](https://www.youtube.com/watch?v=kcpmKTnAHFM) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/NAZE) |
 | 国民クイズ（Netflixシリーズ） | YouTube の動画のサムネイル | Netflix Japan | 著作権は動画を制作した企業・チャンネル | [「国民クイズ」メイン予告編 - Netflix](https://www.youtube.com/watch?v=PwhKysOKphA) | [about.netflix.com](https://about.netflix.com/ja/news/netflix-unveils-trailer-and-key-art-for-quiztopia) |
 | 旅と日々 | YouTube の動画のサムネイル | 映画会社ビターズ・エンド | 著作権は動画を制作した企業・チャンネル | [【本予告】三宅唱監督最新作『旅と日々』11月7日(金)全国ロードショー！](https://www.youtube.com/watch?v=KKuPwlkFEFY) | [bitters.co.jp](https://www.bitters.co.jp/tabitohibi/) |
 | 夜勤事件 The Convenience Store | YouTube の動画のサムネイル | cantercinema | 著作権は動画を制作した企業・チャンネル | [映画『夜勤事件(The Convenience Store)』本予告／2026年2月20日(金)公開](https://www.youtube.com/watch?v=YDTOhgpcdmI) | [yakinjiken.com](https://yakinjiken.com/) |
 | 紅しょうが | YouTube の動画のサムネイル | 紅しょうがのバンザイちゃんねる | 著作権は動画を制作した企業・チャンネル | [【トリセツ】これみるだけでもう紅しょうがの扱い方完璧になるはずやでぇ〜！](https://www.youtube.com/watch?v=YhLNqZNus9I) | [youtube.com](https://www.youtube.com/@BANZAI_benishoga/videos) |
 | 河内大和 | 𝕏 の投稿の画像 | 河内大和 Yamato Kochi（@k_h3021） | 権利は投稿したアカウント | [投稿](https://x.com/k_h3021/status/2013663234214240418) |  |
+| 神の粉末界隈（日清焼そばのCM） | 𝕏 の投稿の画像 | 【公式】チョコレートプラネット（@chocopla_mg） | 権利は投稿したアカウント | [投稿](https://x.com/chocopla_mg/status/2017903757120712711) |  |
 | ジェリーシューズ | 写真（ウィキメディア・コモンズ） | Little Miss B * | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Shoe Jelly.jpg](https://commons.wikimedia.org/wiki/File:Shoe_Jelly.jpg) |  |
 | KODAK CHARMERA | YouTube の動画のサムネイル | アスキー | 著作権は動画を制作した企業・チャンネル | [なぜ今コダック？“黄色い箱”を持ち歩くトイデジ KODAK「CHARMERA」【遠藤 諭】](https://www.youtube.com/watch?v=BgAO3RGvCeg) | [youtube.com](https://www.youtube.com/watch?v=BgAO3RGvCeg) |
 | ファミマの無限クリーム | YouTube の動画のサムネイル | familymart | 著作権は動画を制作した企業・チャンネル | [ファミマの無限クリーム篇](https://www.youtube.com/watch?v=cjQp5svvk34) | [family.co.jp](https://www.family.co.jp/company/news_releases/2026/20261006_02.html) |
@@ -1736,6 +1799,7 @@
 | 大阪ブルテオン | YouTube の動画のサムネイル | 大阪ブルテオン 公式チャンネル / OSAKA BLUTEON OFFICIAL | 著作権は動画を制作した企業・チャンネル | [2025-26 大同生命SV.LEAGUE MEN チャンピオンシップ ファイナル GAME3](https://www.youtube.com/watch?v=jdcGaVNqiyg) | [youtube.com](https://www.youtube.com/watch?v=jdcGaVNqiyg) |
 | ノルディック複合の五輪除外 | 写真（ウィキメディア・コモンズ） | Holapaco77 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Nordic combined at the 2026 Winter Olympics – Individual large hill - 10 km - 85.jpg](https://commons.wikimedia.org/wiki/File:Nordic_combined_at_the_2026_Winter_Olympics_%E2%80%93_Individual_large_hill_-_10_km_-_85.jpg) |  |
 | アストンマーティン・ホンダ | 写真（ウィキメディア・コモンズ） | Lukas Raich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:FIA F1 Austria 2026 Nr. 14 Alonso (1).jpg](https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._14_Alonso_%281%29.jpg) |  |
+| MIVE ケースマ | 紹介用に公開している画像（OGP） | 株式会社アルトジャパン | 権利は株式会社アルトジャパン | [altmive.com](https://altmive.com/jp/product/product.php?ptype=view&prdcode=2601270001&page=1&catcode=10000000) |  |
 | wena X | YouTube の動画のサムネイル | wena | 著作権は動画を制作した企業・チャンネル | [wena X_CM「Rhythm & Gesture」篇](https://www.youtube.com/watch?v=d8ynltwYvUc) | [wena.jp](https://wena.jp/) |
 | 宇宙データセンター | YouTube の動画のサムネイル | Google | 著作権は動画を制作した企業・チャンネル | [Our first response from the Project Suncatcher prototype satellite.](https://www.youtube.com/watch?v=epqzfAi16us) | [blog.google](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/) |
 | 樋口楓 | 𝕏 の投稿の画像 | 樋口楓🍁にじさんじ所属（@HiguchiKaede） | 権利は投稿したアカウント | [投稿](https://x.com/HiguchiKaede/status/2023299746836922598) |  |
@@ -1747,6 +1811,7 @@
 | おせちプリンセス | YouTube の動画のサムネイル | 雨穴 | 著作権は動画を制作した企業・チャンネル | [恋愛シュミレーションゲーム「おせちプリンセス」](https://www.youtube.com/watch?v=wUr3w1KyyLs) | [kai-you.net](https://kai-you.net/article/96850) |
 | MARY - メアリ姫の奪還 | YouTube の動画のサムネイル | 夜路地 / YORUROJI | 著作権は動画を制作した企業・チャンネル | [ボタンに1文字追加するテキストADV『MARY - メアリ姫の奪還』/ 夜路地](https://www.youtube.com/watch?v=R7Og5X3b6is) | [news.denfaminicogamer.jp](https://news.denfaminicogamer.jp/news/260814l) |
 | TKG道 | 紹介用に公開している画像（OGP） | 『TKG道』 | 権利は『TKG道』 | [nkworks-games.com](https://nkworks-games.com/tkg-do/) |  |
+| 好きな人フィルター | 𝕏 の投稿の画像 | TBS 7月期金曜ドラマ『Tシャツが乾くまで』【公式】（@tshirts_tbs） | 権利は投稿したアカウント | [投稿](https://x.com/tshirts_tbs/status/2075716701627535667) |  |
 | 姫様“拷問”の時間です 第2期 | YouTube の動画のサムネイル | ShoProアニメチャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ『姫様“拷問”の時間です』第2期 本PV│2026年1月12日（月）放送＆配信開始](https://www.youtube.com/watch?v=cC-6G5daQBo) | [himesama-goumon.com](https://himesama-goumon.com/) |
 | 魔入りました！入間くん 第4シリーズ | YouTube の動画のサムネイル | アニメ「魔入りました!入間くん」公式Anime OFFICIAL | 著作権は動画を制作した企業・チャンネル | [アニメ『魔入りました！入間くん』第４シリーズ メインPV第2弾](https://www.youtube.com/watch?v=oCaNQYaSEr4) | [nhk-character.com](https://www.nhk-character.com/chara/iruma/) |
 | 東島丹三郎は仮面ライダーになりたい | YouTube の動画のサムネイル | アニプレックス チャンネル | 著作権は動画を制作した企業・チャンネル | [アニメ『東島丹三郎は仮面ライダーになりたい』最終回PV｜3月21日放送・配信！](https://www.youtube.com/watch?v=Ic0VLbx_3fo) | [tojima-rider.com](https://tojima-rider.com/news/?id=69983) |
@@ -1839,6 +1904,7 @@
 | 卵の値段 過去最高 | 写真（ウィキメディア・コモンズ） | Achim | CC0 | [File:Ten chicken eggs.jpg](https://commons.wikimedia.org/wiki/File:Ten_chicken_eggs.jpg) |  |
 | 星のカービィ ワールドビヨンド | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [星のカービィ ワールドビヨンド 2ndトレーラー](https://www.youtube.com/watch?v=XqDC461421M) | [nintendo.com](https://www.nintendo.com/jp/games/switch2/aamqa/index.html) |
 | パズル＆ドラゴンズ | YouTube の動画のサムネイル | パズドラ公式チャンネル | 著作権は動画を制作した企業・チャンネル | [【スマートフォンアプリ】パズル&ドラゴンズ 公式PV ver2](https://www.youtube.com/watch?v=ZgyI4s8_RUo) | [pad.gungho.jp](https://pad.gungho.jp/) |
+| ゴシップハーバー：マージ & ストーリー | 紹介用に公開している画像（OGP） | App Store | 権利はApp Store | [apps.apple.com](https://apps.apple.com/jp/app/id1623318294) |  |
 | How to Fish | YouTube の動画のサムネイル | Dazed Games | 著作権は動画を制作した企業・チャンネル | [How to Fish ｜ Release Date Trailer](https://www.youtube.com/watch?v=YVPYjhBdRbE) | [automaton-media.com](https://automaton-media.com/articles/newsjp/20260824-462085/) |
 | ポケモンイラストレーター | 𝕏 の投稿（文章を掲載） | Goldin（@GoldinCo） | 権利は投稿したアカウント | [投稿](https://x.com/GoldinCo/status/2023285438161494473) |  |
 | SixTONES「MILESixTONES」 | YouTube の動画のサムネイル | SixTONES | 著作権は動画を制作した企業・チャンネル | [SixTONES – Dance Forever](https://www.youtube.com/watch?v=lmYusdmVg28) | [sixtones.jp](https://www.sixtones.jp/video) |
@@ -1857,6 +1923,7 @@
 | 日本 対 オランダ | 写真（ウィキメディア・コモンズ） | Morogris | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Netherlands v Japan (2026 FIFA World Cup - Group F).jpg](https://commons.wikimedia.org/wiki/File:Netherlands_v_Japan_%282026_FIFA_World_Cup_-_Group_F%29.jpg) |  |
 | 日本 対 ブラジル | YouTube の動画のサムネイル | FIFA | 著作権は動画を制作した企業・チャンネル | [Highlights ｜ Brazil 2-1 Japan ｜ FIFA World Cup 2026™](https://www.youtube.com/watch?v=Fd_KYjbmws4) | [youtube.com](https://www.youtube.com/watch?v=Fd_KYjbmws4) |
 | 武尊 引退試合 | YouTube の動画のサムネイル | ONE Championship Japan | 著作権は動画を制作した企業・チャンネル | [【完全密着📹】武尊、現役最後の一日🔥 ロッタン戦、その舞台裏のすべて｜ONE SAMURAI 1：2026年4月29日](https://www.youtube.com/watch?v=d53OvHAFSVM) | [youtube.com](https://www.youtube.com/watch?v=d53OvHAFSVM) |
+| 松島輝空 | 𝕏 の投稿の画像 | 岡山リベッツ（@okayamarivets） | 権利は投稿したアカウント | [投稿](https://x.com/okayamarivets/status/2107069550852182308) |  |
 | イリア・マリニン | 写真（ウィキメディア・コモンズ） | FloweringDagwood | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [File:Ilia Malinin 2024 Worlds Gala 0.jpg](https://commons.wikimedia.org/wiki/File:Ilia_Malinin_2024_Worlds_Gala_0.jpg) |  |
 | iPhone 17e | 紹介用に公開している画像（OGP） | Apple（日本） | 権利はApple（日本） | [apple.com](https://www.apple.com/jp/iphone-17e/) |  |
 | docomo Starlink Direct | 写真（ウィキメディア・コモンズ） | Official SpaceX Photos | CC0 | [File:Starlink Mission (47926144123).jpg](https://commons.wikimedia.org/wiki/File:Starlink_Mission_%2847926144123%29.jpg) |  |
@@ -1895,7 +1962,6 @@
 | お前、タヌキにならねーか？ | YouTube の動画のサムネイル | ハピネット【アニメ公式】 | 著作権は動画を制作した企業・チャンネル | [TVアニメ「お前、タヌキにならねーか？」特報映像](https://www.youtube.com/watch?v=AEHAvcV7vKU) | [omatanu-anime.com](https://omatanu-anime.com/news/) |
 | ジュマンジ／オープンワールド | YouTube の動画のサムネイル | ソニー・ピクチャーズ 映画 | 著作権は動画を制作した企業・チャンネル | [映画『ジュマンジ／オープンワールド』《ファイナル予告編》 12.25 メリー・クリスマス ロードショー](https://www.youtube.com/watch?v=PZec_ldtxSA) | [jumanji.jp](https://jumanji.jp/) |
 | 妻を引退します | YouTube の動画のサムネイル | テレ東公式 TV TOKYO | 著作権は動画を制作した企業・チャンネル | [【新番組予告】「妻を引退します」](https://www.youtube.com/watch?v=yEZc5c0MNvc) | [youtube.com](https://www.youtube.com/watch?v=yEZc5c0MNvc) |
-| ドッキリ大晦日 千鳥＆直美の泥棒だらけの美術館 | YouTube の動画のサムネイル | 日テレ公式チャンネル | 著作権は動画を制作した企業・チャンネル | [【公式】ドッキリ大晦日 千鳥＆直美の泥棒だらけの美術館！12月31日（木）よる６時放送！！](https://www.youtube.com/watch?v=SwcMP2J9dHY) | [youtube.com](https://www.youtube.com/watch?v=SwcMP2J9dHY) |
 | おはスタ30周年直前!平成・令和まるわかりスペシャル! | 紹介用に公開している画像（OGP） | テレ東・ＢＳテレ東 | 権利はテレ東・ＢＳテレ東 | [tv-tokyo.co.jp](https://www.tv-tokyo.co.jp/information/202612/6002.html) |  |
 | キセキの第九 | YouTube の動画のサムネイル | uzumasafilm | 著作権は動画を制作した企業・チャンネル | [映画『キセキの第九』予告編](https://www.youtube.com/watch?v=YXvCxIX2BXg) | [daiku-movie.com](https://daiku-movie.com/) |
 | プロジェクトG.G. 開発休止 | YouTube の動画のサムネイル | PlatinumGames公式チャンネル | 著作権は動画を制作した企業・チャンネル | [『プロジェクト G.G.』ティザートレーラー](https://www.youtube.com/watch?v=k9x0thJ6BsQ) | [famitsu.com](https://www.famitsu.com/article/202612/98089) |
@@ -1906,7 +1972,6 @@
 | 崎陽軒 シウマイ弁当 値上げ | 写真（ウィキメディア・コモンズ） | photo: Qurren (talk) Taken with Canon PowerShot G9 X | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Kiyoken Shumai Bento 2017-08.jpg](https://commons.wikimedia.org/wiki/File:Kiyoken_Shumai_Bento_2017-08.jpg) |  |
 | ランチ代300円未満 | YouTube の動画のサムネイル | TBS NEWS DIG Powered by JNN | 著作権は動画を制作した企業・チャンネル | [ランチ代“300円未満”が最多に？ ランチは“家計の調整役”止まらぬ物価高にどうやりくり？【Nスタ解説】｜TBS NEWS DIG](https://www.youtube.com/watch?v=t-zEoX12u54) | [youtube.com](https://www.youtube.com/watch?v=t-zEoX12u54) |
 | 年末ジャンボ宝くじ（2026年） | YouTube の動画のサムネイル | ANNnewsCH | 著作権は動画を制作した企業・チャンネル | [「年末ジャンボ宝くじ」発売開始 物価高のなか…100万円の当選本数は1.5倍増(2026年11月24日)](https://www.youtube.com/watch?v=kufs3kAU5sg) | [youtube.com](https://www.youtube.com/watch?v=kufs3kAU5sg) |
-| お年玉（2027年） | YouTube の動画のサムネイル | TBS NEWS DIG Powered by JNN | 著作権は動画を制作した企業・チャンネル | [物価高でもお年玉予算は3年ぶり増加「平均2万6671円」中学生5千円・高校生1万円…親の6割が「こどもNISA」で運用検討【Nスタ解説】｜TBS NEWS DIG](https://www.youtube.com/watch?v=ytgfGz7-uJA) | [youtube.com](https://www.youtube.com/watch?v=ytgfGz7-uJA) |
 | 電車内の編み物 | 写真（ウィキメディア・コモンズ） | Danielle Keller (Danielle:dk) | Public domain | [File:Knitting needles.jpg](https://commons.wikimedia.org/wiki/File:Knitting_needles.jpg) |  |
 | 勤務間インターバル義務化 | YouTube の動画のサムネイル | 日テレNEWS | 著作権は動画を制作した企業・チャンネル | [【勤務間インターバル制度】企業に導入義務化案 終業から次の始業までに一定の休息時間を確保](https://www.youtube.com/watch?v=SBDQOXuJNuA) | [youtube.com](https://www.youtube.com/watch?v=SBDQOXuJNuA) |
 | 短期養殖マグロ | 写真（ウィキメディア・コモンズ） | aes256 | [CC BY 2.1 jp](https://creativecommons.org/licenses/by/2.1/jp/deed.en) | [File:Pacific bluefin tuna.jpg](https://commons.wikimedia.org/wiki/File:Pacific_bluefin_tuna.jpg) |  |
@@ -1930,12 +1995,10 @@
 | 吉良大弥 | YouTube の動画のサムネイル | oricon | 著作権は動画を制作した企業・チャンネル | [吉良大弥、世界最速“2階級制覇”&フライ級統一への意気込みを語る「統一選はやってみたい」 『U-NEXT BOXING 大晦日編』公開練習](https://www.youtube.com/watch?v=c3fR4qm5gnE) | [youtube.com](https://www.youtube.com/watch?v=c3fR4qm5gnE) |
 | マンチェスター・ユナイテッド（90年ぶり最下位） | YouTube の動画のサムネイル | Manchester United | 著作権は動画を制作した企業・チャンネル | [Arsenal 3-2 Man Utd ｜ Highlights ｜ Premier League](https://www.youtube.com/watch?v=q8cYJ7AG1v8) | [youtube.com](https://www.youtube.com/watch?v=q8cYJ7AG1v8) |
 | クリスティアーノ・ロナウド（通算1000ゴールへ） | YouTube の動画のサムネイル | Fox Deportes | 著作権は動画を制作した企業・チャンネル | [¡CRISTIANO RONALDO CAMPEÓN! ｜ Al Ahli 1-3 Al Nassr ｜ Saudi Super Cup 2026](https://www.youtube.com/watch?v=X07NSOThRLE) | [youtube.com](https://www.youtube.com/watch?v=X07NSOThRLE) |
-| 山寺宏一『サザエさん』初出演 | 紹介用に公開している画像（OGP） | フジテレビ | 権利はフジテレビ | [fujitv.co.jp](https://www.fujitv.co.jp/fujitv/news/20261329.html) |  |
 | mofusand（アニメ） | YouTube の動画のサムネイル | QTORYチャンネル | 著作権は動画を制作した企業・チャンネル | [【公式】アニメ『mofusand』第1話「食欲爆発」](https://www.youtube.com/watch?v=HndNRf0UXjA) | [mofusand-anime.jp](https://mofusand-anime.jp/) |
 | 悪祓士のキヨシくん | YouTube の動画のサムネイル | TOHO animation チャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ『悪祓士のキヨシくん』特報｜2028 ON AIR｜制作：マッドハウス｜祓 清CV.波多野 翔](https://www.youtube.com/watch?v=iyuMUGLs--g) | [animeanime.jp](https://animeanime.jp/article/2026/12/21/105820.html) |
 | みどりのマキバオー 新作アニメ | YouTube の動画のサムネイル | スタジオぴえろ【公式】 | 著作権は動画を制作した企業・チャンネル | [TVアニメ『みどりのマキバオー』OP映像 ｜「走れマキバオー」F・MAP ｜ スタジオぴえろ【公式】](https://www.youtube.com/watch?v=Ko2yM6T3-WM) | [animeanime.jp](https://animeanime.jp/article/2026/12/16/105685.html) |
 | 第39回日刊スポーツ映画大賞 | YouTube の動画のサムネイル | 日刊スポーツ | 著作権は動画を制作した企業・チャンネル | [【第39回日刊スポーツ映画大賞】作品賞「わたしの知らない子どもたち」 西川美和監督受賞コメント](https://www.youtube.com/watch?v=0ybt2obhec0) | [nikkansports.com](https://www.nikkansports.com/entertainment/award/ns-cinema/) |
-| ザワつく!大晦日2026 | YouTube の動画のサムネイル | tvasahi | 著作権は動画を制作した企業・チャンネル | [【ザワつく！大晦日】2026年12月31日(木)放送](https://www.youtube.com/watch?v=fSvDNwtbMW0) | [youtube.com](https://www.youtube.com/watch?v=fSvDNwtbMW0) |
 | 西野莉世 | 𝕏 の投稿の画像 | 西野莉世（@risenishino） | 権利は投稿したアカウント | [投稿](https://x.com/risenishino/status/2128143428722762224) |  |
 | 真田十勇士 SHADOWS OF THE TEN NINJA | YouTube の動画のサムネイル | テレ朝ドラマ 公式ch | 著作権は動画を制作した企業・チャンネル | [Sanada Ten Braves: SHADOWS OF THE TEN NINJA 30-Second Teaser](https://www.youtube.com/watch?v=YPRIR-J_kpE) | [youtube.com](https://www.youtube.com/watch?v=YPRIR-J_kpE) |
 | だれかと書き初め | 紹介用に公開している画像（OGP） | だれかと書き初め | 権利はだれかと書き初め | [kakizome.games.shinonome.com](https://kakizome.games.shinonome.com/) |  |
@@ -1944,6 +2007,7 @@
 | 発表！今年イチバン聴いた歌～年間ミュージックアワード2026～ | 𝕏 の投稿の画像 | 【公式】発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜（@musicday_ntv） | 権利は投稿したアカウント | [投稿](https://x.com/musicday_ntv/status/2122087251270336839) |  |
 | IVE MUFGスタジアム（国立競技場）単独公演 | 𝕏 の投稿の画像 | IVE OFFICIAL JP（@IVEstarship_JP） | 権利は投稿したアカウント | [投稿](https://x.com/IVEstarship_JP/status/2135661692751085644) |  |
 | msm（森香澄） | YouTube の動画のサムネイル | 森香澄ちゃんねる | 著作権は動画を制作した企業・チャンネル | [msm「OKシステム」Official Music Video](https://www.youtube.com/watch?v=R1BcOJy3UgI) | [youtube.com](https://www.youtube.com/feeds/videos.xml?channel_id=UCiphrGPSPg29WlF9d2TpEKQ) |
+| SNS流行語大賞2026 | 紹介用に公開している画像（OGP） | イー・ガーディアン | 権利はイー・ガーディアン | [e-guardian.co.jp](https://www.e-guardian.co.jp/blog/20261126.html) |  |
 | Simeji presents Z世代トレンドアワード2026 | 𝕏 の投稿の画像 | Simeji（@Simeji_pr） | 権利は投稿したアカウント | [投稿](https://x.com/Simeji_pr/status/2125123062987432128) |  |
 | 薬師寺メイ | YouTube の動画のサムネイル | Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー | 著作権は動画を制作した企業・チャンネル | [【VCR STORY】はじめてのGTA、初日楽しむのです！【薬師寺メイ/ウラロジゲームカンパニー】](https://www.youtube.com/watch?v=VTZxL6BYqTA) | [kai-you.net](https://kai-you.net/article/97539) |
 | 小林悠（現役引退） | YouTube の動画のサムネイル | 川崎フロンターレ公式チャンネル - Kawasaki Frontale Official - | 著作権は動画を制作した企業・チャンネル | [【17年分のありがとう】小林悠のラストマッチを勝利で飾る! 今週のおまけ「THANK YU 11 ver.」をお届け! ｜Fan!Fun!FRONTALE『#98』｜#ファンフロ](https://www.youtube.com/watch?v=w3sDruHAOKM) | [youtube.com](https://www.youtube.com/watch?v=w3sDruHAOKM) |
@@ -1974,7 +2038,6 @@
 | BTS WORLD TOUR 'ARIRANG' IN JAPAN（MUFGスタジアム7デイズ） | 𝕏 の投稿の画像 | BTS JAPAN OFFICIAL（@BTS_jp_official） | 権利は投稿したアカウント | [投稿](https://x.com/BTS_jp_official/status/2132128423992569919) |  |
 | もちまる日記 引退 | YouTube の動画のサムネイル | もちまる日記 | 著作権は動画を制作した企業・チャンネル | [【最終回】7年間ありがとうございました🎉](https://www.youtube.com/watch?v=2hrnIwIL_XU) | [youtube.com](https://www.youtube.com/feeds/videos.xml?channel_id=UCplhkHsYKxXjTde1lq8F-4w) |
 | りかしん | YouTube の動画のサムネイル | フジテレビ SPORTSすぽると! | 著作権は動画を制作した企業・チャンネル | [【2026全日本フィギュア】 紀平梨花／西山真瑚 組 アイスダンスRD 解説「手の動きもピタリ揃ってます」 #figureskating #全日本フィギュア #フィギュアスケート](https://www.youtube.com/watch?v=ffCaZ_msN9k) | [fujitv.co.jp](https://www.fujitv.co.jp/sports/skate/japan/movie.html) |
-| 第103回東京箱根間往復大学駅伝競走 | YouTube の動画のサムネイル | 日テレスポーツ【公式】 | 著作権は動画を制作した企業・チャンネル | [【第103回箱根駅伝】“最強チーム”で大学駅伝3冠へ！“山の名探偵” 早稲田大学の工藤慎作「3冠して卒業したい」｜2年生エース＆令和の三羽烏･･･盤石布陣で箱根路へ](https://www.youtube.com/watch?v=k6lnSOnwz20) | [youtube.com](https://www.youtube.com/watch?v=k6lnSOnwz20) |
 | サンシャイン池崎 結婚 | 𝕏 の投稿（文章を掲載） | サンシャイン池崎 超公式🐤（@ikezaki_YEAH） | 権利は投稿したアカウント | [投稿](https://x.com/ikezaki_YEAH/status/2137011081398628791) |  |
 | 2027年度予算案 | YouTube の動画のサムネイル | ANNnewsCH | 著作権は動画を制作した企業・チャンネル | [【速報】来年度予算案 151.6兆円を閣議決定 3年連続過去最大 新規国債発行39.5兆円(2026年12月25日)](https://www.youtube.com/watch?v=iWIBBzpY1Uk) | [youtube.com](https://www.youtube.com/watch?v=iWIBBzpY1Uk) |
 | サカナクション | YouTube の動画のサムネイル | サカナクション sakanaction | 著作権は動画を制作した企業・チャンネル | [12/31(木)19:20から放送第77回NHK紅白歌合戦サカナクションが披露する曲目が決定しました。「夜の踊り子」「新宝島」の2曲お送りします。#NHK紅白 #紅白歌合戦](https://www.youtube.com/watch?v=8r3KXDdFwsA) | [youtube.com](https://www.youtube.com/feeds/videos.xml?channel_id=UCli_j3KPGhsF1Mv1AK17UPA) |
@@ -1989,7 +2052,6 @@
 | 業物語 かれんオウガ | YouTube の動画のサムネイル | アニプレックス チャンネル | 著作権は動画を制作した企業・チャンネル | [『業物語 かれんオウガ』 第2弾PV｜〈物語〉シリーズ オフ&モンスターシーズン](https://www.youtube.com/watch?v=81NKxsWgdvM) | [monogatari-series.com](https://www.monogatari-series.com/news/?id=71944) |
 | ジャイアントお嬢様 | YouTube の動画のサムネイル | DMM pictures | 著作権は動画を制作した企業・チャンネル | [TVアニメ『ジャイアントお嬢様』メインPV｜2027年1月11日（月）から放送開始！](https://www.youtube.com/watch?v=YxPhhpgovlk) | [giant-ojosama-anime.com](https://giant-ojosama-anime.com/movie/) |
 | 鍋に弾丸を受けながら | YouTube の動画のサムネイル | Asmik Ace Anime Channel | 著作権は動画を制作した企業・チャンネル | [TVアニメ「鍋に弾丸を受けながら」メインPV](https://www.youtube.com/watch?v=r3LJQQ7y_w0) | [nabetama.asmik-ace.co.jp](https://nabetama.asmik-ace.co.jp/) |
-| ドリーム東西ネタ合戦2027 | YouTube の動画のサムネイル | TBS公式 YouTuboo | 著作権は動画を制作した企業・チャンネル | [『ドリーム東西ネタ合戦2026』元日恒例！今ノリに乗っている芸人たちのNo.1ネタをたっぷりとお届け!!【TBS】](https://www.youtube.com/watch?v=en1I6KUmg0E) | [youtube.com](https://www.youtube.com/watch?v=en1I6KUmg0E) |
 | 生マツコ | YouTube の動画のサムネイル | Netflix Japan | 著作権は動画を制作した企業・チャンネル | [『生マツコ』予告編 - Netflix](https://www.youtube.com/watch?v=Zd3sYKB312U) | [crank-in.net](https://www.crank-in.net/news/196866/1) |
 | 年末大富豪バトル | 紹介用に公開している画像（OGP） | 日本テレビ | 権利は日本テレビ | [ntv.co.jp](https://www.ntv.co.jp/nenmatsu-daifugou/) |  |
 | Mr.MYSTERY? | YouTube の動画のサムネイル | TBS公式 YouTuboo | 著作権は動画を制作した企業・チャンネル | [60秒ロングスポット解禁！柳楽優弥vs大泉洋！1月17日(日)21時スタート！日曜劇場『Mr.MYSTERY?』【TBS】](https://www.youtube.com/watch?v=S1vuRKhxzAU) | [tbs.co.jp](https://www.tbs.co.jp/mrmystery/) |
@@ -2019,7 +2081,6 @@
 | JAM Project（ギネス世界記録） | YouTube の動画のサムネイル | JAM Project Official Channel | 著作権は動画を制作した企業・チャンネル | [『スーパーロボット大戦』35周年記念 JAM Project 主題歌コンプリートアルバム＆数量限定生産BOX スポット映像](https://www.youtube.com/watch?v=0O2_auz-6wA) | [youtube.com](https://www.youtube.com/@jamproject/videos) |
 | ONE WEEK WONDER（BRAHMAN×ELLEGARDEN） | 写真（ウィキメディア・コモンズ） | きりしまゆうき | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Zepp Haneda.jpg](https://commons.wikimedia.org/wiki/File:Zepp_Haneda.jpg) |  |
 | 二度寝を許さない猫（imase） | YouTube の動画のサムネイル | imase | 著作権は動画を制作した企業・チャンネル | [【imase】「二度寝を許さない猫」( Music Video )](https://www.youtube.com/watch?v=y0UcIw9UWlY) | [realsound.jp](https://realsound.jp/2026/12/post-2629028.html) |
-| あけおめスタンプ2027 | 紹介用に公開している画像（OGP） | LINEヤフー株式会社 | 権利はLINEヤフー株式会社 | [lycorp.co.jp](https://www.lycorp.co.jp/ja/news/release/021070/) |  |
 | それもうあった？ | 紹介用に公開している画像（OGP） | それもうあった？ | 権利はそれもうあった？ | [existed.tools.niwatoliver.dev](https://existed.tools.niwatoliver.dev/) |  |
 | クシクラゲ合体実験（ニコニコサイエンス） | YouTube の動画のサムネイル | ニコニコニュース文化部 | 著作権は動画を制作した企業・チャンネル | [【PART1】世界初！？「クシクラゲ」合体実験に挑戦！長時間研究＆観察生放送～基礎生物学研究所～ #ニコニコサイエンス](https://www.youtube.com/watch?v=2-oifbiTV_M) | [kai-you.net](https://kai-you.net/article/97410) |
 | minsaka 2026年総まとめレポート | 紹介用に公開している画像（OGP） | www.sakaseru.jp | 権利はwww.sakaseru.jp | [sakaseru.jp](https://www.sakaseru.jp/mina) |  |
@@ -2034,7 +2095,6 @@
 | J-TOUR（ジャパン・ゴルフツアー） | 紹介用に公開している画像（OGP） | 日本ゴルフツアー機構（JGTO） | 権利は日本ゴルフツアー機構（JGTO） | [jgto.org](https://www.jgto.org/news/36082) |  |
 | FISスキーフライング世界選手権2026 | 写真（ウィキメディア・コモンズ） | Jeses | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Heini Klopfer Schanze Worldchampionships 2008.JPG](https://commons.wikimedia.org/wiki/File:Heini_Klopfer_Schanze_Worldchampionships_2008.JPG) |  |
 | ユニチカ | 写真（ウィキメディア・コモンズ） | Asacyan | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Unitika kinenkan 01.jpg](https://commons.wikimedia.org/wiki/File:Unitika_kinenkan_01.jpg) |  |
-| Appleの初売り（2027年） | 写真（ウィキメディア・コモンズ） | RuinDig/Yuki Uchida | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Apple-Store-Marunouchi---2023-04 01.jpg](https://commons.wikimedia.org/wiki/File:Apple-Store-Marunouchi---2023-04_01.jpg) |  |
 | ホンダ 社長交代 | YouTube の動画のサムネイル | FNNプライムオンライン | 著作権は動画を制作した企業・チャンネル | [ホンダ新社長に49歳の四竈取締役 6年ぶり交代「強さは現場にある」（2026年12月10日）](https://www.youtube.com/watch?v=IBOTsDQVpmM) | [youtube.com](https://www.youtube.com/watch?v=IBOTsDQVpmM) |
 | ダイハツ 軽ストロングハイブリッド | YouTube の動画のサムネイル | TBS NEWS DIG Powered by JNN | 著作権は動画を制作した企業・チャンネル | [ダイハツ EVではなくハイブリッドなぜ？軽自動車向け本格的なハイブリッド技術を小型化 これまでのガソリン軽自動車より2～3割燃費向上｜TBS NEWS DIG](https://www.youtube.com/watch?v=87jwAwwI2xM) | [youtube.com](https://www.youtube.com/watch?v=87jwAwwI2xM) |
 | デンソー ローム買収提案 | 写真（ウィキメディア・コモンズ） | ja:利用者:Ritsuka | CC BY-SA 3.0 | [File:ROHM2497.jpg](https://commons.wikimedia.org/wiki/File:ROHM2497.jpg) |  |
@@ -2071,7 +2131,6 @@
 | 三浦佳生 | YouTube の動画のサムネイル | フジテレビ SPORTSすぽると! | 著作権は動画を制作した企業・チャンネル | [【2026全日本フィギュア】 三浦佳生 選手 男子SP 「今大会唯一の後半4回転！」](https://www.youtube.com/watch?v=S2HuO0cdLv4) | [youtube.com](https://www.youtube.com/watch?v=S2HuO0cdLv4) |
 | 北の富士（北の若から改名） | YouTube の動画のサムネイル | 日本相撲協会公式チャンネル | 著作権は動画を制作した企業・チャンネル | [大相撲 北の若(八角部屋)ー嘉陽(中村部屋)＜令和８年九月場所・１４日目＞SUMO](https://www.youtube.com/watch?v=cUKtE3eHgzE) | [youtube.com](https://www.youtube.com/watch?v=cUKtE3eHgzE) |
 | 富永啓生 | YouTube の動画のサムネイル | B.LEAGUE | 著作権は動画を制作した企業・チャンネル | [【富永啓生】今季3度目の40得点超え💥日本最恐スコアラーが新記録樹立！｜北海道vs群馬｜B.PREMIER｜12.27.2026｜Bリーグ](https://www.youtube.com/watch?v=inGaO7rIuDc) | [youtube.com](https://www.youtube.com/watch?v=inGaO7rIuDc) |
-| ニューイヤー駅伝2027 | YouTube の動画のサムネイル | TBS陸上ちゃんねる【公式】 | 著作権は動画を制作した企業・チャンネル | [【駅伝日本一決定戦】ニューイヤー駅伝2027！今大会から上位10チームにシード権、応援サポーターに&TEAM Kさんが就任！](https://www.youtube.com/watch?v=mTfbixHgG5w) | [youtube.com](https://www.youtube.com/watch?v=mTfbixHgG5w) |
 | 三井住友FG イエス銀行買収 | 写真（ウィキメディア・コモンズ） | Kakidai | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:SMBC Head Office Building 2024.jpg](https://commons.wikimedia.org/wiki/File:SMBC_Head_Office_Building_2024.jpg) |  |
 | Sakana AI | 紹介用に公開している画像（OGP） | sakana.ai | 権利はsakana.ai | [sakana.ai](https://sakana.ai/sakana-ai-app/) |  |
 | ANA 国内線新運賃 | 写真（ウィキメディア・コモンズ） | Kentaro Iemoto from Tokyo, Japan | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [File:ANA B777-300(JA779A) (3491079989).jpg](https://commons.wikimedia.org/wiki/File:ANA_B777-300%28JA779A%29_%283491079989%29.jpg) |  |
@@ -2118,6 +2177,7 @@
 | 耐量子暗号（PQC） | YouTube の動画のサムネイル | テレ東BIZ ダイジェスト | 著作権は動画を制作した企業・チャンネル | [暗号技術に解読リスク 米情報機関が警告【モーサテ】](https://www.youtube.com/watch?v=WO7Rlj9CXlk) | [youtube.com](https://www.youtube.com/watch?v=WO7Rlj9CXlk) |
 | JX金属 | YouTube の動画のサムネイル | 東洋経済オンライン | 著作権は動画を制作した企業・チャンネル | [【JX金属 AIだけじゃない“好調”の実態】上場から1年あまりで株価5倍／JX金属に吹く「AIブーム」の追い風／業績拡大は「AI以外」の要因も／「3つの事業」で稼ぐ／相次ぐ設備投資／今後の見通しと課題](https://www.youtube.com/watch?v=jRTPTIUf_CE) | [youtube.com](https://www.youtube.com/watch?v=jRTPTIUf_CE) |
 | フジクラ | YouTube の動画のサムネイル | テレ東BIZ ダイジェスト | 著作権は動画を制作した企業・チャンネル | [“AI銘柄”フジクラ ストップ安 今期減益見通しと発表【WBS】](https://www.youtube.com/watch?v=_bymTkM5epY) | [youtube.com](https://www.youtube.com/watch?v=_bymTkM5epY) |
+| 成瀬は都を駆け抜ける | 紹介用に公開している画像（OGP） | 新潮社 | 権利は新潮社 | [shinchosha.co.jp](https://www.shinchosha.co.jp/book/354953/) |  |
 | 幽冥の岸 十二国記 | YouTube の動画のサムネイル | 新潮社 | 著作権は動画を制作した企業・チャンネル | [小野不由美「十二国記」シリーズ、7年ぶりの新刊『幽冥の岸』PV](https://www.youtube.com/watch?v=LoD7xTBmYxk) | [shinchosha.co.jp](https://www.shinchosha.co.jp/12kokuki/) |
 | THE ONE PIECE | YouTube の動画のサムネイル | ONE PIECE公式YouTubeチャンネル | 著作権は動画を制作した企業・チャンネル | [【THE ONE PIECE】本予告](https://www.youtube.com/watch?v=hafbo5FetlY) | [the-one-piece.net](https://the-one-piece.net/) |
 | 目黒蓮 | 写真（ウィキメディア・コモンズ） | Johnny & Associates, Inc. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Ren Meguro Snow Man.jpg](https://commons.wikimedia.org/wiki/File:Ren_Meguro_Snow_Man.jpg) |  |
@@ -2155,10 +2215,11 @@
 | ドリコの図書艦 | YouTube の動画のサムネイル | Rejet info | 著作権は動画を制作した企業・チャンネル | [【Rejet】ドリコの図書艦 Nintendo Switch™ オープニングムービー](https://www.youtube.com/watch?v=-CRBzwu60QU) | [automaton-media.com](https://automaton-media.com/articles/newsjp/20261228-487641/) |
 | 日立の樹 新CM（この木なんの木） | YouTube の動画のサムネイル | Hitachi | 著作権は動画を制作した企業・チャンネル | [日立 企業CM「進め、世界。」編（60秒）](https://www.youtube.com/watch?v=P2AxHsWGeoY) | [youtube.com](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=P2AxHsWGeoY&format=json) |
 | 介護報酬 過去最大の引き上げ（2027年度改定） | YouTube の動画のサムネイル | 日テレNEWS | 著作権は動画を制作した企業・チャンネル | [【高市首相】介護報酬引き上げ要望に「財務省なぎ倒すのを手伝って」](https://www.youtube.com/watch?v=Tg1fqilekFU) | [youtube.com](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Tg1fqilekFU&format=json) |
+| 泡盛 本土復帰後初の製造免許（LANDO） | 写真（ウィキメディア・コモンズ） | Blue Lotus from Okinawa | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Awamori by Blue Lotus in Okinawa.jpg](https://commons.wikimedia.org/wiki/File:Awamori_by_Blue_Lotus_in_Okinawa.jpg) |  |
 | 阪急大阪梅田駅 再開発（芝田1丁目計画） | 写真（ウィキメディア・コモンズ） | NatsuTV | CC0 | [File:阪急大阪梅田駅全景.jpg](https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg) |  |
 | 稲庭うどん（GI登録） | 写真（ウィキメディア・コモンズ） | Cal3135 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:稲庭うどん.jpg](https://commons.wikimedia.org/wiki/File:%E7%A8%B2%E5%BA%AD%E3%81%86%E3%81%A9%E3%82%93.jpg) |  |
 | Lemon（米津玄師） | YouTube の動画のサムネイル | Kenshi Yonezu 米津玄師 | 著作権は動画を制作した企業・チャンネル | [米津玄師 Kenshi Yonezu - Lemon](https://www.youtube.com/watch?v=SX_ViT4Ra7k) | [billboard-japan.com](https://www.billboard-japan.com/d_news/detail/168680/2) |
-| THE YELLOW MONKEY TOUR 2027 THE COUNTDOWN ～DNA TOUR～ | YouTube の動画のサムネイル | THE YELLOW MONKEY | 著作権は動画を制作した企業・チャンネル | [【期間限定公開】メカラウロコ・27 - 真珠色の革命時代〜Pearl Light Of Revolution〜 (2016.12.28)](https://www.youtube.com/watch?v=JPUH2K7zHn0) | [youtube.com](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=JPUH2K7zHn0&format=json) |
+| THE YELLOW MONKEY TOUR 2027 THE COUNTDOWN ～DNA TOUR～ | 紹介用に公開している画像（OGP） | THE YELLOW MONKEY オフィシャルサイト | 権利はTHE YELLOW MONKEY オフィシャルサイト | [theyellowmonkey.jp](https://theyellowmonkey.jp/) |  |
 | CUTIE STREET 韓国デビュー | YouTube の動画のサムネイル | KAWAII LAB. | 著作権は動画を制作した企業・チャンネル | [【韓国版MV】CUTIE STREET『ぷりきゅきゅ（프리큐큐）』](https://www.youtube.com/watch?v=xF8hmrm6DaA) | [youtube.com](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=xF8hmrm6DaA&format=json) |
 | La la la（Kis-My-Ft2） | YouTube の動画のサムネイル | Kis-My-Ft2 | 著作権は動画を制作した企業・チャンネル | [Kis-My-Ft2 / 「La la la」 Music Video](https://www.youtube.com/watch?v=QixNKXTpbMM) | [youtube.com](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=QixNKXTpbMM&format=json) |
 | 日向坂46「8回目のひな誕祭」 | YouTube の動画のサムネイル | 日向坂46 OFFICIAL YouTube CHANNEL | 著作権は動画を制作した企業・チャンネル | [日向坂46 Blu-ray＆DVD『7周年記念MEMORIAL LIVE「7回目のひな誕祭 〜Welcome to HINATAZAKA ROCKESTRA〜」in 横浜スタジアム』ダイジェスト映像](https://www.youtube.com/watch?v=GrlUrL0ihLU) | [youtube.com](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=GrlUrL0ihLU&format=json) |
@@ -2181,5 +2242,114 @@
 | 機動戦士ガンダム バトルオペレーション２ オンラインサービス終了 | YouTube の動画のサムネイル | ガンダムチャンネル | 著作権は動画を制作した企業・チャンネル | [「機動戦士ガンダム バトルオペレーション２」PlayStation®版＆Steam®版バトオペ情報局｜2026年12月度](https://www.youtube.com/watch?v=srnBmSvFoj0) | [famitsu.com](https://www.famitsu.com/article/202612/98831) |
 | インペリアル・ブランズ買収（JT・アルトリア） | YouTube の動画のサムネイル | テレ東BIZ ダイジェスト | 著作権は動画を制作した企業・チャンネル | [英たばこ JT買収案に賛同 6兆2000億円 5回目の提案で【WBS】](https://www.youtube.com/watch?v=c-qseSfCPUc) | [youtube.com](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=c-qseSfCPUc&format=json) |
 | 米津玄師 2026 TOUR / GHOST | YouTube の動画のサムネイル | LiveNationUK | 著作権は動画を制作した企業・チャンネル | [KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST ｜ Live Nation UK](https://www.youtube.com/watch?v=7Kb9f986Iho) | [youtube.com](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=7Kb9f986Iho&format=json) |
+| Google Pixel 11 | 紹介用に公開している画像（OGP） | Google Japan Blog | 権利はGoogle Japan Blog | [blog.google](https://blog.google/intl/ja-jp/products/devices-services/google-pixel-11-pro-xl/) |  |
 | イイじゃん（M!LK） | YouTube の動画のサムネイル | M!LK | 著作権は動画を制作した企業・チャンネル | [M!LK - イイじゃん(Official Music Video) 【第76回NHK紅白歌合戦歌唱曲】](https://www.youtube.com/watch?v=GW-XMhRQDFI) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%A4%E3%81%98%E3%82%83%E3%82%93) |
 | 中学校あてクイズ（guess hub） | 紹介用に公開している画像（OGP） | guess hub | 権利はguess hub | [guess.stu345.com](https://guess.stu345.com/schools/) |  |
+| 少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展 | 写真（ウィキメディア・コモンズ） | Kakidai | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:2018 National Art Center, Tokyo.jpg](https://commons.wikimedia.org/wiki/File:2018_National_Art_Center,_Tokyo.jpg) |  |
+| 赤ずきん、旅の途中で死体と出会う。（テレビアニメ） | YouTube の動画のサムネイル | ぽにきゃん-Anime PONY CANYON | 著作権は動画を制作した企業・チャンネル | [TVアニメ「赤ずきん、旅の途中で死体と出会う。」PV第2弾｜2027年1月11日より毎週月曜日 TOKYO MX、ＢＳ日テレ、読売テレビにて放送開始！](https://www.youtube.com/watch?v=ArgPiBXOZew) | [akazukin-anime.com](https://akazukin-anime.com/) |
+| ブレス（テレビアニメ） | YouTube の動画のサムネイル | アニプレックス チャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ『ブレス』PV第2弾｜OPテーマ：tuki.「ぶんしゃからか」](https://www.youtube.com/watch?v=P1819uxciP8) | [bless-anime.com](https://bless-anime.com/) |
+| 茉莉花官吏伝（テレビアニメ） | YouTube の動画のサムネイル | KADOKAWAanime | 著作権は動画を制作した企業・チャンネル | [TVアニメ『茉莉花官吏伝』メインPV第2弾｜EDテーマ：さらさ「諦めの悪い星」【2027年1月5日(火)放送開始】](https://www.youtube.com/watch?v=KM5nCIwvmbQ) | [matsurika-anime.com](https://matsurika-anime.com/) |
+| メラ×デス 死神と僕の異常な恋 | YouTube の動画のサムネイル | 【モンスト】ストライクワールド公式 | 著作権は動画を制作した企業・チャンネル | [【PV第3弾】「メラ×デス 死神と僕の異常な恋」エンディングテーマ Kvi Baba「しぬくらいに」](https://www.youtube.com/watch?v=viFbNCcP2hM) | [anime.monster-strike.com](https://anime.monster-strike.com/meradeath/) |
+| 雑用付与術師が自分の最強に気付くまで（テレビアニメ） | YouTube の動画のサムネイル | StarryCube 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ『雑用付与術師が自分の最強に気付くまで』第3弾PV｜2027.1.4ON AIR｜Mori Calliope「revive」](https://www.youtube.com/watch?v=hELUzP0tcAg) | [zatsuyofuyo-pr.com](https://zatsuyofuyo-pr.com/) |
+| 世界最高の暗殺者、異世界貴族に転生する Season2 | YouTube の動画のサムネイル | KADOKAWAanime | 著作権は動画を制作した企業・チャンネル | [TVアニメ『世界最高の暗殺者、異世界貴族に転生する』メインPV第1弾｜Season2 2027年1月放送決定！](https://www.youtube.com/watch?v=DAXn92SSHIo) | [ansatsu-kizoku.jp](https://ansatsu-kizoku.jp/) |
+| アラフォー賢者の異世界生活日記（テレビアニメ） | YouTube の動画のサムネイル | KADOKAWAanime | 著作権は動画を制作した企業・チャンネル | [TVアニメ『アラフォー賢者の異世界生活日記』メインPV ｜ 2027年1月4日(月)より放送・配信開始！](https://www.youtube.com/watch?v=FKMTWu5Lzok) | [arafo-kenja.com](https://arafo-kenja.com/) |
+| 劇団四季『ロボット・イン・ザ・ガーデン』 | YouTube の動画のサムネイル | shikichannel | 著作権は動画を制作した企業・チャンネル | [劇団四季：ロボット・イン・ザ・ガーデン：プロモーションVTR](https://www.youtube.com/watch?v=0bLV_bwF8LM) | [shiki.jp](https://www.shiki.jp/applause/robot/) |
+| The Wildcard Club×ファミリーマート | YouTube の動画のサムネイル | The Wildcard Club | 著作権は動画を制作した企業・チャンネル | [What is The Wildcard Club? ｜ Club Orientation 101](https://www.youtube.com/watch?v=UUDSjf0U-Ks) | [kai-you.net](https://kai-you.net/article/97518) |
+| ダウンロードフォルダ消失（にじさんじ） | YouTube の動画のサムネイル | 夜牛詩乃 / Yagyu Shino【にじさんじ】 | 著作権は動画を制作した企業・チャンネル | [〖 作業雑談 〗ダウンロードフォルダ全移行計画〖 にじさんじ / 夜牛詩乃 〗](https://www.youtube.com/watch?v=ReLZqDhPqTg) | [kai-you.net](https://kai-you.net/article/97348) |
+| ホロウナイト シルクソング「Sea of Sorrow」 | YouTube の動画のサムネイル | Team Cherry | 著作権は動画を制作した企業・チャンネル | [Hollow Knight: Silksong - Sea of Sorrow - Launch Trailer](https://www.youtube.com/watch?v=7hj4g173FhM) | [famitsu.com](https://www.famitsu.com/article/202611/95382) |
+| Fit Boxing 刀剣乱舞 -出陣！えくささいず本丸- | 紹介用に公開している画像（OGP） | Fit Boxing 刀剣乱舞 -出陣！えくささいず本丸-（フィットボクシング 刀剣乱舞） ｜ Nintendo Switch ｜ Nintendo Switch 2 | 権利はFit Boxing 刀剣乱舞 -出陣！えくささいず本丸-（フィットボクシング 刀剣乱舞） ｜ Nintendo Switch ｜ Nintendo Switch 2 | [fitboxing.net](https://fitboxing.net/toukenranbu/) |  |
+| メタルスラッグ アルティメット コレクション | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [METAL SLUG ULTIMATE COLLECTION ［Nintendo Direct 2026.9.9］](https://www.youtube.com/watch?v=XRdc8LXUP-M) | [dengekionline.com](https://dengekionline.com/article/202609/87383) |
+| 封神演義 逆命承天 | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [封神演義 逆命承天 ［Nintendo Direct 2026.9.9］](https://www.youtube.com/watch?v=5-G9qOT7gH8) | [dengekionline.com](https://dengekionline.com/article/202609/87373) |
+| ロイヤルキングダム | YouTube の動画のサムネイル | Royal Kingdom | 著作権は動画を制作した企業・チャンネル | [Royal Kingdom ｜ Official Trailer](https://www.youtube.com/watch?v=sqgn9kJwyXY) | [dreamgames.com](https://www.dreamgames.com/games/royal-kingdom) |
+| CloverPit | 紹介用に公開している画像（OGP） | store.steampowered.com | 権利はstore.steampowered.com | [store.steampowered.com](https://store.steampowered.com/app/3314790/CloverPit/) |  |
+| 薬屋のひとりごと ～偽りの皇弟～ | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [薬屋のひとりごと ～偽りの皇弟～ ［Nintendo Direct 2026.9.9］](https://www.youtube.com/watch?v=-IVXf9ZBTE0) | [dengekionline.com](https://dengekionline.com/article/202609/87388) |
+| KANKERI - Kick the Can Online | YouTube の動画のサムネイル | KANKERI - Kick the Can Online | 著作権は動画を制作した企業・チャンネル | [【TRAILER】KANKERI - Kick the Can Online](https://www.youtube.com/watch?v=bLMy_NhtkyY) | [famitsu.com](https://www.famitsu.com/article/202701/98781) |
+| 嵯峨野トロッコ列車 旧車両の運行終了（2026年12月） | 写真（ウィキメディア・コモンズ） | Toshinori baba | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Sagano scenic railway hotsukyo.jpg](https://commons.wikimedia.org/wiki/File:Sagano_scenic_railway_hotsukyo.jpg) |  |
+| Les Saveurs 志摩（近鉄19400系） | 写真（ウィキメディア・コモンズ） | さりと | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Kintetsu 19400 series between Kintetsu-Tomida and Kawagoe-Tomisuhara.jpg](https://commons.wikimedia.org/wiki/File:Kintetsu_19400_series_between_Kintetsu-Tomida_and_Kawagoe-Tomisuhara.jpg) |  |
+| くしろ湿原ノロッコ号 運転終了 | 写真（ウィキメディア・コモンズ） | SElefant | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Kushiro Shitsugen Norokko in Toro Station.jpg](https://commons.wikimedia.org/wiki/File:Kushiro_Shitsugen_Norokko_in_Toro_Station.jpg) |  |
+| TOMOO | YouTube の動画のサムネイル | TOMOO | 著作権は動画を制作した企業・チャンネル | [TOMOO - 泳げない (Live from "Estuary" , 2022)](https://www.youtube.com/watch?v=f6Jiw0qQ3zI) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/TOMOO) |
+| ハートの奥まで探してよ（back number） | YouTube の動画のサムネイル | 【公式】ドラえもん / 藤子・F・不二雄チャンネル | 著作権は動画を制作した企業・チャンネル | [【予告映像】『映画ドラえもん のび太の蒸気時間車』 主題歌⌇back number「ハートの奥まで探してよ」＜2027年3月5日（金）公開！＞](https://www.youtube.com/watch?v=PFIrfbGWrQ8) | [backnumber.info](https://backnumber.info/) |
+| 高中正義（ワールドツアー2026） | YouTube の動画のサムネイル | 高中正義 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [待望のワールドツアーのロンドン公演を完全収録したBlu-ray「SUPER TAKANAKA WORLD LIVE 2026」8/12発売!!世界が熱狂した高中正義、奇跡のロンドン公演を収録](https://www.youtube.com/watch?v=zp9P9fDYrQ0) | [takanaka.com](https://takanaka.com/) |
+| The Fate of Ophelia（テイラー・スウィフト） | YouTube の動画のサムネイル | Taylor Swift | 著作権は動画を制作した企業・チャンネル | [Taylor Swift - The Fate of Ophelia (Official Music Video)](https://www.youtube.com/watch?v=ko70cExuzZM) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%82%B6%E3%83%BB%E3%83%95%E3%82%A7%E3%82%A4%E3%83%88%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%82%AA%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AA%E3%82%A2) |
+| かげろう（Vaundy） | YouTube の動画のサムネイル | Vaundy | 著作権は動画を制作した企業・チャンネル | [かげろう / Vaundy：MUSIC VIDEO (夏の高校野球応援ソング/「熱闘甲子園」テーマソング)](https://www.youtube.com/watch?v=gY-7i-T76o0) | [fashion-press.net](https://www.fashion-press.net/news/147176) |
+| テトリス（柊マグネタイト） | YouTube の動画のサムネイル | 柊マグネタイト | 著作権は動画を制作した企業・チャンネル | [テトリス / 重音テトSV](https://www.youtube.com/watch?v=Soy4jGPHr3g) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%88%E3%83%AA%E3%82%B9_%28%E6%9F%8A%E3%83%9E%E3%82%B0%E3%83%8D%E3%82%BF%E3%82%A4%E3%83%88%E3%81%AE%E6%9B%B2%29) |
+| #情とは（This is LAST） | YouTube の動画のサムネイル | This is LAST | 著作権は動画を制作した企業・チャンネル | [This is LAST「#情とは」(ABEMA「花束とオオカミちゃんには騙されない」挿入歌) MUSIC VIDEO](https://www.youtube.com/watch?v=UKb7zkAqDps) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/This_is_LAST) |
+| 2026 MBC歌謡大祭典 | YouTube の動画のサムネイル | MBCkpop | 著作権は動画を制作した企業・チャンネル | [［2026 MBC 가요대제전］ Stray Kids (스트레이 키즈) - SLASH + RUN IT, MBC 261231 방송](https://www.youtube.com/watch?v=DaQBpq1c7rk) | [youtube.com](https://www.youtube.com/@MBCkpop/videos) |
+| 清宮海斗 GHCヘビー級王座奪還 | YouTube の動画のサムネイル | プロレスリング・ノア公式チャンネル | 著作権は動画を制作した企業・チャンネル | [清宮海斗が内藤哲也に勝利！ついに至宝奪還、2年ぶりにGHCヘビー級チャンピオンに！次期挑戦者にジャック・モリス＆煌牙が名乗りを挙げる！｜12.31横浜BUNTAIはレッスルユニバース見逃し配信中！](https://www.youtube.com/watch?v=DLQsdsNFSxc) | [noah.co.jp](https://www.noah.co.jp/) |
+| 塙元輝（全日本プロレスデビュー） | YouTube の動画のサムネイル | 全日本プロレス ALL JAPAN PRO-WRESTLEING | 著作権は動画を制作した企業・チャンネル | [塙元輝、大晦日・代々木で魂のデビュー戦!!【#ゼンニチ大晦日】](https://www.youtube.com/watch?v=f9jd-5HSs0U) | [all-japan.co.jp](https://www.all-japan.co.jp/) |
+| Skyblivion | YouTube の動画のサムネイル | Rebelzize | 著作権は動画を制作した企業・チャンネル | [Skyblivion Summit ｜ Release Date Revealed & Final Developer Diary](https://www.youtube.com/watch?v=axN2y-pwBOY) | [gamespark.jp](https://www.gamespark.jp/article/2027/01/01/176671.html) |
+| ハッピーサンライズ！'27（PSO2 NGS） | 紹介用に公開している画像（OGP） | 『PSO2 ニュージェネシス』プレイヤーズサイト｜SEGA | 権利は『PSO2 ニュージェネシス』プレイヤーズサイト｜SEGA | [pso2.jp](https://pso2.jp/players/) |  |
+| ∀ガンダム＆ターンX（バトオペ2） | YouTube の動画のサムネイル | ガンダムチャンネル | 著作権は動画を制作した企業・チャンネル | [PS5®/PS4®『機動戦士ガンダム バトルオペレーション２』∀ガンダム＆ターンX｜新機体参戦PV特別版](https://www.youtube.com/watch?v=vNA5AYEnEjY) | [4gamer.net](https://www.4gamer.net/games/550/G055019/20261226001/) |
+| 岡崎朋美（カーリング協会会長） | 写真（ウィキメディア・コモンズ） | McSmit | Public domain | [File:Tomomi Okazaki (2006).jpg](https://commons.wikimedia.org/wiki/File:Tomomi_Okazaki_%282006%29.jpg) |  |
+| 獣王武神ダンデヴァイン | YouTube の動画のサムネイル | GOOD SMILE CHANNEL | 著作権は動画を制作した企業・チャンネル | [【合体神シリーズ】プロジェクトティザーPV](https://www.youtube.com/watch?v=QX13w3xFaWU) | [natalie.mu](https://natalie.mu/comic/news/674668) |
+| 魔法科高校の劣等生（アニメ第2部） | YouTube の動画のサムネイル | アニプレックス チャンネル | 著作権は動画を制作した企業・チャンネル | [「魔法科高校の劣等生」より新年のご挨拶 ２０２７](https://www.youtube.com/watch?v=h_d8duK0-og) | [natalie.mu](https://natalie.mu/comic/news/705642) |
+| 真・侍伝 YAIBA（第2期 かぐや編） | YouTube の動画のサムネイル | ShoProアニメチャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ「真･侍伝 YAIBA」第2期かぐや編 メインPV｜2027年1月9日（土）夕方5時30分放送開始！読売テレビ・日本テレビ系全国ネットにて！](https://www.youtube.com/watch?v=tvlnX7dBve0) | [yaiba-pr.com](https://www.yaiba-pr.com/) |
+| 黒岩メダカに私の可愛いが通じない Season2 | YouTube の動画のサムネイル | DMM pictures | 著作権は動画を制作した企業・チャンネル | [TVアニメ『黒岩メダカに私の可愛いが通じない Season2』本PV｜2027年1月5日（火）24:00～テレ東系列にて放送開始！](https://www.youtube.com/watch?v=dQx6SfmOiN0) | [monaxmedaka.com](https://monaxmedaka.com/news/386/) |
+| ラーメン赤猫 其の二 | YouTube の動画のサムネイル | ギャガ公式チャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ『ラーメン赤猫 其の二』メインPV ｜ 2027年1月10日（日）からテレ東系列、BS11ほかにて放送開始！](https://www.youtube.com/watch?v=AgruQ6MGB4Y) | [ramenakaneko.com](https://ramenakaneko.com/) |
+| 白夜城（ChroNoiR） | YouTube の動画のサムネイル | ChroNoiR | 著作権は動画を制作した企業・チャンネル | [【全曲試聴動画】ChroNoiR Single 『白夜城』](https://www.youtube.com/watch?v=rZc19lW2lDY) | [panora.tokyo](https://panora.tokyo/archives/168907) |
+| 遊戯王 TAG FORCE GX | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [遊戯王 TAG FORCE GX ［Nintendo Direct 2026.9.9］](https://www.youtube.com/watch?v=DbFgDqxhtvY) | [dengekionline.com](https://dengekionline.com/article/202609/87380) |
+| ファイナルファンタジー40周年記念展「終わりなきファンタジーの世界」 | YouTube の動画のサムネイル | スクウェア・エニックス | 著作権は動画を制作した企業・チャンネル | [ファイナルファンタジー40周年記念展「終わりなきファンタジーの世界」トレーラー](https://www.youtube.com/watch?v=v4jW6-tthds) | [famitsu.com](https://www.famitsu.com/article/202612/98880) |
+| ゼルダの伝説40周年コンサート | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [ゼルダの伝説40周年 トライフォースメドレー ［ゼルダの伝説40周年 Direct 2026.9.8］](https://www.youtube.com/watch?v=3xU517IzMWQ) | [dengekionline.com](https://dengekionline.com/article/202609/87161) |
+| ゼルダ無双 厄災の黙示録 DX | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [ゼルダ無双 厄災の黙示録 DX ［Nintendo Direct 2026.9.9］](https://www.youtube.com/watch?v=3bAyjSEo3Pc) | [dengekionline.com](https://dengekionline.com/article/202609/87359) |
+| 第2青函トンネル構想 | 写真（ウィキメディア・コモンズ） | Bmazerolles | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Seikan Tunnel entrance - dual-gauge track.jpg](https://commons.wikimedia.org/wiki/File:Seikan_Tunnel_entrance_-_dual-gauge_track.jpg) |  |
+| 初サンマ キロ70万円（2026年） | 写真（ウィキメディア・コモンズ） | jetalone | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Sanma before cooking by jetalone.jpg](https://commons.wikimedia.org/wiki/File:Sanma_before_cooking_by_jetalone.jpg) |  |
+| ワタミ MBO（上場廃止へ） | 写真（ウィキメディア・コモンズ） | Asanagi | CC0 | [File:Miraizaka Nerima branch 2017-12-03.jpg](https://commons.wikimedia.org/wiki/File:Miraizaka_Nerima_branch_2017-12-03.jpg) |  |
+| 夜鷹（米津玄師） | YouTube の動画のサムネイル | Kenshi Yonezu 米津玄師 | 著作権は動画を制作した企業・チャンネル | [米津玄師「夜鷹」Kenshi Yonezu - Yodaka](https://www.youtube.com/watch?v=l2jvIuTp534) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E5%A4%9C%E9%B7%B9_%28%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB%E3%81%AE%E6%9B%B2%29) |
+| Emotion（Aぇ! group） | YouTube の動画のサムネイル | Aぇ! group | 著作権は動画を制作した企業・チャンネル | [Aぇ! group 「Emotion」Official Music Video](https://www.youtube.com/watch?v=tdznAT137QI) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/Emotion_%28A%E3%81%87!_group%E3%81%AE%E6%9B%B2%29) |
+| ハッピーエンド（back number） | YouTube の動画のサムネイル | BackNumberVEVO | 著作権は動画を制作した企業・チャンネル | [back number - ハッピーエンド (full)](https://www.youtube.com/watch?v=T8y_RsF4TSw) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%82%A8%E3%83%B3%E3%83%89_%28back_number%E3%81%AE%E6%9B%B2%29) |
+| 恋人ごっこ（マカロニえんぴつ） | YouTube の動画のサムネイル | murffin discs | 著作権は動画を制作した企業・チャンネル | [マカロニえんぴつ「恋人ごっこ」MV](https://www.youtube.com/watch?v=323j5BRFi7s) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E6%81%8B%E4%BA%BA%E3%81%94%E3%81%A3%E3%81%93) |
+| 死ぬのがいいわ（藤井風） | YouTube の動画のサムネイル | Fujii Kaze | 著作権は動画を制作した企業・チャンネル | [Fujii Kaze - Shinunoga E-Wa (Not a MV)](https://www.youtube.com/watch?v=dawrQnvwMTY) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E6%AD%BB%E3%81%AC%E3%81%AE%E3%81%8C%E3%81%84%E3%81%84%E3%82%8F) |
+| マリーゴールド（あいみょん） | YouTube の動画のサムネイル | あいみょん | 著作権は動画を制作した企業・チャンネル | [あいみょん - マリーゴールド【OFFICIAL MUSIC VIDEO】](https://www.youtube.com/watch?v=0xSiBpUdW4E) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89_%28%E3%81%82%E3%81%84%E3%81%BF%E3%82%87%E3%82%93%E3%81%AE%E6%9B%B2%29) |
+| 紅白オープニング（こたつ・堺雅人の「アイドル」） | YouTube の動画のサムネイル | NHK MUSIC | 著作権は動画を制作した企業・チャンネル | [【#NHK紅白】1分ダイジェスト 見逃し配信は1/7まで！](https://www.youtube.com/watch?v=AIeiD26L0Qk) | [youtube.com](https://www.youtube.com/channel/UC8T8_deSUS97DWZeKO_TL9Q) |
+| 鈴木千裕 vs YA-MAN（超RIZIN.6） | 写真（ウィキメディア・コモンズ） | ホタテマン0010 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Chihiro Suzuki RIZIN DECADE.png](https://commons.wikimedia.org/wiki/File:Chihiro_Suzuki_RIZIN_DECADE.png) |  |
+| 正月食材の値上がり（2026年末） | 写真（ウィキメディア・コモンズ） | KQuhen | CC0 | [File:Ikura salmon roe Hokkaido 01.jpg](https://commons.wikimedia.org/wiki/File:Ikura_salmon_roe_Hokkaido_01.jpg) |  |
+| Pokémon GO お正月2027 | 紹介用に公開している画像（OGP） | pokemongo.com | 権利はpokemongo.com | [pokemongo.com](https://pokemongo.com/ja/news/new-years-2027) |  |
+| 新春！すまいる大作戦☆（プロセカ） | 紹介用に公開している画像（OGP） | プロジェクトセカイ カラフルステージ！ feat. 初音ミク | 権利はプロジェクトセカイ カラフルステージ！ feat. 初音ミク | [pjsekai.sega.jp](https://pjsekai.sega.jp/) |  |
+| 若元春（九州場所13勝） | 写真（ウィキメディア・コモンズ） | TSUBAME98 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Wakamotoharu Minato20220115.jpg](https://commons.wikimedia.org/wiki/File:Wakamotoharu_Minato20220115.jpg) |  |
+| 諸田実咲 | 写真（ウィキメディア・コモンズ） | Michael Fagerving | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Misaki Morota at Gothenburg Grand Prix.jpg](https://commons.wikimedia.org/wiki/File:Misaki_Morota_at_Gothenburg_Grand_Prix.jpg) |  |
+| サイボーグ009 ネメシス | YouTube の動画のサムネイル | 【公式】石森プロ | 著作権は動画を制作した企業・チャンネル | [「サイボーグ009 ネメシス」ティザーPV](https://www.youtube.com/watch?v=sJC5XdSV7XQ) | [natalie.mu](https://natalie.mu/comic/news/657488) |
+| おぼっちゃまくん REBORN | YouTube の動画のサムネイル | tv asahi animation YouTubeチャンネル | 著作権は動画を制作した企業・チャンネル | [『おぼっちゃまくん REBORN』ティザーPV](https://www.youtube.com/watch?v=LvKnlZxiVow) | [natalie.mu](https://natalie.mu/comic/news/691734) |
+| マッシュル-MASHLE- 三魔対争神覚者最終試験編 | YouTube の動画のサムネイル | アニプレックス チャンネル | 著作権は動画を制作した企業・チャンネル | [【第2弾PV】TVアニメ「マッシュル-MASHLE- 三魔対争神覚者最終試験編」2027年1月9日放送開始！【OPテーマ：HANA／EDテーマ：ピラフ星人】](https://www.youtube.com/watch?v=23IGCk5eR1w) | [mashle.pw](https://mashle.pw/movie/) |
+| 風を継ぐもの（テレビアニメ） | YouTube の動画のサムネイル | アニプレックス チャンネル | 著作権は動画を制作した企業・チャンネル | [オリジナルTVアニメーション『風を継ぐもの』メインPV｜2027年1月10日（日）から放送開始](https://www.youtube.com/watch?v=VMJnMpyTC5o) | [kaze-tsugu.com](https://kaze-tsugu.com/) |
+| 狼と香辛料 MERCHANT MEETS THE WISE WOLF（第2期） | YouTube の動画のサムネイル | TOHO animation チャンネル | 著作権は動画を制作した企業・チャンネル | [【主題歌解禁】TVアニメ『狼と香辛料 MERCHANT MEETS THE WISE WOLF』第2期 本予告／2027.01.13 24:00～ ON AIR](https://www.youtube.com/watch?v=f57L5B90WSM) | [spice-and-wolf.com](https://spice-and-wolf.com/) |
+| 宵物語 まよいスネイル | YouTube の動画のサムネイル | アニプレックス チャンネル | 著作権は動画を制作した企業・チャンネル | [「宵物語 まよいスネイル」 予告映像｜〈物語〉シリーズ オフ&モンスターシーズン](https://www.youtube.com/watch?v=HKoHrjF4JBg) | [dengekionline.com](https://dengekionline.com/article/202612/98866) |
+| ViVi国宝級イケメンランキング2026年下半期 | YouTube の動画のサムネイル | ViVi channel | 著作権は動画を制作した企業・チャンネル | [2026下半期ViVi国宝級イケメンランキング【全ランキング発表🏆🎉】](https://www.youtube.com/watch?v=3kOX1DTNQsw) | [vivi.tv](https://www.vivi.tv/ikemenranking2026second/) |
+| 僕らは今のなかで（戌神ころね×天音かなた） | YouTube の動画のサムネイル | Korone Ch. 戌神ころね | 著作権は動画を制作した企業・チャンネル | [僕らは今のなかで / 戌神ころね × 天音かなた(cover)](https://www.youtube.com/watch?v=nJm5yr_f5Qs) | [kai-you.net](https://kai-you.net/article/97578) |
+| 輪廻 Remix（ピーナッツくん） | YouTube の動画のサムネイル | ピーナッツくん!オシャレになりたい! | 著作権は動画を制作した企業・チャンネル | [輪廻 Remix feat.コーサカ, ﾕｷﾑﾗﾁｬﾝ, kson, P丸様](https://www.youtube.com/watch?v=oW_olG7G3UE) | [panora.tokyo](https://panora.tokyo/archives/169676) |
+| VTuber最協決定戦 ver.APEX LEGENDS Season7 | YouTube の動画のサムネイル | 渋谷ハル | 著作権は動画を制作した企業・チャンネル | [重大発表 その②](https://www.youtube.com/watch?v=LgkzbGcLhYI) | [kai-you.net](https://kai-you.net/article/97321) |
+| Grok 5 | 紹介用に公開している画像（OGP） | Grok | 権利はGrok | [grok.com](https://grok.com/) |  |
+| ロックマン: デュアル オーバーライド | YouTube の動画のサムネイル | Nintendo 公式チャンネル | 著作権は動画を制作した企業・チャンネル | [ロックマン: デュアル オーバーライド ［Nintendo Direct 2026.9.9］](https://www.youtube.com/watch?v=tcHPQjH34TU) | [dengekionline.com](https://dengekionline.com/article/202609/87377) |
+| 妖怪ウォッチ2 覇道 | YouTube の動画のサムネイル | LEVEL5ch【公式】 | 著作権は動画を制作した企業・チャンネル | [【PV】『妖怪ウォッチ2 覇道』ティザーPV（LEVEL5 VISION 2026 II Ver.）](https://www.youtube.com/watch?v=J1IIJTnccBA) | [famitsu.com](https://www.famitsu.com/article/202609/87544) |
+| 280blocker | 紹介用に公開している画像（OGP） | 280blocker | 権利は280blocker | [280blocker.net](https://280blocker.net/) |  |
+| 壱番屋 KKR傘下へ（CoCo壱番屋） | 写真（ウィキメディア・コモンズ） | jz5 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:夜のCoCo壱番屋（宮之阪）.jpg](https://commons.wikimedia.org/wiki/File:%E5%A4%9C%E3%81%AECoCo%E5%A3%B1%E7%95%AA%E5%B1%8B%EF%BC%88%E5%AE%AE%E4%B9%8B%E9%98%AA%EF%BC%89.jpg) |  |
+| 最後に階段を駆け上がったのはいつだ？（乃木坂46） | YouTube の動画のサムネイル | 乃木坂46 OFFICIAL YouTube CHANNEL | 著作権は動画を制作した企業・チャンネル | [乃木坂46『最後に階段を駆け上がったのはいつだ？』MUSIC VIDEO](https://www.youtube.com/watch?v=GuKqBjTvTCw) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E6%9C%80%E5%BE%8C%E3%81%AB%E9%9A%8E%E6%AE%B5%E3%82%92%E9%A7%86%E3%81%91%E4%B8%8A%E3%81%8C%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%AF%E3%81%84%E3%81%A4%E3%81%A0%3F) |
+| HARD WORK（なにわ男子） | YouTube の動画のサムネイル | なにわ男子 | 著作権は動画を制作した企業・チャンネル | [なにわ男子 - HARD WORK ［Official Music Video］](https://www.youtube.com/watch?v=Swam_mDirOw) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%81%AA%E3%81%AB%E3%82%8F%E7%94%B7%E5%AD%90) |
+| The growing up train（櫻坂46） | YouTube の動画のサムネイル | 櫻坂46 OFFICIAL YouTube CHANNEL | 著作権は動画を制作した企業・チャンネル | [櫻坂46『The growing up train』MUSIC VIDEO](https://www.youtube.com/watch?v=Rk54JNn7Qw4) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/The_growing_up_train) |
+| 名残り桜（AKB48） | YouTube の動画のサムネイル | AKB48 | 著作権は動画を制作した企業・チャンネル | [名残り桜 Music Video / AKB48 67th Single【公式】](https://www.youtube.com/watch?v=Aw2NpveLOFs) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E5%90%8D%E6%AE%8B%E3%82%8A%E6%A1%9C) |
+| 純烈×モナキ 紅白“兄弟”共演 | YouTube の動画のサムネイル | モナキ | 著作権は動画を制作した企業・チャンネル | [モナキ「ほんまやで☆なんでやねん☆しらんけど」（LIVE at MONAKI 1st Tour 2026『モナキやで☆しらんけど』）](https://www.youtube.com/watch?v=Mb6meAMqJ2M) | [youtube.com](https://www.youtube.com/@monaki_official/videos) |
+| Ado 紅白スペシャルメドレー | YouTube の動画のサムネイル | Ado | 著作権は動画を制作した企業・チャンネル | [【LIVE映像】綺羅 (KIRA) 日産スタジアム【Ado】](https://www.youtube.com/watch?v=PbIAnewuqaM) | [youtube.com](https://www.youtube.com/@Ado1024/videos) |
+| 年越しそば（2026年） | 写真（ウィキメディア・コモンズ） | Tokyofuchu2009 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Toshikoshisoba.jpg](https://commons.wikimedia.org/wiki/File:Toshikoshisoba.jpg) |  |
+| TOKYO NEW YEAR'S EVE '26/27 | YouTube の動画のサムネイル | 動画、はじめてみました【テレビ朝日公式】 | 著作権は動画を制作した企業・チャンネル | [大みそか 新年カウントダウン『TOKYO NEW YEAR’S EVE ’26/27』](https://www.youtube.com/watch?v=PXCP5F2GEd0) | [tokyo-nighttime-project.jp](https://tokyo-nighttime-project.jp/) |
+| 除夜のケツ | YouTube の動画のサムネイル | Roberu Ch. 夕刻ロベル | 著作権は動画を制作した企業・チャンネル | [【#除夜のケツ】このケツを、叩くときが来た【夕刻ロベル/ホロスターズ】](https://www.youtube.com/watch?v=ykuLxHODqsE) | [panora.tokyo](https://panora.tokyo/archives/169519) |
+| 則本昂大（巨人移籍） | 写真（ウィキメディア・コモンズ） | Eargus | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:T norimoto20140806.jpg](https://commons.wikimedia.org/wiki/File:T_norimoto20140806.jpg) |  |
+| ぼくの地球を守って（実写ドラマ） | YouTube の動画のサムネイル | Prime Video JP - プライムビデオ | 著作権は動画を制作した企業・チャンネル | [Prime Originalドラマ『ぼくの地球を守って』OFFICIAL 超特報｜プライムビデオ](https://www.youtube.com/watch?v=hrCp2tYtsyg) | [natalie.mu](https://natalie.mu/comic/news/687826) |
+| SAKAMOTO DAYS（テレビアニメ第2期） | YouTube の動画のサムネイル | TMSアニメ公式チャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ『SAKAMOTO DAYS』第2期 メインPV第2弾｜Season 2 Main Trailer 2｜2027.01.18 ON AIR](https://www.youtube.com/watch?v=mBHmbRKY7LE) | [sakamotodays.jp](https://sakamotodays.jp/movie/) |
+| あかね噺（テレビアニメ第2期） | YouTube の動画のサムネイル | tv asahi animation YouTubeチャンネル | 著作権は動画を制作した企業・チャンネル | [TVアニメ『あかね噺』第2期本PV｜主題歌：SUPER BEAVER｜2027年1月9日より放送開始！](https://www.youtube.com/watch?v=xTfYOaa6gck) | [akane-banashi.com](https://akane-banashi.com/movie/) |
+| ワンパンマン（第3期第2クール） | YouTube の動画のサムネイル | バンダイナムコフィルムワークス チャンネル | 著作権は動画を制作した企業・チャンネル | [アニメ『ワンパンマン』第3期第2クールPV第2弾](https://www.youtube.com/watch?v=QHV4icHXpwo) | [onepunchman-anime.net](https://onepunchman-anime.net/movie/) |
+| MrBeastに会えました。（HIKAKIN） | YouTube の動画のサムネイル | HikakinTV | 著作権は動画を制作した企業・チャンネル | [MrBeastに会えました。【GTA6 マイアミ旅】](https://www.youtube.com/watch?v=udMLhSwt57s) | [youtube.com](https://www.youtube.com/@HikakinTV/videos) |
+| ばあちゃる 登録者20万人突破 | YouTube の動画のサムネイル | 世界初男性VTuberばあちゃる【祝うま年🐴】 | 著作権は動画を制作した企業・チャンネル | [20万人！！！耐久配信！！](https://www.youtube.com/watch?v=p6_8CTQA-vM) | [kai-you.net](https://kai-you.net/article/97589) |
+| ティファ（ストリートファイター6） | YouTube の動画のサムネイル | CapcomChannel | 著作権は動画を制作した企業・チャンネル | [『ストリートファイター6』ティファ（Tifa）ゲームプレイトレーラー](https://www.youtube.com/watch?v=HyrqPlMfySo) | [automaton-media.com](https://automaton-media.com/articles/newsjp/20261211-484114/) |
+| 高嶺の花子さん（back number） | YouTube の動画のサムネイル | BackNumberVEVO | 著作権は動画を制作した企業・チャンネル | [back number - 高嶺の花子さん (full)](https://www.youtube.com/watch?v=SII-S-zCg-c) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B6%BA%E3%81%AE%E8%8A%B1%E5%AD%90%E3%81%95%E3%82%93) |
+| SPIN（Kroi） | YouTube の動画のサムネイル | Kroi | 著作権は動画を制作した企業・チャンネル | [#Kroi - SPIN ［from Live Session “REFLECTIONS”］ (スティール・ボール・ラン ジョジョの奇妙な冒険 オープニングテーマ)](https://www.youtube.com/watch?v=5_49Vo2aq7s) | [kroi.net](https://kroi.net/) |
+| 青木真也 MMA引退試合（vs桜庭大世） | 写真（ウィキメディア・コモンズ） | Evolve MMA | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [File:Shinya Aoki at Evolve MMA in Singapore (cropped).jpg](https://commons.wikimedia.org/wiki/File:Shinya_Aoki_at_Evolve_MMA_in_Singapore_%28cropped%29.jpg) |  |
+| シェイドゥラエフ vs 秋元強真（超RIZIN.6） | YouTube の動画のサムネイル | RIZIN FIGHTING FEDERATION | 著作権は動画を制作した企業・チャンネル | [【Trailer】超RIZIN.6 師走の尾張名古屋下剋上祭り ｜ フェザー級タイトルマッチ - Ｒ・シェイドゥラエフ vs. 秋元強真](https://www.youtube.com/watch?v=-8H1UMM2bBY) | [jp.rizinff.com](https://jp.rizinff.com/_ct/17870447) |
+| 加賀美ハヤト 登録者100万人 | YouTube の動画のサムネイル | にじさんじ | 著作権は動画を制作した企業・チャンネル | [【祝！】加賀美ハヤト 登録者100万人達成！（一部映像：８番出口）](https://www.youtube.com/watch?v=-Gm8Nbl4oWA) | [panora.tokyo](https://panora.tokyo/archives/169545) |
+| 田嶋幸三（FIFA会長選に立候補） | 写真（ウィキメディア・コモンズ） | 内閣官房内閣広報室 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [File:Kozo Tashima with Japan National Football Team after Qatar World Cup (5).jpg](https://commons.wikimedia.org/wiki/File:Kozo_Tashima_with_Japan_National_Football_Team_after_Qatar_World_Cup_%285%29.jpg) |  |
+| 平川亮（F1デビュー） | 写真（ウィキメディア・コモンズ） | Morio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Ryo Hirakawa 2024 WEC Fuji 1.jpg](https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg) |  |
+| 大納会（2026年） | 写真（ウィキメディア・コモンズ） | Syced | CC0 | [File:Outside Tokyo Stock Exchange.jpg](https://commons.wikimedia.org/wiki/File:Outside_Tokyo_Stock_Exchange.jpg) |  |
+| 10（Mrs. GREEN APPLE） | YouTube の動画のサムネイル | Mrs. GREEN APPLE | 著作権は動画を制作した企業・チャンネル | [Mrs. GREEN APPLE – アニバーサリーベストアルバム「10」Highlight](https://www.youtube.com/watch?v=uZZ2zpcsrVU) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/10_%28Mrs._GREEN_APPLE%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%29) |
+| FRUITS ZIPPER | YouTube の動画のサムネイル | KAWAII LAB. | 著作権は動画を制作した企業・チャンネル | [【MV】FRUITS ZIPPER「はちゃめちゃわちゃライフ！」](https://www.youtube.com/watch?v=FiTRogMY0Tc) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/FRUITS_ZIPPER) |
+| Soranji（Mrs. GREEN APPLE） | YouTube の動画のサムネイル | Mrs. GREEN APPLE | 著作権は動画を制作した企業・チャンネル | [Mrs. GREEN APPLE「Soranji」Official Music Video](https://www.youtube.com/watch?v=44cICMd3jW4) | [ja.wikipedia.org](https://ja.wikipedia.org/wiki/Soranji) |
+| back number “Grateful Yesterdays Tour 2026” | YouTube の動画のサムネイル | back number | 著作権は動画を制作した企業・チャンネル | [back number - ブルーアンバー / from『“Grateful Yesterdays Tour 2026” at 日産スタジアム』](https://www.youtube.com/watch?v=_SKF2hJAxdo) | [backnumber.info](https://backnumber.info/) |
+| TMNETWORK 38年ぶりの紅白 | YouTube の動画のサムネイル | TMNETWORK | 著作権は動画を制作した企業・チャンネル | [TMNETWORK - Get Wild Continual（TM NETWORK TOUR 2025 YONMARU+01）](https://www.youtube.com/watch?v=lV501e32Qno) | [youtube.com](https://www.youtube.com/@TMNETWORK/videos) |
+| 世界卓球2026ロンドン（団体戦） | YouTube の動画のサムネイル | テレ東卓球チャンネル | 著作権は動画を制作した企業・チャンネル | [【女子決勝】日本 vs 中国｜世界卓球2026ロンドン100周年大会（団体戦）](https://www.youtube.com/watch?v=Zh-yBif7OQA) | [tv-tokyo.co.jp](https://www.tv-tokyo.co.jp/tabletennis/news/2026/05/041705.html) |
